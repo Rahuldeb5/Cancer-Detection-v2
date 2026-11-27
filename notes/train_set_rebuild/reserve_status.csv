@@ -1,0 +1,271 @@
+BDMAP ID,organ,label,cohort,clean,reasons,used_in
+BDMAP_00005099,kidney,lesion (2-8 cm),ids_5001+,True,,
+BDMAP_00002550,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003509,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00000943,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00001745,kidney,lesion (2-8 cm),ids_1-5000,False,CSV_ORGAN_VOLUME_MISMATCH;LESION_DETACHED_FROM_ORGAN;ORGAN_PART_EMPTY,
+BDMAP_00004597,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002472,kidney,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00002501,kidney,lesion (2-8 cm),ids_1-5000,False,ORGAN_MASK_EXCLUDES_LESION;TRAIN_TEST_LEAK,
+BDMAP_00002609,kidney,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00002596,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00001303,kidney,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00001894,kidney,lesion (2-8 cm),ids_1-5000,False,LESION_IN_ORGAN_HOLE,
+BDMAP_00002057,kidney,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00003955,kidney,lesion (2-8 cm),ids_1-5000,False,LESION_DETACHED_FROM_ORGAN,
+BDMAP_00005081,kidney,lesion (2-8 cm),ids_5001+,True,,
+BDMAP_00002808,kidney,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00003719,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003694,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00004035,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00000359,kidney,lesion (2-8 cm),ids_1-5000,False,LESION_IN_ORGAN_HOLE;ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00003689,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002900,kidney,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00002037,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003947,kidney,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00000998,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003199,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00001284,kidney,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00003969,kidney,lesion (2-8 cm),ids_1-5000,False,MASK_AFFINE_MISMATCH,
+BDMAP_00000422,kidney,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00004382,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002040,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00001675,kidney,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00001511,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003320,kidney,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00002333,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00004557,kidney,lesion (2-8 cm),ids_1-5000,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00001328,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00004989,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003825,kidney,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00000446,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00000245,kidney,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00004897,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00000578,kidney,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00002086,kidney,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00001635,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00000234,kidney,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00003315,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003576,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002904,kidney,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00004751,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00005017,kidney,lesion (2-8 cm),ids_5001+,True,,
+BDMAP_00004591,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002335,kidney,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00004268,kidney,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00004948,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003949,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002700,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00001251,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002418,kidney,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00004203,kidney,lesion (2-8 cm),ids_1-5000,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00004731,kidney,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00001442,kidney,lesion (1-2 cm),ids_1-5000,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00002003,kidney,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00003030,kidney,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00003796,kidney,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00000357,kidney,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00003064,kidney,lesion (1-2 cm),ids_1-5000,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00001720,kidney,lesion (1-2 cm),ids_1-5000,True,,seed1
+BDMAP_00004114,kidney,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00002024,kidney,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00004004,kidney,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00002939,kidney,lesion (1-2 cm),ids_1-5000,True,,seed0
+BDMAP_00001341,kidney,lesion (1-2 cm),ids_1-5000,True,,seed0
+BDMAP_00000300,kidney,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00005179,kidney,lesion (1-2 cm),ids_5001+,True,,
+BDMAP_00001566,kidney,healthy,ids_1-5000,True,,
+BDMAP_00000958,kidney,healthy,ids_1-5000,False,ORGAN_PART_EMPTY,
+BDMAP_00001593,kidney,healthy,ids_1-5000,True,,
+BDMAP_00004439,kidney,healthy,ids_1-5000,True,,seed0
+BDMAP_00002423,kidney,healthy,ids_1-5000,True,,
+BDMAP_00001462,kidney,healthy,ids_1-5000,True,,
+BDMAP_00008456,kidney,healthy,ids_5001+,True,,
+BDMAP_00009044,kidney,healthy,ids_5001+,True,,
+BDMAP_00006718,kidney,healthy,ids_5001+,True,,
+BDMAP_00007124,kidney,healthy,ids_5001+,True,,
+BDMAP_00007259,kidney,healthy,ids_5001+,True,,
+BDMAP_00006291,kidney,healthy,ids_5001+,True,,
+BDMAP_00009141,kidney,healthy,ids_5001+,True,,
+BDMAP_00006644,kidney,healthy,ids_5001+,True,,
+BDMAP_00005634,kidney,healthy,ids_5001+,True,,seed1
+BDMAP_00002549,liver,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00001966,liver,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00002448,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_INCOMPLETE,
+BDMAP_00001800,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_OUTSIDE_ORGAN,
+BDMAP_00000657,liver,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00002285,liver,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00002040,liver,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00005691,liver,lesion (2-8 cm),ids_5001+,False,CSV_DIAMETER_MISMATCH;SEGMENTS_INCOMPLETE,
+BDMAP_00005021,liver,lesion (2-8 cm),ids_5001+,False,CSV_LESION_COUNT_MISMATCH,
+BDMAP_00003278,liver,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002590,liver,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00004751,liver,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003639,liver,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00008085,liver,lesion (2-8 cm),ids_5001+,True,,seed0
+BDMAP_00004701,liver,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00004788,liver,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00001567,liver,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00001323,liver,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00004694,liver,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00004292,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_INCOMPLETE,
+BDMAP_00000866,liver,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00008344,liver,lesion (2-8 cm),ids_5001+,True,,seed0
+BDMAP_00005071,liver,lesion (2-8 cm),ids_5001+,True,,seed1
+BDMAP_00002047,liver,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00006779,liver,lesion (2-8 cm),ids_5001+,False,SEGMENTS_INCOMPLETE,
+BDMAP_00001818,liver,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003980,liver,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00000035,liver,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00003978,liver,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00000500,liver,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002642,liver,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00001198,liver,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00002024,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_INCOMPLETE,
+BDMAP_00002736,liver,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00004093,liver,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00007429,liver,lesion (2-8 cm),ids_5001+,True,,seed2
+BDMAP_00002841,liver,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00007524,liver,lesion (2-8 cm),ids_5001+,False,CSV_DIAMETER_MISMATCH;SEGMENTS_INCOMPLETE,
+BDMAP_00003604,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_INCOMPLETE,
+BDMAP_00002725,liver,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00000959,liver,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00004059,liver,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00001430,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_INCOMPLETE,
+BDMAP_00001116,liver,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00000722,liver,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00002620,liver,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002012,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_INCOMPLETE,
+BDMAP_00001227,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_OUTSIDE_ORGAN,
+BDMAP_00003707,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_INCOMPLETE,
+BDMAP_00008356,liver,lesion (2-8 cm),ids_5001+,False,CSV_LESION_COUNT_MISMATCH,
+BDMAP_00002105,liver,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00002030,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_INCOMPLETE,
+BDMAP_00001759,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_INCOMPLETE,
+BDMAP_00002072,liver,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00003206,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_OUTSIDE_ORGAN,
+BDMAP_00004332,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_OUTSIDE_ORGAN,
+BDMAP_00004501,liver,lesion (2-8 cm),ids_1-5000,False,SEGMENTS_OUTSIDE_ORGAN,
+BDMAP_00000440,liver,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00004683,liver,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00008555,liver,lesion (2-8 cm),ids_5001+,True,,seed0
+BDMAP_00000475,liver,lesion (1-2 cm),ids_1-5000,False,SEGMENTS_OUTSIDE_ORGAN,
+BDMAP_00003293,liver,lesion (1-2 cm),ids_1-5000,False,SEGMENTS_INCOMPLETE,
+BDMAP_00002161,liver,lesion (1-2 cm),ids_1-5000,True,,seed0
+BDMAP_00004562,liver,lesion (1-2 cm),ids_1-5000,True,,seed0
+BDMAP_00003228,liver,lesion (1-2 cm),ids_1-5000,True,,seed2
+BDMAP_00004618,liver,lesion (1-2 cm),ids_1-5000,True,,seed0
+BDMAP_00002999,liver,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00000330,liver,lesion (1-2 cm),ids_1-5000,True,,seed1
+BDMAP_00000849,liver,lesion (1-2 cm),ids_1-5000,False,SEGMENTS_INCOMPLETE,
+BDMAP_00005044,liver,lesion (1-2 cm),ids_5001+,False,SEGMENTS_INCOMPLETE,
+BDMAP_00002218,liver,lesion (1-2 cm),ids_1-5000,False,SEGMENTS_OUTSIDE_ORGAN,
+BDMAP_00004731,liver,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00003801,liver,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00000792,liver,lesion (1-2 cm),ids_1-5000,True,,seed1
+BDMAP_00004979,liver,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00000119,liver,healthy,ids_1-5000,True,,seed0
+BDMAP_00001056,liver,healthy,ids_1-5000,False,SEGMENTS_OUTSIDE_ORGAN,
+BDMAP_00004018,liver,healthy,ids_1-5000,True,,seed0
+BDMAP_00002761,liver,healthy,ids_1-5000,False,MASK_AFFINE_MISMATCH,
+BDMAP_00001193,liver,healthy,ids_1-5000,True,,seed1
+BDMAP_00003681,liver,healthy,ids_1-5000,True,,seed0;seed2
+BDMAP_00005962,liver,healthy,ids_5001+,True,,
+BDMAP_00006323,liver,healthy,ids_5001+,True,,
+BDMAP_00007952,liver,healthy,ids_5001+,False,SEGMENTS_INCOMPLETE,
+BDMAP_00005376,liver,healthy,ids_5001+,True,,
+BDMAP_00005928,liver,healthy,ids_5001+,True,,
+BDMAP_00006745,liver,healthy,ids_5001+,False,SEGMENTS_INCOMPLETE,
+BDMAP_00007734,liver,healthy,ids_5001+,True,,seed1
+BDMAP_00008701,liver,healthy,ids_5001+,True,,seed1
+BDMAP_00007301,liver,healthy,ids_5001+,True,,seed0
+BDMAP_00003336,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00009164,pancreas,lesion (2-8 cm),ids_5001+,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00008276,pancreas,lesion (2-8 cm),ids_5001+,True,,seed1
+BDMAP_00006960,pancreas,lesion (2-8 cm),ids_5001+,False,LESION_DETACHED_FROM_ORGAN;ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00001157,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00009190,pancreas,lesion (2-8 cm),ids_5001+,False,LESION_DETACHED_FROM_ORGAN;ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00002577,pancreas,lesion (2-8 cm),ids_1-5000,False,LESION_DETACHED_FROM_ORGAN;SEGMENTS_INCOMPLETE,
+BDMAP_00000157,pancreas,lesion (2-8 cm),ids_1-5000,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00000744,pancreas,lesion (2-8 cm),ids_1-5000,False,LESION_IN_ORGAN_HOLE,
+BDMAP_00001226,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00004206,pancreas,lesion (2-8 cm),ids_1-5000,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00001368,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00009202,pancreas,lesion (2-8 cm),ids_5001+,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00000154,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00002730,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00001823,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00000644,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00001196,pancreas,lesion (2-8 cm),ids_1-5000,False,LESION_DETACHED_FROM_ORGAN,
+BDMAP_00000558,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00002855,pancreas,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00005475,pancreas,lesion (2-8 cm),ids_5001+,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00003340,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00005784,pancreas,lesion (2-8 cm),ids_5001+,True,,seed2
+BDMAP_00002934,pancreas,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003551,pancreas,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00001092,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00004295,pancreas,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00001806,pancreas,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00000220,pancreas,lesion (2-8 cm),ids_1-5000,False,MASK_AFFINE_MISMATCH;ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00000430,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00001476,pancreas,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00008239,pancreas,lesion (2-8 cm),ids_5001+,True,,
+BDMAP_00003436,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00004010,pancreas,lesion (2-8 cm),ids_1-5000,False,LESION_DETACHED_FROM_ORGAN;ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00004921,pancreas,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00004829,pancreas,lesion (2-8 cm),ids_1-5000,False,MASK_AFFINE_MISMATCH,
+BDMAP_00001628,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed0
+BDMAP_00003206,pancreas,lesion (2-8 cm),ids_1-5000,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00003035,pancreas,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00003679,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed2
+BDMAP_00003440,pancreas,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002706,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00002945,pancreas,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00004879,pancreas,lesion (2-8 cm),ids_1-5000,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00007328,pancreas,lesion (2-8 cm),ids_5001+,True,,seed1
+BDMAP_00007001,pancreas,lesion (2-8 cm),ids_5001+,True,,seed0
+BDMAP_00007582,pancreas,lesion (2-8 cm),ids_5001+,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00001351,pancreas,lesion (2-8 cm),ids_1-5000,True,,
+BDMAP_00002054,pancreas,lesion (2-8 cm),ids_1-5000,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00002145,pancreas,lesion (2-8 cm),ids_1-5000,False,CSV_DIAMETER_MISMATCH;ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00005037,pancreas,lesion (2-8 cm),ids_5001+,False,MASK_AFFINE_MISMATCH,
+BDMAP_00006497,pancreas,lesion (2-8 cm),ids_5001+,True,,seed1
+BDMAP_00005885,pancreas,lesion (2-8 cm),ids_5001+,True,,seed1
+BDMAP_00006651,pancreas,lesion (2-8 cm),ids_5001+,True,,seed2
+BDMAP_00000093,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00001102,pancreas,lesion (2-8 cm),ids_1-5000,True,,seed1
+BDMAP_00005159,pancreas,lesion (2-8 cm),ids_5001+,True,,seed2
+BDMAP_00006258,pancreas,lesion (2-8 cm),ids_5001+,True,,seed0
+BDMAP_00007048,pancreas,lesion (2-8 cm),ids_5001+,True,,seed0
+BDMAP_00005643,pancreas,lesion (2-8 cm),ids_5001+,True,,seed0
+BDMAP_00003900,pancreas,lesion (1-2 cm),ids_1-5000,False,MASK_AFFINE_MISMATCH,
+BDMAP_00001684,pancreas,lesion (1-2 cm),ids_1-5000,False,LESION_DETACHED_FROM_ORGAN,
+BDMAP_00008563,pancreas,lesion (1-2 cm),ids_5001+,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00006895,pancreas,lesion (1-2 cm),ids_5001+,True,,
+BDMAP_00004953,pancreas,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00002216,pancreas,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00002029,pancreas,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00009193,pancreas,lesion (1-2 cm),ids_5001+,True,,seed2
+BDMAP_00004959,pancreas,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00007007,pancreas,lesion (1-2 cm),ids_5001+,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00003784,pancreas,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00004109,pancreas,lesion (1-2 cm),ids_1-5000,True,,
+BDMAP_00002218,pancreas,lesion (1-2 cm),ids_1-5000,False,ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00003217,pancreas,lesion (1-2 cm),ids_1-5000,True,,seed1
+BDMAP_00000141,pancreas,lesion (1-2 cm),ids_1-5000,False,MASK_AFFINE_MISMATCH;ORGAN_MASK_EXCLUDES_LESION,
+BDMAP_00000067,pancreas,healthy,ids_1-5000,False,SEGMENTS_INCOMPLETE;SEGMENTS_OUTSIDE_ORGAN,
+BDMAP_00000551,pancreas,healthy,ids_1-5000,True,,seed0
+BDMAP_00004594,pancreas,healthy,ids_1-5000,False,MASK_AFFINE_MISMATCH,
+BDMAP_00002590,pancreas,healthy,ids_1-5000,True,,seed2
+BDMAP_00002987,pancreas,healthy,ids_1-5000,True,,
+BDMAP_00001232,pancreas,healthy,ids_1-5000,True,,
+BDMAP_00004035,pancreas,healthy,ids_1-5000,True,,
+BDMAP_00008476,pancreas,healthy,ids_5001+,True,,
+BDMAP_00008319,pancreas,healthy,ids_5001+,True,,
+BDMAP_00007713,pancreas,healthy,ids_5001+,True,,
+BDMAP_00008910,pancreas,healthy,ids_5001+,True,,
+BDMAP_00006538,pancreas,healthy,ids_5001+,True,,
+BDMAP_00008284,pancreas,healthy,ids_5001+,True,,
+BDMAP_00006238,pancreas,healthy,ids_5001+,True,,
+BDMAP_00005668,pancreas,healthy,ids_5001+,True,,

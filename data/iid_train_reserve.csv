@@ -1,0 +1,271 @@
+organ,BDMAP ID,label,cohort,num lesions,largest diameter (cm),total lesion volume (cm^3),organ volume (cm^3),slice thickness (mm)
+kidney,BDMAP_00005099,lesion (2-8 cm),ids_5001+,3,7.8,171.1,492.5,0.6894531
+kidney,BDMAP_00002550,lesion (2-8 cm),ids_1-5000,4,7.3,97.2,579.1,1.0
+kidney,BDMAP_00003509,lesion (2-8 cm),ids_1-5000,4,6.8,299.0,570.9,3.0
+kidney,BDMAP_00000943,lesion (2-8 cm),ids_1-5000,4,6.4,134.1,865.9,1.5
+kidney,BDMAP_00001745,lesion (2-8 cm),ids_1-5000,1,6.2,86.4,0.2,1.5
+kidney,BDMAP_00004597,lesion (2-8 cm),ids_1-5000,1,6.0,51.5,569.4,0.8613281
+kidney,BDMAP_00002472,lesion (2-8 cm),ids_1-5000,1,6.0,78.7,422.9,0.87109375
+kidney,BDMAP_00002501,lesion (2-8 cm),ids_1-5000,1,5.9,79.3,520.9,5.0
+kidney,BDMAP_00002609,lesion (2-8 cm),ids_1-5000,1,5.9,81.7,557.9,0.68
+kidney,BDMAP_00002596,lesion (2-8 cm),ids_1-5000,1,5.7,48.1,592.2,2.5
+kidney,BDMAP_00001303,lesion (2-8 cm),ids_1-5000,2,5.6,34.3,371.4,1.5
+kidney,BDMAP_00001894,lesion (2-8 cm),ids_1-5000,6,5.5,96.7,463.1,2.5
+kidney,BDMAP_00002057,lesion (2-8 cm),ids_1-5000,3,5.5,78.6,444.7,0.8203125
+kidney,BDMAP_00003955,lesion (2-8 cm),ids_1-5000,1,5.4,59.4,335.9,0.6640625
+kidney,BDMAP_00005081,lesion (2-8 cm),ids_5001+,1,5.4,63.4,464.0,0.7011719
+kidney,BDMAP_00002808,lesion (2-8 cm),ids_1-5000,2,5.2,108.7,607.4,2.5
+kidney,BDMAP_00003719,lesion (2-8 cm),ids_1-5000,2,5.1,54.8,503.0,2.5
+kidney,BDMAP_00003694,lesion (2-8 cm),ids_1-5000,1,5.1,46.0,500.9,0.84765625
+kidney,BDMAP_00004035,lesion (2-8 cm),ids_1-5000,3,5.1,55.7,346.4,1.5
+kidney,BDMAP_00000359,lesion (2-8 cm),ids_1-5000,3,5.0,40.5,453.8,2.5
+kidney,BDMAP_00003689,lesion (2-8 cm),ids_1-5000,2,4.6,35.7,360.0,1.5
+kidney,BDMAP_00002900,lesion (2-8 cm),ids_1-5000,1,4.6,46.6,364.0,2.5
+kidney,BDMAP_00002037,lesion (2-8 cm),ids_1-5000,8,4.3,24.0,304.9,3.0
+kidney,BDMAP_00003947,lesion (2-8 cm),ids_1-5000,1,4.0,19.7,513.8,0.83984375
+kidney,BDMAP_00000998,lesion (2-8 cm),ids_1-5000,1,3.8,18.7,532.8,0.9765625
+kidney,BDMAP_00003199,lesion (2-8 cm),ids_1-5000,2,3.8,22.7,488.2,2.5
+kidney,BDMAP_00001284,lesion (2-8 cm),ids_1-5000,4,3.7,25.4,393.8,1.5
+kidney,BDMAP_00003969,lesion (2-8 cm),ids_1-5000,1,3.7,23.5,362.1,2.5
+kidney,BDMAP_00000422,lesion (2-8 cm),ids_1-5000,6,3.5,32.6,328.6,1.25
+kidney,BDMAP_00004382,lesion (2-8 cm),ids_1-5000,1,3.4,14.0,273.8,1.5
+kidney,BDMAP_00002040,lesion (2-8 cm),ids_1-5000,1,3.3,14.4,340.2,2.5
+kidney,BDMAP_00001675,lesion (2-8 cm),ids_1-5000,6,3.2,35.4,535.0,5.0
+kidney,BDMAP_00001511,lesion (2-8 cm),ids_1-5000,1,3.2,11.7,349.1,0.7050781
+kidney,BDMAP_00003320,lesion (2-8 cm),ids_1-5000,5,3.1,14.3,306.6,3.75
+kidney,BDMAP_00002333,lesion (2-8 cm),ids_1-5000,1,3.1,9.8,319.2,0.9765625
+kidney,BDMAP_00004557,lesion (2-8 cm),ids_1-5000,6,3.1,39.4,397.7,3.0
+kidney,BDMAP_00001328,lesion (2-8 cm),ids_1-5000,2,3.1,24.6,472.9,2.5
+kidney,BDMAP_00004989,lesion (2-8 cm),ids_1-5000,1,3.0,8.2,322.2,2.5
+kidney,BDMAP_00003825,lesion (2-8 cm),ids_1-5000,6,2.9,11.1,307.0,4.0
+kidney,BDMAP_00000446,lesion (2-8 cm),ids_1-5000,6,2.8,18.0,345.1,2.5
+kidney,BDMAP_00000245,lesion (2-8 cm),ids_1-5000,6,2.8,15.9,259.5,0.8105469
+kidney,BDMAP_00004897,lesion (2-8 cm),ids_1-5000,1,2.8,9.9,271.0,0.6875
+kidney,BDMAP_00000578,lesion (2-8 cm),ids_1-5000,4,2.7,13.6,230.5,1.5
+kidney,BDMAP_00002086,lesion (2-8 cm),ids_1-5000,4,2.6,7.9,358.6,2.5
+kidney,BDMAP_00001635,lesion (2-8 cm),ids_1-5000,1,2.6,5.0,257.8,0.5859375
+kidney,BDMAP_00000234,lesion (2-8 cm),ids_1-5000,2,2.6,14.8,1155.2,2.5
+kidney,BDMAP_00003315,lesion (2-8 cm),ids_1-5000,6,2.6,14.0,463.1,0.87109375
+kidney,BDMAP_00003576,lesion (2-8 cm),ids_1-5000,2,2.5,9.2,450.9,0.7714844
+kidney,BDMAP_00002904,lesion (2-8 cm),ids_1-5000,1,2.4,5.4,444.1,0.8
+kidney,BDMAP_00004751,lesion (2-8 cm),ids_1-5000,3,2.4,8.3,446.6,5.0
+kidney,BDMAP_00005017,lesion (2-8 cm),ids_5001+,1,2.4,8.3,477.5,0.78125
+kidney,BDMAP_00004591,lesion (2-8 cm),ids_1-5000,3,2.3,6.1,330.3,1.5
+kidney,BDMAP_00002335,lesion (2-8 cm),ids_1-5000,2,2.3,6.0,286.5,2.5
+kidney,BDMAP_00004268,lesion (2-8 cm),ids_1-5000,1,2.3,3.3,285.6,1.9061538
+kidney,BDMAP_00004948,lesion (2-8 cm),ids_1-5000,4,2.3,6.3,529.2,1.0
+kidney,BDMAP_00003949,lesion (2-8 cm),ids_1-5000,1,2.3,6.2,437.8,5.0
+kidney,BDMAP_00002700,lesion (2-8 cm),ids_1-5000,3,2.2,3.5,437.3,2.5
+kidney,BDMAP_00001251,lesion (2-8 cm),ids_1-5000,2,2.2,5.9,509.1,0.9433594
+kidney,BDMAP_00002418,lesion (2-8 cm),ids_1-5000,1,2.1,2.9,505.3,5.0
+kidney,BDMAP_00004203,lesion (2-8 cm),ids_1-5000,1,2.1,6.7,243.4,0.8
+kidney,BDMAP_00004731,lesion (1-2 cm),ids_1-5000,1,1.7,2.6,261.8,2.5
+kidney,BDMAP_00001442,lesion (1-2 cm),ids_1-5000,1,1.6,1.1,142.4,5.0
+kidney,BDMAP_00002003,lesion (1-2 cm),ids_1-5000,1,1.5,1.3,300.8,2.5
+kidney,BDMAP_00003030,lesion (1-2 cm),ids_1-5000,1,1.5,0.6,287.2,0.8
+kidney,BDMAP_00003796,lesion (1-2 cm),ids_1-5000,1,1.3,1.0,437.3,2.5
+kidney,BDMAP_00000357,lesion (1-2 cm),ids_1-5000,2,1.3,0.8,395.0,2.5
+kidney,BDMAP_00003064,lesion (1-2 cm),ids_1-5000,1,1.3,1.2,236.7,5.0
+kidney,BDMAP_00001720,lesion (1-2 cm),ids_1-5000,2,1.2,0.6,520.7,2.5
+kidney,BDMAP_00004114,lesion (1-2 cm),ids_1-5000,1,1.2,0.6,515.3,2.5
+kidney,BDMAP_00002024,lesion (1-2 cm),ids_1-5000,1,1.2,0.6,399.3,3.0
+kidney,BDMAP_00004004,lesion (1-2 cm),ids_1-5000,1,1.1,0.5,420.8,2.5
+kidney,BDMAP_00002939,lesion (1-2 cm),ids_1-5000,1,1.0,0.4,252.2,1.5
+kidney,BDMAP_00001341,lesion (1-2 cm),ids_1-5000,1,1.0,0.5,359.7,5.0
+kidney,BDMAP_00000300,lesion (1-2 cm),ids_1-5000,2,1.0,0.4,415.3,0.7
+kidney,BDMAP_00005179,lesion (1-2 cm),ids_5001+,2,1.0,0.6,384.1,5.0
+kidney,BDMAP_00001566,healthy,ids_1-5000,0,0.0,0.0,412.4,2.5
+kidney,BDMAP_00000958,healthy,ids_1-5000,0,0.0,0.0,133.8,1.5
+kidney,BDMAP_00001593,healthy,ids_1-5000,0,0.0,0.0,318.7,7.5
+kidney,BDMAP_00004439,healthy,ids_1-5000,0,0.0,0.0,420.8,1.5
+kidney,BDMAP_00002423,healthy,ids_1-5000,0,0.0,0.0,237.3,0.8
+kidney,BDMAP_00001462,healthy,ids_1-5000,0,0.0,0.0,406.9,5.0
+kidney,BDMAP_00008456,healthy,ids_5001+,0,0.0,0.0,339.6,0.8
+kidney,BDMAP_00009044,healthy,ids_5001+,0,0.0,0.0,337.0,2.5
+kidney,BDMAP_00006718,healthy,ids_5001+,0,0.0,0.0,490.6,0.8
+kidney,BDMAP_00007124,healthy,ids_5001+,0,0.0,0.0,373.7,2.0
+kidney,BDMAP_00007259,healthy,ids_5001+,0,0.0,0.0,500.3,2.0
+kidney,BDMAP_00006291,healthy,ids_5001+,0,0.0,0.0,294.5,5.0
+kidney,BDMAP_00009141,healthy,ids_5001+,0,0.0,0.0,430.5,2.5
+kidney,BDMAP_00006644,healthy,ids_5001+,0,0.0,0.0,434.0,2.9999983
+kidney,BDMAP_00005634,healthy,ids_5001+,0,0.0,0.0,414.4,4.0
+liver,BDMAP_00002549,lesion (2-8 cm),ids_1-5000,1,8.0,239.3,1609.2,5.0
+liver,BDMAP_00001966,lesion (2-8 cm),ids_1-5000,7,8.0,146.6,1392.2,0.8
+liver,BDMAP_00002448,lesion (2-8 cm),ids_1-5000,1,7.4,101.6,1371.3,2.0
+liver,BDMAP_00001800,lesion (2-8 cm),ids_1-5000,2,7.4,68.6,1546.9,2.5
+liver,BDMAP_00000657,lesion (2-8 cm),ids_1-5000,1,7.3,132.5,1843.4,5.0
+liver,BDMAP_00002285,lesion (2-8 cm),ids_1-5000,1,7.0,77.4,2008.1,5.0
+liver,BDMAP_00002040,lesion (2-8 cm),ids_1-5000,5,6.8,124.0,1533.8,2.5
+liver,BDMAP_00005691,lesion (2-8 cm),ids_5001+,7,6.5,93.9,2004.5,3.0
+liver,BDMAP_00005021,lesion (2-8 cm),ids_5001+,1,6.4,78.2,2169.3,1.0
+liver,BDMAP_00003278,lesion (2-8 cm),ids_1-5000,1,6.3,58.8,2097.6,1.5
+liver,BDMAP_00002590,lesion (2-8 cm),ids_1-5000,1,6.2,69.4,2507.5,5.0
+liver,BDMAP_00004751,lesion (2-8 cm),ids_1-5000,6,6.1,56.5,1967.8,5.0
+liver,BDMAP_00003639,lesion (2-8 cm),ids_1-5000,3,6.0,57.3,2396.7,1.5
+liver,BDMAP_00008085,lesion (2-8 cm),ids_5001+,1,5.6,48.0,1542.7,3.0
+liver,BDMAP_00004701,lesion (2-8 cm),ids_1-5000,1,5.4,53.8,1870.9,5.0
+liver,BDMAP_00004788,lesion (2-8 cm),ids_1-5000,1,5.1,33.0,1579.1,2.5
+liver,BDMAP_00001567,lesion (2-8 cm),ids_1-5000,4,5.0,84.2,1443.0,0.8
+liver,BDMAP_00001323,lesion (2-8 cm),ids_1-5000,1,4.7,41.1,2465.0,1.5
+liver,BDMAP_00004694,lesion (2-8 cm),ids_1-5000,1,4.4,30.6,1199.6,7.5
+liver,BDMAP_00004292,lesion (2-8 cm),ids_1-5000,1,4.4,24.4,1728.4,1.5
+liver,BDMAP_00000866,lesion (2-8 cm),ids_1-5000,1,4.3,19.5,1401.3,5.0
+liver,BDMAP_00008344,lesion (2-8 cm),ids_5001+,1,4.3,9.1,1224.5,0.8
+liver,BDMAP_00005071,lesion (2-8 cm),ids_5001+,5,4.3,10.4,1224.3,2.5
+liver,BDMAP_00002047,lesion (2-8 cm),ids_1-5000,1,4.0,27.3,1491.5,5.0
+liver,BDMAP_00006779,lesion (2-8 cm),ids_5001+,1,4.0,16.5,1545.4,1.25
+liver,BDMAP_00001818,lesion (2-8 cm),ids_1-5000,1,3.9,20.7,1318.0,5.0
+liver,BDMAP_00003980,lesion (2-8 cm),ids_1-5000,1,3.3,13.6,1881.4,5.0
+liver,BDMAP_00000035,lesion (2-8 cm),ids_1-5000,1,3.3,7.1,1173.1,5.0
+liver,BDMAP_00003978,lesion (2-8 cm),ids_1-5000,1,3.3,17.0,2041.0,5.0
+liver,BDMAP_00000500,lesion (2-8 cm),ids_1-5000,3,3.1,13.4,1984.6,1.5
+liver,BDMAP_00002642,lesion (2-8 cm),ids_1-5000,1,3.0,11.4,1367.9,1.0
+liver,BDMAP_00001198,lesion (2-8 cm),ids_1-5000,6,2.9,14.3,1708.7,1.0
+liver,BDMAP_00002024,lesion (2-8 cm),ids_1-5000,2,2.9,2.3,1856.2,3.0
+liver,BDMAP_00002736,lesion (2-8 cm),ids_1-5000,4,2.9,10.3,1193.8,1.5
+liver,BDMAP_00004093,lesion (2-8 cm),ids_1-5000,1,2.9,9.2,1739.3,5.0
+liver,BDMAP_00007429,lesion (2-8 cm),ids_5001+,1,2.9,5.2,2118.6,0.8
+liver,BDMAP_00002841,lesion (2-8 cm),ids_1-5000,4,2.8,16.7,1598.9,0.8
+liver,BDMAP_00007524,lesion (2-8 cm),ids_5001+,2,2.7,5.8,2140.9,3.0
+liver,BDMAP_00003604,lesion (2-8 cm),ids_1-5000,1,2.6,5.8,1279.9,1.5
+liver,BDMAP_00002725,lesion (2-8 cm),ids_1-5000,3,2.5,17.7,1551.9,5.0
+liver,BDMAP_00000959,lesion (2-8 cm),ids_1-5000,1,2.5,2.3,1465.7,5.0
+liver,BDMAP_00004059,lesion (2-8 cm),ids_1-5000,1,2.4,5.9,1174.5,5.0
+liver,BDMAP_00001430,lesion (2-8 cm),ids_1-5000,1,2.4,0.8,1227.8,1.0
+liver,BDMAP_00001116,lesion (2-8 cm),ids_1-5000,1,2.4,4.9,1627.5,5.0
+liver,BDMAP_00000722,lesion (2-8 cm),ids_1-5000,5,2.4,5.2,1357.1,1.5
+liver,BDMAP_00002620,lesion (2-8 cm),ids_1-5000,1,2.3,5.3,1627.7,2.5
+liver,BDMAP_00002012,lesion (2-8 cm),ids_1-5000,2,2.2,4.0,1129.4,5.0
+liver,BDMAP_00001227,lesion (2-8 cm),ids_1-5000,3,2.2,1.8,1763.5,0.7
+liver,BDMAP_00003707,lesion (2-8 cm),ids_1-5000,1,2.2,5.3,1106.5,0.8
+liver,BDMAP_00008356,lesion (2-8 cm),ids_5001+,10,2.2,7.6,1190.0,0.8
+liver,BDMAP_00002105,lesion (2-8 cm),ids_1-5000,5,2.1,5.1,2262.5,1.0
+liver,BDMAP_00002030,lesion (2-8 cm),ids_1-5000,1,2.1,3.1,1460.6,1.5
+liver,BDMAP_00001759,lesion (2-8 cm),ids_1-5000,4,2.1,6.7,1128.3,2.0
+liver,BDMAP_00002072,lesion (2-8 cm),ids_1-5000,2,2.0,6.0,1881.5,5.0
+liver,BDMAP_00003206,lesion (2-8 cm),ids_1-5000,1,2.0,2.1,1827.9,0.7
+liver,BDMAP_00004332,lesion (2-8 cm),ids_1-5000,1,2.0,3.1,1665.7,0.7
+liver,BDMAP_00004501,lesion (2-8 cm),ids_1-5000,5,2.0,4.7,1260.9,2.5
+liver,BDMAP_00000440,lesion (2-8 cm),ids_1-5000,2,2.0,1.9,1417.2,1.5
+liver,BDMAP_00004683,lesion (2-8 cm),ids_1-5000,4,2.0,4.5,1616.1,5.0
+liver,BDMAP_00008555,lesion (2-8 cm),ids_5001+,1,2.0,0.4,1196.5,0.8
+liver,BDMAP_00000475,lesion (1-2 cm),ids_1-5000,1,1.9,1.3,1239.0,2.5
+liver,BDMAP_00003293,lesion (1-2 cm),ids_1-5000,3,1.9,4.2,976.4,5.0
+liver,BDMAP_00002161,lesion (1-2 cm),ids_1-5000,1,1.9,1.0,1809.7,1.5
+liver,BDMAP_00004562,lesion (1-2 cm),ids_1-5000,4,1.7,4.0,1868.4,1.25
+liver,BDMAP_00003228,lesion (1-2 cm),ids_1-5000,5,1.7,5.1,3541.9,2.5
+liver,BDMAP_00004618,lesion (1-2 cm),ids_1-5000,2,1.6,1.6,1198.7,5.0
+liver,BDMAP_00002999,lesion (1-2 cm),ids_1-5000,1,1.6,0.7,1347.2,1.0
+liver,BDMAP_00000330,lesion (1-2 cm),ids_1-5000,2,1.4,2.5,1593.0,2.5
+liver,BDMAP_00000849,lesion (1-2 cm),ids_1-5000,6,1.4,3.4,3031.9,5.0
+liver,BDMAP_00005044,lesion (1-2 cm),ids_5001+,2,1.4,1.3,781.8,3.0
+liver,BDMAP_00002218,lesion (1-2 cm),ids_1-5000,3,1.1,0.7,1364.8,2.5
+liver,BDMAP_00004731,lesion (1-2 cm),ids_1-5000,1,1.1,0.7,1132.4,2.5
+liver,BDMAP_00003801,lesion (1-2 cm),ids_1-5000,2,1.0,0.7,1586.7,2.5
+liver,BDMAP_00000792,lesion (1-2 cm),ids_1-5000,2,1.0,0.4,2291.4,2.5
+liver,BDMAP_00004979,lesion (1-2 cm),ids_1-5000,1,1.0,0.5,1578.6,3.0
+liver,BDMAP_00000119,healthy,ids_1-5000,0,0.0,0.0,1465.0,2.5
+liver,BDMAP_00001056,healthy,ids_1-5000,0,0.0,0.0,1702.6,1.0
+liver,BDMAP_00004018,healthy,ids_1-5000,0,0.0,0.0,1634.8,0.8
+liver,BDMAP_00002761,healthy,ids_1-5000,0,0.0,0.0,2042.4,1.0
+liver,BDMAP_00001193,healthy,ids_1-5000,0,0.0,0.0,2228.0,5.042735
+liver,BDMAP_00003681,healthy,ids_1-5000,0,0.0,0.0,2323.9,1.0
+liver,BDMAP_00005962,healthy,ids_5001+,0,0.0,0.0,1761.6,3.0
+liver,BDMAP_00006323,healthy,ids_5001+,0,0.0,0.0,1868.5,0.625
+liver,BDMAP_00007952,healthy,ids_5001+,0,0.0,0.0,1656.8,0.7
+liver,BDMAP_00005376,healthy,ids_5001+,0,0.0,0.0,1645.9,5.0
+liver,BDMAP_00005928,healthy,ids_5001+,0,0.0,0.0,845.7,1.6
+liver,BDMAP_00006745,healthy,ids_5001+,0,0.0,0.0,2099.6,0.8
+liver,BDMAP_00007734,healthy,ids_5001+,0,0.0,0.0,1369.8,0.8
+liver,BDMAP_00008701,healthy,ids_5001+,0,0.0,0.0,1734.0,3.0
+liver,BDMAP_00007301,healthy,ids_5001+,0,0.0,0.0,1403.9,3.0
+pancreas,BDMAP_00003336,lesion (2-8 cm),ids_1-5000,1,7.8,63.5,76.8,2.0
+pancreas,BDMAP_00009164,lesion (2-8 cm),ids_5001+,1,7.3,61.1,13.2,3.0
+pancreas,BDMAP_00008276,lesion (2-8 cm),ids_5001+,1,6.4,17.9,89.6,3.0
+pancreas,BDMAP_00006960,lesion (2-8 cm),ids_5001+,2,6.0,13.9,58.8,0.8
+pancreas,BDMAP_00001157,lesion (2-8 cm),ids_1-5000,1,5.1,21.4,168.5,2.5
+pancreas,BDMAP_00009190,lesion (2-8 cm),ids_5001+,3,5.1,11.5,60.9,3.0
+pancreas,BDMAP_00002577,lesion (2-8 cm),ids_1-5000,1,4.6,7.0,16.8,0.8
+pancreas,BDMAP_00000157,lesion (2-8 cm),ids_1-5000,1,4.4,13.2,46.7,2.5
+pancreas,BDMAP_00000744,lesion (2-8 cm),ids_1-5000,1,4.1,13.7,102.0,2.0
+pancreas,BDMAP_00001226,lesion (2-8 cm),ids_1-5000,1,4.1,16.1,86.5,3.0
+pancreas,BDMAP_00004206,lesion (2-8 cm),ids_1-5000,1,4.1,30.1,133.6,2.5
+pancreas,BDMAP_00001368,lesion (2-8 cm),ids_1-5000,1,3.9,21.6,75.6,2.5
+pancreas,BDMAP_00009202,lesion (2-8 cm),ids_5001+,1,3.9,12.1,77.3,3.0
+pancreas,BDMAP_00000154,lesion (2-8 cm),ids_1-5000,1,3.7,4.6,97.6,2.5
+pancreas,BDMAP_00002730,lesion (2-8 cm),ids_1-5000,2,3.6,14.3,58.0,5.0
+pancreas,BDMAP_00001823,lesion (2-8 cm),ids_1-5000,1,3.5,16.2,66.4,2.5
+pancreas,BDMAP_00000644,lesion (2-8 cm),ids_1-5000,1,3.2,10.6,131.5,2.5
+pancreas,BDMAP_00001196,lesion (2-8 cm),ids_1-5000,1,3.1,1.5,78.4,5.0
+pancreas,BDMAP_00000558,lesion (2-8 cm),ids_1-5000,1,3.1,7.4,64.0,2.5
+pancreas,BDMAP_00002855,lesion (2-8 cm),ids_1-5000,1,3.0,6.3,50.4,2.5
+pancreas,BDMAP_00005475,lesion (2-8 cm),ids_5001+,2,3.0,2.9,155.4,3.0
+pancreas,BDMAP_00003340,lesion (2-8 cm),ids_1-5000,1,2.9,4.9,15.0,2.5
+pancreas,BDMAP_00005784,lesion (2-8 cm),ids_5001+,1,2.9,3.7,97.2,0.7
+pancreas,BDMAP_00002934,lesion (2-8 cm),ids_1-5000,2,2.8,4.9,61.7,2.5
+pancreas,BDMAP_00003551,lesion (2-8 cm),ids_1-5000,1,2.8,5.7,91.6,2.5
+pancreas,BDMAP_00001092,lesion (2-8 cm),ids_1-5000,1,2.8,9.6,195.2,2.5
+pancreas,BDMAP_00004295,lesion (2-8 cm),ids_1-5000,1,2.7,5.5,64.5,2.5
+pancreas,BDMAP_00001806,lesion (2-8 cm),ids_1-5000,1,2.6,5.5,144.6,2.5
+pancreas,BDMAP_00000220,lesion (2-8 cm),ids_1-5000,1,2.6,4.5,86.9,2.5
+pancreas,BDMAP_00000430,lesion (2-8 cm),ids_1-5000,1,2.6,2.1,106.4,3.75
+pancreas,BDMAP_00001476,lesion (2-8 cm),ids_1-5000,1,2.6,10.3,95.7,5.0
+pancreas,BDMAP_00008239,lesion (2-8 cm),ids_5001+,2,2.6,9.3,94.7,5.0
+pancreas,BDMAP_00003436,lesion (2-8 cm),ids_1-5000,1,2.5,1.6,90.6,5.0
+pancreas,BDMAP_00004010,lesion (2-8 cm),ids_1-5000,4,2.5,12.2,59.3,5.0
+pancreas,BDMAP_00004921,lesion (2-8 cm),ids_1-5000,1,2.5,3.9,77.9,1.5
+pancreas,BDMAP_00004829,lesion (2-8 cm),ids_1-5000,1,2.5,4.3,29.8,2.5
+pancreas,BDMAP_00001628,lesion (2-8 cm),ids_1-5000,1,2.4,4.0,175.2,2.5
+pancreas,BDMAP_00003206,lesion (2-8 cm),ids_1-5000,1,2.4,4.1,75.7,0.7
+pancreas,BDMAP_00003035,lesion (2-8 cm),ids_1-5000,1,2.4,1.1,49.1,2.5902367
+pancreas,BDMAP_00003679,lesion (2-8 cm),ids_1-5000,1,2.4,2.7,63.5,1.5
+pancreas,BDMAP_00003440,lesion (2-8 cm),ids_1-5000,1,2.4,5.1,116.4,5.0
+pancreas,BDMAP_00002706,lesion (2-8 cm),ids_1-5000,1,2.3,6.0,114.8,5.0
+pancreas,BDMAP_00002945,lesion (2-8 cm),ids_1-5000,1,2.3,2.6,62.7,2.5
+pancreas,BDMAP_00004879,lesion (2-8 cm),ids_1-5000,1,2.2,2.1,51.2,2.5
+pancreas,BDMAP_00007328,lesion (2-8 cm),ids_5001+,2,2.2,4.5,55.4,5.0
+pancreas,BDMAP_00007001,lesion (2-8 cm),ids_5001+,2,2.2,2.7,52.3,0.7
+pancreas,BDMAP_00007582,lesion (2-8 cm),ids_5001+,1,2.2,1.7,55.7,3.0
+pancreas,BDMAP_00001351,lesion (2-8 cm),ids_1-5000,1,2.1,1.4,90.3,2.5
+pancreas,BDMAP_00002054,lesion (2-8 cm),ids_1-5000,2,2.1,2.4,54.3,1.5
+pancreas,BDMAP_00002145,lesion (2-8 cm),ids_1-5000,1,2.1,1.7,33.0,0.8
+pancreas,BDMAP_00005037,lesion (2-8 cm),ids_5001+,1,2.1,5.3,125.7,2.5
+pancreas,BDMAP_00006497,lesion (2-8 cm),ids_5001+,1,2.1,2.7,126.2,3.0
+pancreas,BDMAP_00005885,lesion (2-8 cm),ids_5001+,1,2.1,1.7,119.5,0.8
+pancreas,BDMAP_00006651,lesion (2-8 cm),ids_5001+,2,2.1,3.7,103.6,0.7
+pancreas,BDMAP_00000093,lesion (2-8 cm),ids_1-5000,1,2.0,1.6,47.4,2.5
+pancreas,BDMAP_00001102,lesion (2-8 cm),ids_1-5000,1,2.0,2.7,91.4,5.0
+pancreas,BDMAP_00005159,lesion (2-8 cm),ids_5001+,1,2.0,3.4,79.8,2.5
+pancreas,BDMAP_00006258,lesion (2-8 cm),ids_5001+,1,2.0,3.2,78.1,0.8
+pancreas,BDMAP_00007048,lesion (2-8 cm),ids_5001+,1,2.0,3.2,84.8,3.0
+pancreas,BDMAP_00005643,lesion (2-8 cm),ids_5001+,1,2.0,3.0,70.7,2.5
+pancreas,BDMAP_00003900,lesion (1-2 cm),ids_1-5000,1,1.9,1.7,110.7,2.5
+pancreas,BDMAP_00001684,lesion (1-2 cm),ids_1-5000,5,1.9,3.8,102.3,5.0
+pancreas,BDMAP_00008563,lesion (1-2 cm),ids_5001+,1,1.8,1.8,77.7,3.0
+pancreas,BDMAP_00006895,lesion (1-2 cm),ids_5001+,1,1.8,2.1,91.5,5.0
+pancreas,BDMAP_00004953,lesion (1-2 cm),ids_1-5000,1,1.7,1.5,81.2,2.0
+pancreas,BDMAP_00002216,lesion (1-2 cm),ids_1-5000,1,1.7,1.6,48.2,4.0
+pancreas,BDMAP_00002029,lesion (1-2 cm),ids_1-5000,1,1.7,2.1,22.2,1.5
+pancreas,BDMAP_00009193,lesion (1-2 cm),ids_5001+,1,1.7,1.9,62.5,5.0
+pancreas,BDMAP_00004959,lesion (1-2 cm),ids_1-5000,1,1.6,1.3,72.9,5.0
+pancreas,BDMAP_00007007,lesion (1-2 cm),ids_5001+,2,1.6,1.3,92.4,3.0000014
+pancreas,BDMAP_00003784,lesion (1-2 cm),ids_1-5000,1,1.5,1.3,65.5,2.5
+pancreas,BDMAP_00004109,lesion (1-2 cm),ids_1-5000,1,1.5,1.1,72.6,5.0
+pancreas,BDMAP_00002218,lesion (1-2 cm),ids_1-5000,2,1.3,1.3,77.4,2.5
+pancreas,BDMAP_00003217,lesion (1-2 cm),ids_1-5000,1,1.2,0.7,94.5,5.0
+pancreas,BDMAP_00000141,lesion (1-2 cm),ids_1-5000,1,1.2,0.3,61.1,3.0
+pancreas,BDMAP_00000067,healthy,ids_1-5000,0,0.0,0.0,26.6,0.8
+pancreas,BDMAP_00000551,healthy,ids_1-5000,0,0.0,0.0,71.0,5.0
+pancreas,BDMAP_00004594,healthy,ids_1-5000,0,0.0,0.0,73.1,3.0
+pancreas,BDMAP_00002590,healthy,ids_1-5000,0,0.0,0.0,107.2,5.0
+pancreas,BDMAP_00002987,healthy,ids_1-5000,0,0.0,0.0,59.2,3.0
+pancreas,BDMAP_00001232,healthy,ids_1-5000,0,0.0,0.0,37.8,0.8
+pancreas,BDMAP_00004035,healthy,ids_1-5000,0,0.0,0.0,37.3,1.5
+pancreas,BDMAP_00008476,healthy,ids_5001+,0,0.0,0.0,67.9,5.0
+pancreas,BDMAP_00008319,healthy,ids_5001+,0,0.0,0.0,79.0,3.0
+pancreas,BDMAP_00007713,healthy,ids_5001+,0,0.0,0.0,57.9,1.0
+pancreas,BDMAP_00008910,healthy,ids_5001+,0,0.0,0.0,97.4,2.0
+pancreas,BDMAP_00006538,healthy,ids_5001+,0,0.0,0.0,69.1,3.0000024
+pancreas,BDMAP_00008284,healthy,ids_5001+,0,0.0,0.0,103.9,0.8
+pancreas,BDMAP_00006238,healthy,ids_5001+,0,0.0,0.0,38.2,0.8
+pancreas,BDMAP_00005668,healthy,ids_5001+,0,0.0,0.0,109.4,3.0

@@ -1,5 +1,10 @@
 # Training-set mask QC: AbdomenAtlas 3.0 Mini, IID train seeds 0/1/2
 
+> **Note (rebuild):** this QC was run on the *original* seeds, now in `data/old/`. The seeds were
+> rebuilt from QC-clean reserve scans; see [`../train_set_rebuild/README.md`](../train_set_rebuild/README.md).
+> The scripts now default to the new `data/iid_train_labeled_seed*.csv`. To reproduce this report,
+> pass `--csv data/old/...` to `qc_train_masks.py` and `--set seedK=data/old/...` to `qc_report.py`.
+
 QC of the organ, sub-segment and lesion masks (and the CTs and headers) for every row of
 `data/iid_train_labeled_seed{0,1,2}.csv`. That is 450 rows = 433 unique (scan, organ) pairs on 427
 unique scans, read from `/home/rahuldeb5/datasets/AbdomenAtlasFiltered`.
