@@ -61,6 +61,7 @@ The **format issues below were deliberately not fixed in the data**. The IID tes
 ## 2. Other things to carry forward
 
 - **Unlabeled pool (semi-supervised):** build it from IID_train **minus** `data/iid_train_unlabeled_exclude.csv`, using the rows with `applies_to = all` plus those for the current seed, and minus that seed's labeled scans. That file holds test-set twins (leakage) and duplicates of the seed's labeled scans.
+- **Validation set:** `data/iid_train_val.csv` (60 scans, see `notes/val_set/README.md`). It is drawn from IID_train, so also remove it from every unlabeled pool, and don't reuse those reserve scans in a seed.
 - **Duplicates / leakage:** the metadata-based duplicate list (`iid_train_suspected_duplicates.csv`) isn't complete. It missed a bit-identical test twin (BDMAP_00002501 ↔ test BDMAP_00003580). For any new scans, run the voxel-level check `scripts/qc_find_duplicate_cts.py`. Duplicates can be stored with flipped or permuted axes, and a few are L/R mirror copies.
 - **The IID test set has its own issues.** It contains 4 internal duplicate pairs, and at least one L/R-mirrored copy (BDMAP_00002117). It was intentionally left untouched; keep this in mind when interpreting test metrics.
 - **Lesion masks vs organ masks:** in the rebuilt seeds every lesion lies inside or touches its organ mask. Unchecked scans (unlabeled pool, test set) often have pancreas or kidney masks carved out around the tumour. If you crop or sample on the organ, use **organ ∪ lesion**.
