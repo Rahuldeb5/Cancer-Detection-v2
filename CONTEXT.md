@@ -180,5 +180,5 @@ def load_case(ct_path, mask_paths):
 
 - **`src/`** holds the reviewed training code (order of use in `src/README.md`). `scripts/` holds the originals plus one-off data and QC scripts, and is git-ignored.
 - **`src/` is on deep since Dec 19.** Use it there from the repo root, not the older `scripts/` copies. It is a plain copy: sync it again after changing `src/`.
-- **Parked liver issues:** `NOTES.md`.
+- **Open pancreas checks and parked liver issues:** `NOTES.md`.
 - **`results/`** (git-ignored) holds the scores: `val_seed0/`, `test_seed0/`, `organ_dice_seed0/`.
