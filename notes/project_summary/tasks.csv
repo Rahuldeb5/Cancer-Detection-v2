@@ -1,0 +1,22 @@
+task_no,category,task,start_date,end_date,what_it_did,status
+1,Data preparation,AbdomenAtlas splits,2026-11-26,2026-11-26,Created the in-distribution (IID) test set and three labeled training seeds of 150 scans each (50 per organ). Extracted and checksum-verified only the needed scans.,Done
+2,Data preparation,Training mask QC,2026-11-26,2026-11-26,"Checked masks, headers and lesion sizes for all 450 rows. Found 11 training scans that were also in the test set, mirrored scans, lesions outside the organ mask and a mask-encoding trap.",Done
+3,Data preparation,Training seed rebuild,2026-11-26,2026-11-26,"Replaced 101 bad rows with clean reserve scans, keeping the same organ, label and cohort mix. The re-run QC found no test leakage. Also wrote an exclude list for the unlabeled pool.",Done
+4,Data preparation,Validation set,2026-11-29,2026-11-29,"Built one fixed set of 60 scans (20 per organ) from unused reserve scans, shared by all seeds.",Done
+5,Data preparation,Merlin download and QC,2026-11-30,2026-11-30,"Downloaded 2,874 unlabeled CTs and checked their format, orientation, duplicates and coverage. Dropped 15, leaving 2,859.",Done
+6,Data preparation,Merlin conversion,2026-11-30,2026-11-30,"Converted the CTs to the AbdomenAtlas format (RAS orientation, HU clipped to [-1000, 1000]), grouped them by organ and copied them to deep.",Done
+7,Model training,"Seed 0 lesion-only baselines (101, 102, 103)",2026-11-27,2026-11-27,"Trained one model per organ on 50 labeled CTs, predicting the lesion only. Fixed out-of-memory crashes along the way.",Done
+8,Model training,100 vs 250 epochs (103),2026-11-28,2026-11-29,"Tested shorter training on pancreas. Validation Dice was 0.163 at 100 epochs and 0.258 at 250, so 250 was kept.",Done
+9,Model training,"Seed 1 baselines (111, 112, 113)",2026-11-28,2026-11-30,Repeated the baselines on seed 1. Kidney finished; liver and pancreas were moved to deep and stopped around epoch 40.,Partial
+10,Model training,TotalSegmentator organ masks,2026-11-30,2026-11-30,"Generated liver, pancreas and kidney masks for the 150 seed 0 rows. Lesion classes were deliberately not used.",Done
+11,Model training,"Organ + lesion models (201, 202, 203)",2026-11-30,2026-12-01,"Trained models to predict the organ and the lesion together, using region-based (sigmoid) outputs.",Done
+12,Model training,Multi-class pancreas model (303),2026-12-01,2026-12-01,"Used the same data as 203 with a 3-class softmax, to compare the two output designs.",Done
+13,Self-training on Merlin,Low-memory prediction tools,2026-12-01,2026-12-02,Wrote custom preprocessing and prediction scripts with memory limits. Their output matched stock nnU-Net except for a few borderline voxels.,Done
+14,Self-training on Merlin,Pseudo-labels from 103,2026-12-01,2026-12-02,"Predicted lesions on 997 Merlin pancreas CTs, then re-ran to save lesion logits too.",Done
+15,Self-training on Merlin,Lesion-only student (403),2026-12-01,2026-12-02,Trained from scratch on 50 real cases (repeated 5x) plus 997 unfiltered pseudo-labels from 103. It did much worse than 103.,Done
+16,Self-training on Merlin,Pseudo-labels from 303,2026-12-02,2026-12-03,Predicted full pancreas + lesion maps on the same 997 CTs. 435 (43.6%) had a predicted lesion.,Done
+17,Self-training on Merlin,Organ + lesion student (503),2026-12-03,2026-12-03,"Used the same recipe as 403, with 303 as the teacher. It has the best test lesion Dice so far.",Done
+18,Evaluation,Validation scoring,2026-12-01,2026-12-03,"Scored all nine seed 0 models on Dice, lesions detected and false positives.",Done
+19,Evaluation,"Pancreas test, lesion scans",2026-12-02,2026-12-03,Ran the five pancreas models on the 110 test scans with a pancreatic lesion.,Done
+20,Evaluation,"Pancreas test, healthy scans",2026-12-02,2026-12-03,Ran the same models on 110 randomly sampled healthy scans to measure false alarms.,Done
+21,Evaluation,Pancreas organ Dice,2026-12-03,2026-12-03,Compared 303 and 503 against the AbdomenAtlas pancreas masks. No real difference (both about 0.77 on lesion scans and 0.80 on healthy scans).,Done
