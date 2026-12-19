@@ -1,0 +1,5 @@
+organ,model,description,mean_lesion_dice,lesion_scans_total
+kidney,101,lesion-only,0.453,16
+kidney,201,organ + lesion (region),0.614,16
+liver,102,lesion-only,0.531,16
+liver,202,organ + lesion (region),0.519,16

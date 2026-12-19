@@ -4,3 +4,7 @@ scripts
 *.png
 
 .env
+
+results/
+
+logs/

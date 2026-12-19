@@ -1,0 +1,6 @@
+model,description,mean_lesion_dice,lesion_scans_detected,lesion_scans_total,healthy_scans_no_false_alarm,healthy_scans_total,healthy_no_false_alarm_pct
+103,lesion-only,0.156,46,110,47,110,42.7
+203,organ + lesion (region),0.201,57,110,92,110,83.6
+303,organ + lesion (softmax),0.210,55,110,92,110,83.6
+403,lesion-only student of 103,0.058,30,110,1,110,0.9
+503,organ + lesion student of 303,0.234,73,110,68,110,61.8
