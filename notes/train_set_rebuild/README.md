@@ -17,7 +17,7 @@ Slice thickness now matches the CT affine in 100 % of rows.
 | where | change |
 |---|---|
 | `data/iid_train_labeled_seed{0,1,2}.csv` | 101 rows replaced (seed0: 38, seed1: 36, seed2: 27). `slice thickness (mm)` recomputed from the affine (34 rows corrected). All other values are copied verbatim from the original or reserve CSV. |
-| `data/iid_train_unlabeled_exclude.csv` | **new.** 180 scans to keep out of the unlabeled pool (§6). |
+| `data/iid_train_unlabeled_exclude.csv` | **new.** 240 scans (incl. the 60 val scans, added 2026-12-19) to keep out of the unlabeled pool (§6). |
 | `/home/rahuldeb5/datasets/AbdomenAtlasFiltered` | +262 reserve scans extracted (CT + all masks, sha256- and CRC-verified). −92 scans that no seed, the test set or the reserve references any more (`removed_scans.csv`). Now 1,523 scans = new seeds ∪ IID test ∪ reserve; `bdmap_ids.txt` updated. |
 | `/home/rahuldeb5/datasets/AbdomenAtlas3.0Mini/{image,mask}_only/*.tar.gz` | **kept** this time, so the removed scans or more reserve scans can be re-extracted. |
 
@@ -166,7 +166,7 @@ In each case the other copy is on that seed's unlabeled exclude list.
 The semi-supervised unlabeled pool comes from IID_train, so it can reintroduce what the
 labeled seeds removed. Columns are `BDMAP ID`, `applies_to` and `reason`.
 
-- **`applies_to = all` (122 scans):** the 121 scans in `iid_train_exclude_test_twins.csv`, plus
+- **`applies_to = all` (182 scans):** the 60 validation scans (added 2026-12-19), the 121 scans in `iid_train_exclude_test_twins.csv`, plus
   BDMAP_00002501 (the voxel-verified test twin the metadata rule missed). Keep these out of every
   run.
 - **`applies_to = seedK` (19–22 per seed):** suspected (metadata) or voxel-verified twins of

@@ -5,14 +5,16 @@ with mem_slot(need_gb):   # blocks until a slot is free AND MemAvailable >= need
 
 * Slots are flock()ed files in $MEMGUARD_DIR (default /dev/shm/nnunet_memguard), so all processes on the
   machine (several GPUs, preprocessing and export workers) share them; a crashed process releases its lock.
-* The free-RAM check is done while holding the slot and subtracts the needs announced by the other held slots,
-  so two steps cannot both be admitted on the same free RAM.
+* The free-RAM check subtracts the needs announced by the other held slots. Check and announcement happen under
+  one machine-wide lock (admit.lock), so two steps cannot both be admitted on the same free RAM.
+* A need that can never fit (need_gb + reserve > total RAM) raises MemoryError; long waits are reported.
 * set_oom_priority(): raise oom_score_adj (allowed without root) so that, if the kernel ever has to kill
   something, it picks a prediction worker and not training, sshd or the desktop.
 """
 import contextlib
 import fcntl
 import os
+import sys
 import time
 
 DIR = os.environ.get("MEMGUARD_DIR", "/dev/shm/nnunet_memguard")
@@ -20,12 +22,23 @@ SLOTS = int(os.environ.get("MEMGUARD_SLOTS", "2"))
 RESERVE_GB = float(os.environ.get("MEMGUARD_RESERVE_GB", "4"))
 
 
-def mem_available_gb() -> float:
+WARN_EVERY_S = 300
+
+
+def _meminfo_gb(key: str) -> float:
     with open("/proc/meminfo") as fh:
         for line in fh:
-            if line.startswith("MemAvailable:"):
+            if line.startswith(key + ":"):
                 return int(line.split()[1]) / 1048576
     return 0.0
+
+
+def mem_available_gb() -> float:
+    return _meminfo_gb("MemAvailable")
+
+
+def mem_total_gb() -> float:
+    return _meminfo_gb("MemTotal")
 
 
 def set_oom_priority(score: int = 800) -> None:
@@ -65,10 +78,11 @@ def _reserved_by_others(mine: int) -> float:
     return tot
 
 
-@contextlib.contextmanager
-def mem_slot(need_gb: float, poll_s: float = 3.0):
-    os.makedirs(DIR, exist_ok=True)
-    while True:
+def _try_admit(need_gb: float):
+    """fd of the slot now held for need_gb, or None if no slot is free or RAM is short."""
+    gate = os.open(os.path.join(DIR, "admit.lock"), os.O_CREAT | os.O_RDWR, 0o666)
+    try:
+        fcntl.flock(gate, fcntl.LOCK_EX)  # held for milliseconds; a crashed holder releases it
         for i in range(SLOTS):
             fd = os.open(os.path.join(DIR, f"slot{i}"), os.O_CREAT | os.O_RDWR, 0o666)
             try:
@@ -78,14 +92,34 @@ def mem_slot(need_gb: float, poll_s: float = 3.0):
                 continue
             if mem_available_gb() - _reserved_by_others(i) >= need_gb + RESERVE_GB:
                 _write(fd, need_gb)
-                try:
-                    yield
-                finally:
-                    _write(fd, 0.0)
-                    fcntl.flock(fd, fcntl.LOCK_UN)
-                    os.close(fd)
-                return
+                return fd
             fcntl.flock(fd, fcntl.LOCK_UN)
             os.close(fd)
-            break  # slot free but RAM short: wait
+            return None  # slot free but RAM short
+        return None
+    finally:
+        fcntl.flock(gate, fcntl.LOCK_UN)
+        os.close(gate)
+
+
+@contextlib.contextmanager
+def mem_slot(need_gb: float, poll_s: float = 3.0):
+    os.makedirs(DIR, exist_ok=True)
+    total = mem_total_gb()
+    if need_gb + RESERVE_GB > total:
+        raise MemoryError(f"memguard: step needs {need_gb:.1f} GB + {RESERVE_GB:.1f} GB reserve, "
+                          f"but this machine has {total:.1f} GB RAM in total")
+    t0 = warned = time.time()
+    while (fd := _try_admit(need_gb)) is None:
+        if time.time() - warned >= WARN_EVERY_S:
+            warned = time.time()
+            print(f"memguard: pid {os.getpid()} waiting {(warned - t0) / 60:.0f} min for {need_gb:.1f} GB + "
+                  f"{RESERVE_GB:.1f} GB reserve ({mem_available_gb():.1f} GB available, {SLOTS} slots)",
+                  file=sys.stderr, flush=True)
         time.sleep(poll_s)
+    try:
+        yield
+    finally:
+        _write(fd, 0.0)
+        fcntl.flock(fd, fcntl.LOCK_UN)
+        os.close(fd)

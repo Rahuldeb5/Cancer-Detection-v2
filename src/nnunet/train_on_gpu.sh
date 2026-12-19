@@ -15,6 +15,7 @@ CAP=$(nvidia-smi --query-gpu=compute_cap --format=csv,noheader -i "$GPU")
 if [[ -z "${nnUNet_compile_override:-}" ]]; then
   if awk "BEGIN{exit !($CAP >= 7.0)}"; then export nnUNet_compile=t; else export nnUNet_compile=f; fi
 fi
+mkdir -p "$NNUNET_ROOT/logs" "$NNUNET_ROOT/exports"
 LOG=$NNUNET_ROOT/logs/train_${ID}_${TR}.log
 name=$(basename "$(ls -d "$nnUNet_preprocessed"/Dataset${ID}_*)")
 FOLD_DIR=$nnUNet_results/$name/${TR}__nnUNetPlans__3d_fullres/fold_all

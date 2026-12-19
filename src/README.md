@@ -23,5 +23,9 @@ Run everything from the repo root, after `source src/nnunet/env.sh` (it detects 
 - `eval_val.py`: skips nnU-Net's own summary for organ + lesion models, where it compared the wrong classes.
 - `train_no_final_val.py`: also works with the default `nnUNetTrainer`.
 - `train_seed.sh`: resumes an interrupted run. `train_on_gpu.sh`: refuses to overwrite an existing model without `--c`.
-- `run_503_seed0.sh`: failed checks stop the run, and GPU1 no longer waits for training to finish.
+- `run_503_seed0.sh`: failed checks and early training failures stop the run, and GPU1 no longer waits for training to finish.
 - `env.sh`: one file for both machines.
+- `memguard.py`: two jobs can no longer be admitted on the same free RAM. Stops if a step can never fit in RAM, and reports long waits.
+- `preprocess_lowmem.py`: `--link_from` also copies the teacher's `dataset_fingerprint.json`, which training needs.
+- `run_totalseg.py`: an existing mask with unexpected labels stops the run instead of being deleted.
+- `prepare_merlin.py`: removes links to scans that were excluded later.

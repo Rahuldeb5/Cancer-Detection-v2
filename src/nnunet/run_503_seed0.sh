@@ -52,7 +52,7 @@ def f(p):
 fs = sorted(glob.glob("$M/*_seg.nii.gz"))
 with ProcessPoolExecutor(4) as ex: r = list(ex.map(f, fs, chunksize=8))
 with open("$M/pseudo_stats.csv", "w") as fh:
-    fh.write("id,pancreas_cm3,lesion_cm3\n"); fh.writelines(f"{a},{b:.2f},{c:.2f}\n" for a, b, c in r)
+    fh.write("id,pancreas_cm3,lesion_cm3\n"); fh.writelines(f"{a},{b:.4f},{c:.4f}\n" for a, b, c in r)
 les = np.array([c for _, _, c in r]); org = np.array([b for _, b, _ in r])
 print(f"pseudo-masks: {len(r)} scans; with lesion {int((les > 0).sum())} ({(les > 0).mean():.1%}), lesion cm3 median "
       f"(where present) {np.median(les[les > 0]) if (les > 0).any() else 0:.2f}; empty pancreas {int((org == 0).sum())}, "
@@ -112,16 +112,21 @@ log "preprocessed: $n_img images, $n_seg segs, $n_pkl pkl (expected 1247 each)"
 
 # ---- 6. train on GPU0; meanwhile 303 organ maps on GPU1
 log "6. train 503 on GPU0; GPU1: 303 --save_seg on val + test sets"
-$S/train_on_gpu.sh 503 0 > /dev/null 2>&1 & PT=$!
+CK=$N/nnUNet_results/$DS/${TR}__nnUNetPlans__3d_fullres/fold_all/checkpoint_final.pth
+TL=$N/logs/train_503_driver.log; PT=""
+if [[ -f $CK ]]; then log "503 already has checkpoint_final.pth, skipping training"
+else $S/train_on_gpu.sh 503 0 > $TL 2>&1 & PT=$!; fi
 OS=$N/predictions/organ_seg; EXTRA=""
-sleep 600   # let training start (data loaders, compile) before the GPU1 job adds load
+if [[ -n $PT ]]; then
+  sleep 600   # let training start (data loaders, compile) before the GPU1 job adds load
+  kill -0 $PT 2>/dev/null || die "training stopped within 10 min (see $TL)"
+fi
 predict 303 $N/val_set/pancreas/images $OS/val_pancreas/${T}__${TR} organ303_val 1
 for SET in pancreas_lesion pancreas_healthy110_s0; do
   predict 303 $N/test_set/$SET/images $OS/$SET/${T}__${TR} organ303_$SET 1
 done
-wait $PT
-CK=$N/nnUNet_results/$DS/${TR}__nnUNetPlans__3d_fullres/fold_all/checkpoint_final.pth
-[[ -f $CK ]] || die "no checkpoint_final.pth for 503"
+if [[ -n $PT ]]; then wait $PT || log "WARNING: train_on_gpu.sh failed (see $TL)"; fi
+[[ -f $CK ]] || die "no checkpoint_final.pth for 503 (see $TL)"
 log "training done"
 
 # ---- 7. evaluation (lesions)

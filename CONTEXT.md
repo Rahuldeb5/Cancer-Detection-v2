@@ -85,7 +85,7 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 - **AbdomenAtlas unlabeled pool (not planned; rules if ever needed):** `IID_train` minus `data/iid_train_unlabeled_exclude.csv` (`applies_to = all` + current seed), minus `iid_train_val.csv`, minus that seed's labeled scans. The full IID_train list is not in the repo, and most of its scans are not on disk.
 - **Duplicates:** metadata checks miss twins (e.g. `BDMAP_00002501 ↔ test BDMAP_00003580`). Run `scripts/qc_find_duplicate_cts.py` on any new scans; copies can be flipped, permuted or L/R mirrored. `IID_test` has 4 internal duplicate pairs and at least one L/R mirror (`BDMAP_00002117`), left as is.
 - **Reserve is nearly used up.** After the seeds and val, no clean row is left for liver 2–8 cm, liver healthy or pancreas 2–8 cm. Clean 1–2 cm rows left: pancreas 5, liver 2, kidney 7. Kidney 2–8 cm has 16.
-- **Changing a seed:** use `scripts/rebuild_train_seeds.py`, then re-run the final QC (`notes/train_set_rebuild/README.md` §8). It doesn't know about the val set, so exclude those 60 scans by hand.
+- **Changing a seed:** use `scripts/rebuild_train_seeds.py`, then re-run the final QC (`notes/train_set_rebuild/README.md` §8). It skips the 60 val scans and adds them to the unlabeled exclude list.
 
 **Mask & CT format traps** (in the seeds AND `IID_test`; NOT fixed on disk):
 
@@ -179,6 +179,6 @@ def load_case(ct_path, mask_paths):
 ## Code & Workflow
 
 - **`src/`** holds the reviewed training code (order of use in `src/README.md`). `scripts/` holds the originals plus one-off data and QC scripts, and is git-ignored.
-- **`src/` is not on deep yet.** deep still runs its own `scripts/`.
-- **Dead image links on deep:** the `imagesTr` links of 101, 102 and 103 point to PC paths. Preprocessed data for 103 is fine, but relink before preprocessing from raw. The `src/` version writes relative links.
+- **`src/` is on deep since Dec 19.** Use it there from the repo root, not the older `scripts/` copies. It is a plain copy: sync it again after changing `src/`.
+- **Parked liver issues:** `NOTES.md`.
 - **`results/`** (git-ignored) holds the scores: `val_seed0/`, `test_seed0/`, `organ_dice_seed0/`.

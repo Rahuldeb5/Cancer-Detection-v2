@@ -10,7 +10,8 @@ Modes
   preprocess:  python preprocess_lowmem.py -d 403 [-np 2] [--ids_file F] [--out DIR] [--stock]
                (default out: $nnUNet_preprocessed/<dataset>/<data_identifier>; resumable via <out>/../_done_<name>.txt)
   link:        python preprocess_lowmem.py -d 403 --link_from <preprocessed dir of teacher> --ids_file real_ids.txt
-               --repeat 5   -> <ID> and <ID>_r1.._r4 .b2nd/_seg.b2nd/.pkl symlinked to the teacher's files
+               --repeat 5   -> <ID> and <ID>_r1.._r4 .b2nd/_seg.b2nd/.pkl symlinked to the teacher's files;
+               also copies the teacher's dataset_fingerprint.json if the dataset has none (the trainer needs it)
   compare:     python preprocess_lowmem.py --compare DIR_A DIR_B --ids a b c   (exact: arrays and properties)
 """
 import argparse
@@ -80,6 +81,9 @@ def preprocess(args):
     if not (pre / "dataset.json").exists():  # as nnUNetv2_preprocess does
         shutil.copy(raw / "dataset.json", pre / "dataset.json")
     dj = load_json(str(pre / "dataset.json"))
+    if not (pre / "dataset_fingerprint.json").exists():
+        print(f"WARNING: {pre}/dataset_fingerprint.json is missing; nnU-Net training will crash at the start "
+              "without it (copy the teacher's, or use --link_from)", flush=True)
     out = args.out or pre / cm.data_identifier
     out.mkdir(parents=True, exist_ok=True)
     dataset = get_filenames_of_train_images_and_targets(str(raw), dj)
@@ -116,6 +120,10 @@ def link(args):
     out = args.out or pre / cm.data_identifier
     out.mkdir(parents=True, exist_ok=True)
     src = args.link_from.resolve()
+    fp = pre / "dataset_fingerprint.json"
+    if not fp.exists():
+        shutil.copyfile(src.parent / "dataset_fingerprint.json", fp)
+        print(f"copied dataset_fingerprint.json from {src.parent}", flush=True)
     n = 0
     with open(done_file(out), "a") as df:
         for i in args.ids_file.read_text().split():

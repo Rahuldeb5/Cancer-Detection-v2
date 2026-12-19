@@ -8,14 +8,15 @@ Research constraint: no lesion information from outside models may enter the pip
     (e.g. kidney_cyst_*) -> write STOP_UNEXPECTED_LABELS.txt and exit with code 2.
 
 Runs in its own venv (TotalSegmentator pins its own nnunetv2/torch). Usage stats must be disabled
-in $TOTALSEG_HOME_DIR/config.json before the first run (see src/totalseg/README.md).
+in $TOTALSEG_HOME_DIR/config.json before the first run ("send_usage_stats": false).
 
 Per input <ID>_0000.nii.gz (or <ID>.nii.gz) writes
     <output_dir>/masks/<ID>.nii.gz        multilabel (--ml), same grid as the input
     <output_dir>/reports/<ID>.json        TotalSegmentator run report (--report)
     <output_dir>/timing.csv               seconds per case
     <output_dir>/failures.log             failed cases (the run continues)
-Cases whose verified output already exists are skipped, so the job can be resumed.
+Cases whose verified output already exists are skipped, so the job can be resumed. Existing outputs that are
+broken are redone; existing outputs with unexpected labels stop the run like new ones (the file is kept).
 
 Usage:
     CUDA_VISIBLE_DEVICES=2 python run_totalseg.py --input_dir CTs/ --output_dir out/ --device gpu [--ids a b] [--limit 5]
@@ -85,6 +86,11 @@ def main():
             sys.exit(f"inputs not found for {sorted(missing)}")
     print(f"{len(inputs)} inputs", flush=True)
 
+    def stop(bid, e):
+        stop_file.write_text(f"{bid}: {e}\n")
+        print(f"STOP {bid}: {e}", flush=True)
+        sys.exit(2)
+
     timing_path = args.output_dir / "timing.csv"
     new_timing = not timing_path.exists()
     n_done = 0
@@ -99,7 +105,9 @@ def main():
                 try:
                     verify(out, p)
                     continue  # already done
-                except Exception:  # noqa: BLE001 - redo broken outputs
+                except Exception as e:  # noqa: BLE001 - redo broken outputs
+                    if "UNEXPECTED_LABELS" in str(e):
+                        stop(bid, e)
                     out.unlink()
             if args.limit is not None and n_done >= args.limit:
                 break
@@ -116,9 +124,7 @@ def main():
                 tmp.rename(out)
             except ValueError as e:
                 if "UNEXPECTED_LABELS" in str(e):
-                    stop_file.write_text(f"{bid}: {e}\n")
-                    print(f"STOP {bid}: {e}", flush=True)
-                    sys.exit(2)
+                    stop(bid, e)
                 ff.write(f"{bid}\t{e!r}\n"); ff.flush()
                 print(f"FAILED {bid}: {e}", flush=True)
                 continue

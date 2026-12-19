@@ -18,7 +18,8 @@ far narrower than [-1000, 1000]), but it makes Merlin byte-format-identical to A
 
 No z-downsampling: the largest Merlin scan is 250M voxels (< prepare_nnunet_raw's 300M threshold).
 
-Re-runnable: outputs that exist with the expected shape are skipped.
+Re-runnable: outputs that exist with the expected shape are skipped, and pool links of scans that are no longer
+selected (e.g. newly added to merlin_exclude.csv) are removed (not with --limit).
 Usage:  python src/nnunet/prepare_merlin.py [--workers 6] [--limit N]
 """
 import argparse
@@ -103,6 +104,13 @@ def main():
                 if link.is_symlink() or link.exists():
                     link.unlink()
                 link.symlink_to(Path("..") / ".." / "merlin_canonical" / f"{s}_0000.nii.gz")
+        if args.limit is None:
+            keep = {f"{s}_0000.nii.gz" for s in sids if org in info[s]["organs"]}
+            stale = [p for p in pool.glob("*_0000.nii.gz") if p.is_symlink() and p.name not in keep]
+            for p in stale:
+                p.unlink()
+            if stale:
+                print(f"merlin_pool/{org}: removed {len(stale)} stale links: {sorted(p.name for p in stale)}")
         print(f"merlin_pool/{org}: {sum(org in info[s]['organs'] for s in sids)} scans")
 
     rows.sort(key=lambda r: r["study_id"])
