@@ -1,0 +1,221 @@
+study_id,split,organs,category,severity,detail
+AC4214d80,test,liver,SPINE_RECON,HIGH,"in-plane 0.297 mm -> FOV 152 mm, spine-centred bone-kernel series"
+AC423d938,test,kidneys,SPINE_RECON,HIGH,"in-plane 0.299 mm -> FOV 153 mm, spine-centred bone-kernel series"
+AC423e010,test,liver,SPINE_RECON,HIGH,"in-plane 0.229 mm -> FOV 117 mm, spine-centred bone-kernel series"
+AC424276b,train,liver,SPINE_RECON,HIGH,"in-plane 0.330 mm -> FOV 169 mm, spine-centred bone-kernel series"
+AC4243456,train,liver,SPINE_RECON,HIGH,"in-plane 0.277 mm -> FOV 142 mm, spine-centred bone-kernel series"
+AC4243b14,train,kidneys,SPINE_RECON,HIGH,"in-plane 0.270 mm -> FOV 138 mm, spine-centred bone-kernel series"
+AC4243b56,train,liver;kidneys,SPINE_RECON,HIGH,"in-plane 0.315 mm -> FOV 161 mm, spine-centred bone-kernel series"
+AC4244c35,test,pancreas,SPINE_RECON,HIGH,"in-plane 0.322 mm -> FOV 165 mm, spine-centred bone-kernel series"
+AC4214836,train,kidneys,SHORT_Z_COVERAGE,MEDIUM,240 mm
+AC423bf66,test,kidneys,SHORT_Z_COVERAGE,MEDIUM,122 mm
+AC423d29a,train,liver,SHORT_Z_COVERAGE,MEDIUM,220 mm
+AC423dbed,val,pancreas,SHORT_Z_COVERAGE,MEDIUM,209 mm
+AC42436cf,test,kidneys,SHORT_Z_COVERAGE,MEDIUM,206 mm
+AC4244d7a,val,kidneys,SHORT_Z_COVERAGE,MEDIUM,184 mm
+AC423ee89,val,pancreas,VERY_NOISY,MEDIUM,extremely noisy sharp-kernel image; organ boundaries barely visible
+AC421367a,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC42137e9,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC4213f53,val,liver;kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -895 HU: noisy / sharp-kernel image, values are HU"
+AC4213f67,train,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4214836,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4214d80,test,liver,AIR_PEAK_SHIFTED,LOW,"air peak -815 HU: noisy / sharp-kernel image, values are HU"
+AC4215508,train,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC4215655,train,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4215675,train,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC421567d,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC421654a,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC42169ff,train,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423bdd2,train,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423beed,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC423c099,train,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423c16e,train,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423c4e6,val,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423c5ea,test,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423cdbc,test,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423cdc0,test,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423d299,train,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423d574,val,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC423d92e,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423d938,test,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -835 HU: noisy / sharp-kernel image, values are HU"
+AC423dfe8,train,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423e010,test,liver,AIR_PEAK_SHIFTED,LOW,"air peak -845 HU: noisy / sharp-kernel image, values are HU"
+AC423e1ec,val,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423e247,train,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423e7b2,train,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423e862,val,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423eebf,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423f408,val,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423f46d,train,liver,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC423f549,test,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423fb64,test,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423fc4c,train,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC42409f2,test,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4240a59,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC4240e74,train,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC4241652,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4241786,test,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4241a4f,val,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4241d7b,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC42421ad,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC4242399,test,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC42423db,test,liver,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC42426cf,test,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC424281d,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC42429c5,val,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -895 HU: noisy / sharp-kernel image, values are HU"
+AC4243456,train,liver,AIR_PEAK_SHIFTED,LOW,"air peak -865 HU: noisy / sharp-kernel image, values are HU"
+AC4243965,test,liver,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4243a75,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4243ad9,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4243b56,train,liver;kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -805 HU: noisy / sharp-kernel image, values are HU"
+AC4243c30,train,kidneys,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4243cc5,train,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC42442a3,val,liver,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC4244c35,test,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -805 HU: noisy / sharp-kernel image, values are HU"
+AC42459cd,val,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -905 HU: noisy / sharp-kernel image, values are HU"
+AC4214d80,test,liver,AP_SUSPECT,LOW,bone centroid +22.3 vox anterior of body centre
+AC421564d,train,pancreas,AP_SUSPECT,LOW,bone centroid +4.3 vox anterior of body centre
+AC4215c6c,test,kidneys,AP_SUSPECT,LOW,bone centroid +5.5 vox anterior of body centre
+AC4215c8e,train,liver,AP_SUSPECT,LOW,bone centroid +7.4 vox anterior of body centre
+AC4215e22,train,pancreas,AP_SUSPECT,LOW,bone centroid +2.6 vox anterior of body centre
+AC42163db,train,liver,AP_SUSPECT,LOW,bone centroid +0.4 vox anterior of body centre
+AC4216bb8,val,liver,AP_SUSPECT,LOW,bone centroid +0.8 vox anterior of body centre
+AC4216e28,test,pancreas;kidneys,AP_SUSPECT,LOW,bone centroid +7.5 vox anterior of body centre
+AC423c0a9,train,pancreas,AP_SUSPECT,LOW,bone centroid +0.1 vox anterior of body centre
+AC423c51e,train,pancreas,AP_SUSPECT,LOW,bone centroid +3.1 vox anterior of body centre
+AC423c566,train,pancreas,AP_SUSPECT,LOW,bone centroid +1.1 vox anterior of body centre
+AC423cddf,val,pancreas;kidneys,AP_SUSPECT,LOW,bone centroid +0.4 vox anterior of body centre
+AC423d938,test,kidneys,AP_SUSPECT,LOW,bone centroid +8.8 vox anterior of body centre
+AC423da46,train,liver,AP_SUSPECT,LOW,bone centroid +5.3 vox anterior of body centre
+AC423dca9,train,pancreas,AP_SUSPECT,LOW,bone centroid +1.3 vox anterior of body centre
+AC423e010,test,liver,AP_SUSPECT,LOW,bone centroid +21.6 vox anterior of body centre
+AC423e2d0,train,liver,AP_SUSPECT,LOW,bone centroid +2.1 vox anterior of body centre
+AC423e6b9,train,pancreas,AP_SUSPECT,LOW,bone centroid +1.5 vox anterior of body centre
+AC423e7a7,test,liver,AP_SUSPECT,LOW,bone centroid +2.0 vox anterior of body centre
+AC423e869,test,kidneys,AP_SUSPECT,LOW,bone centroid +10.3 vox anterior of body centre
+AC423ee60,train,kidneys,AP_SUSPECT,LOW,bone centroid +1.8 vox anterior of body centre
+AC423efff,val,liver,AP_SUSPECT,LOW,bone centroid +8.4 vox anterior of body centre
+AC423f020,test,pancreas,AP_SUSPECT,LOW,bone centroid +2.5 vox anterior of body centre
+AC423f552,train,kidneys,AP_SUSPECT,LOW,bone centroid +7.2 vox anterior of body centre
+AC423f66a,val,pancreas,AP_SUSPECT,LOW,bone centroid +3.6 vox anterior of body centre
+AC423f720,test,pancreas,AP_SUSPECT,LOW,bone centroid +0.4 vox anterior of body centre
+AC423fbe8,test,liver,AP_SUSPECT,LOW,bone centroid +0.8 vox anterior of body centre
+AC4240807,train,pancreas,AP_SUSPECT,LOW,bone centroid +1.3 vox anterior of body centre
+AC424094c,train,pancreas,AP_SUSPECT,LOW,bone centroid +0.4 vox anterior of body centre
+AC42409a7,val,liver,AP_SUSPECT,LOW,bone centroid +1.1 vox anterior of body centre
+AC4240ecd,test,pancreas;liver,AP_SUSPECT,LOW,bone centroid +1.2 vox anterior of body centre
+AC4241062,test,kidneys,AP_SUSPECT,LOW,bone centroid +2.7 vox anterior of body centre
+AC4241128,train,pancreas,AP_SUSPECT,LOW,bone centroid +4.4 vox anterior of body centre
+AC4241513,train,pancreas,AP_SUSPECT,LOW,bone centroid +3.5 vox anterior of body centre
+AC4241626,train,pancreas,AP_SUSPECT,LOW,bone centroid +4.3 vox anterior of body centre
+AC4241a6b,test,pancreas,AP_SUSPECT,LOW,bone centroid +0.6 vox anterior of body centre
+AC4241b88,train,liver,AP_SUSPECT,LOW,bone centroid +0.9 vox anterior of body centre
+AC4241bb9,val,liver,AP_SUSPECT,LOW,bone centroid +10.5 vox anterior of body centre
+AC42420f2,train,pancreas,AP_SUSPECT,LOW,bone centroid +7.7 vox anterior of body centre
+AC42423e1,train,pancreas,AP_SUSPECT,LOW,bone centroid +5.4 vox anterior of body centre
+AC42423fb,train,liver,AP_SUSPECT,LOW,bone centroid +4.9 vox anterior of body centre
+AC424276b,train,liver,AP_SUSPECT,LOW,bone centroid +25.1 vox anterior of body centre
+AC4242926,train,pancreas,AP_SUSPECT,LOW,bone centroid +0.7 vox anterior of body centre
+AC4242d0b,train,pancreas,AP_SUSPECT,LOW,bone centroid +4.2 vox anterior of body centre
+AC4242e03,val,pancreas,AP_SUSPECT,LOW,bone centroid +4.6 vox anterior of body centre
+AC4242f65,train,liver,AP_SUSPECT,LOW,bone centroid +2.8 vox anterior of body centre
+AC4243386,train,kidneys,AP_SUSPECT,LOW,bone centroid +7.1 vox anterior of body centre
+AC424361e,val,liver,AP_SUSPECT,LOW,bone centroid +0.4 vox anterior of body centre
+AC4243a03,val,liver,AP_SUSPECT,LOW,bone centroid +5.8 vox anterior of body centre
+AC4243b14,train,kidneys,AP_SUSPECT,LOW,bone centroid +2.0 vox anterior of body centre
+AC4243b56,train,liver;kidneys,AP_SUSPECT,LOW,bone centroid +4.1 vox anterior of body centre
+AC4243c70,test,pancreas,AP_SUSPECT,LOW,bone centroid +0.1 vox anterior of body centre
+AC4243f95,train,pancreas,AP_SUSPECT,LOW,bone centroid +0.6 vox anterior of body centre
+AC42440a9,train,pancreas,AP_SUSPECT,LOW,bone centroid +4.1 vox anterior of body centre
+AC42445fe,train,kidneys,AP_SUSPECT,LOW,bone centroid +0.5 vox anterior of body centre
+AC42448e3,test,pancreas,AP_SUSPECT,LOW,bone centroid +2.7 vox anterior of body centre
+AC4244c35,test,pancreas,AP_SUSPECT,LOW,bone centroid +15.2 vox anterior of body centre
+AC4244da5,test,liver,AP_SUSPECT,LOW,bone centroid +13.2 vox anterior of body centre
+AC4244ee1,val,liver,AP_SUSPECT,LOW,bone centroid +3.1 vox anterior of body centre
+AC4244f00,val,kidneys,AP_SUSPECT,LOW,bone centroid +8.0 vox anterior of body centre
+AC4245330,train,liver,AP_SUSPECT,LOW,bone centroid +2.7 vox anterior of body centre
+AC42454f7,train,kidneys,AP_SUSPECT,LOW,bone centroid +3.8 vox anterior of body centre
+AC4245807,val,kidneys,AP_SUSPECT,LOW,bone centroid +5.0 vox anterior of body centre
+AC42459d0,val,liver,AP_SUSPECT,LOW,bone centroid +3.3 vox anterior of body centre
+AC4245cb0,train,pancreas,AP_SUSPECT,LOW,bone centroid +2.3 vox anterior of body centre
+AC4241bb9,val,liver,LONG_Z_COVERAGE,LOW,1180 mm (abdomen + legs)
+AC4244751,train,kidneys,LONG_Z_COVERAGE,LOW,945 mm (abdomen + legs)
+AC4213e6c,train,kidneys,LR_SUSPECT,LOW,only 30% of upper soft tissue right of spine
+AC42146cc,test,pancreas;kidneys,LR_SUSPECT,LOW,only 39% of upper soft tissue right of spine
+AC42163e4,train,kidneys,LR_SUSPECT,LOW,only 40% of upper soft tissue right of spine
+AC423be31,val,liver;kidneys,LR_SUSPECT,LOW,only 41% of upper soft tissue right of spine
+AC423c639,val,pancreas;kidneys,LR_SUSPECT,LOW,only 36% of upper soft tissue right of spine
+AC423c68b,val,kidneys,LR_SUSPECT,LOW,only 40% of upper soft tissue right of spine
+AC423d354,val,kidneys,LR_SUSPECT,LOW,only 31% of upper soft tissue right of spine
+AC423d35a,train,kidneys,LR_SUSPECT,LOW,only 40% of upper soft tissue right of spine
+AC423d4a8,test,liver,LR_SUSPECT,LOW,only 35% of upper soft tissue right of spine
+AC423d5e5,train,liver,LR_SUSPECT,LOW,only 41% of upper soft tissue right of spine
+AC423d5f4,train,kidneys,LR_SUSPECT,LOW,only 42% of upper soft tissue right of spine
+AC423e6a1,train,kidneys,LR_SUSPECT,LOW,only 41% of upper soft tissue right of spine
+AC423e8cf,train,liver,LR_SUSPECT,LOW,only 37% of upper soft tissue right of spine
+AC423efc4,test,pancreas,LR_SUSPECT,LOW,only 38% of upper soft tissue right of spine
+AC423f428,val,kidneys,LR_SUSPECT,LOW,only 41% of upper soft tissue right of spine
+AC423f449,val,liver,LR_SUSPECT,LOW,only 41% of upper soft tissue right of spine
+AC423f496,test,liver,LR_SUSPECT,LOW,only 31% of upper soft tissue right of spine
+AC423f66a,val,pancreas,LR_SUSPECT,LOW,only 39% of upper soft tissue right of spine
+AC423fa9f,val,pancreas;liver,LR_SUSPECT,LOW,only 42% of upper soft tissue right of spine
+AC423faba,val,liver,LR_SUSPECT,LOW,only 38% of upper soft tissue right of spine
+AC423fb98,test,pancreas;liver,LR_SUSPECT,LOW,only 30% of upper soft tissue right of spine
+AC42401c7,train,liver,LR_SUSPECT,LOW,only 41% of upper soft tissue right of spine
+AC4240258,val,pancreas,LR_SUSPECT,LOW,only 37% of upper soft tissue right of spine
+AC424041d,train,pancreas,LR_SUSPECT,LOW,only 37% of upper soft tissue right of spine
+AC4240d65,val,pancreas,LR_SUSPECT,LOW,only 41% of upper soft tissue right of spine
+AC4240e0d,train,pancreas,LR_SUSPECT,LOW,only 39% of upper soft tissue right of spine
+AC4241062,test,kidneys,LR_SUSPECT,LOW,only 42% of upper soft tissue right of spine
+AC4241098,val,kidneys,LR_SUSPECT,LOW,only 41% of upper soft tissue right of spine
+AC42410b4,test,liver,LR_SUSPECT,LOW,only 31% of upper soft tissue right of spine
+AC4241128,train,pancreas,LR_SUSPECT,LOW,only 42% of upper soft tissue right of spine
+AC4241513,train,pancreas,LR_SUSPECT,LOW,only 41% of upper soft tissue right of spine
+AC4241b88,train,liver,LR_SUSPECT,LOW,only 41% of upper soft tissue right of spine
+AC4241cdd,test,pancreas;liver;kidneys,LR_SUSPECT,LOW,only 42% of upper soft tissue right of spine
+AC42420f2,train,pancreas,LR_SUSPECT,LOW,only 42% of upper soft tissue right of spine
+AC4242340,val,pancreas,LR_SUSPECT,LOW,only 36% of upper soft tissue right of spine
+AC42423b4,train,pancreas,LR_SUSPECT,LOW,only 39% of upper soft tissue right of spine
+AC4242926,train,pancreas,LR_SUSPECT,LOW,only 36% of upper soft tissue right of spine
+AC4242e03,val,pancreas,LR_SUSPECT,LOW,only 36% of upper soft tissue right of spine
+AC4242ecc,val,liver,LR_SUSPECT,LOW,only 37% of upper soft tissue right of spine
+AC4242f32,test,liver,LR_SUSPECT,LOW,only 35% of upper soft tissue right of spine
+AC4243504,train,kidneys,LR_SUSPECT,LOW,only 36% of upper soft tissue right of spine
+AC424395b,test,pancreas,LR_SUSPECT,LOW,only 35% of upper soft tissue right of spine
+AC424400b,train,liver,LR_SUSPECT,LOW,only 36% of upper soft tissue right of spine
+AC4244052,train,pancreas;liver,LR_SUSPECT,LOW,only 22% of upper soft tissue right of spine
+AC4244649,test,pancreas,LR_SUSPECT,LOW,only 40% of upper soft tissue right of spine
+AC42446f6,train,liver,LR_SUSPECT,LOW,only 37% of upper soft tissue right of spine
+AC4244814,test,pancreas,LR_SUSPECT,LOW,only 42% of upper soft tissue right of spine
+AC42448e3,test,pancreas,LR_SUSPECT,LOW,only 32% of upper soft tissue right of spine
+AC4244cba,train,pancreas,LR_SUSPECT,LOW,only 42% of upper soft tissue right of spine
+AC4245368,train,pancreas,LR_SUSPECT,LOW,only 36% of upper soft tissue right of spine
+AC42454f7,train,kidneys,LR_SUSPECT,LOW,only 37% of upper soft tissue right of spine
+AC424579c,train,pancreas,LR_SUSPECT,LOW,only 39% of upper soft tissue right of spine
+AC4213865,train,pancreas,METAL,LOW,HU range -9958..18483 (implant)
+AC4214df8,train,pancreas,METAL,LOW,HU range -3024..12796 (implant)
+AC4215d51,train,kidneys,METAL,LOW,HU range -3024..5386 (implant)
+AC423cf67,train,kidneys,METAL,LOW,HU range -8433..16455 (implant)
+AC423e8be,train,pancreas;kidneys,METAL,LOW,HU range -3024..17214 (implant)
+AC423e9ad,val,kidneys,METAL,LOW,HU range -3024..12385 (implant)
+AC423eebd,test,pancreas;kidneys,METAL,LOW,HU range -3024..15983 (implant)
+AC4215eba,train,pancreas,SI_SUSPECT,LOW,more internal air at inferior end (4156) than superior (3645)
+AC423bf66,test,kidneys,SI_SUSPECT,LOW,more internal air at inferior end (665) than superior (180)
+AC4243b14,train,kidneys,SI_SUSPECT,LOW,more internal air at inferior end (9) than superior (9)
+AC4243f95,train,pancreas,SI_SUSPECT,LOW,more internal air at inferior end (3849) than superior (1301)
+AC4214836,train,kidneys,SLICE_DISCONTINUITY,LOW,adjacent-slice r 0.664 at RAS z=1 (median 0.9996)
+AC4214d80,test,liver,SLICE_DISCONTINUITY,LOW,adjacent-slice r 0.695 at RAS z=366 (median 0.8072)
+AC423d29a,train,liver,SLICE_DISCONTINUITY,LOW,adjacent-slice r 0.639 at RAS z=1 (median 0.9996)
+AC423d938,test,kidneys,SLICE_DISCONTINUITY,LOW,adjacent-slice r 0.754 at RAS z=548 (median 0.8699)
+AC4243b56,train,liver;kidneys,SLICE_DISCONTINUITY,LOW,adjacent-slice r 0.684 at RAS z=304 (median 0.8063)
+AC4245861,train,pancreas,SLICE_DISCONTINUITY,LOW,adjacent-slice r 0.408 at RAS z=0 (median 0.9992)
+AC423e376,train,liver,SMALL_FOV,LOW,"in-plane 0.498 mm -> FOV 255 mm (small / paediatric patient, viewed OK)"
+AC423e932,test,kidneys,SMALL_FOV,LOW,"in-plane 0.383 mm -> FOV 196 mm (small / paediatric patient, viewed OK)"
+AC423ee89,val,pancreas,SMALL_FOV,LOW,"in-plane 0.455 mm -> FOV 233 mm (small / paediatric patient, viewed OK)"
+AC423f6dd,val,kidneys,SMALL_FOV,LOW,"in-plane 0.387 mm -> FOV 198 mm (small / paediatric patient, viewed OK)"
+AC4242421,train,liver,SMALL_FOV,LOW,"in-plane 0.488 mm -> FOV 250 mm (small / paediatric patient, viewed OK)"
+AC424299c,test,liver,SMALL_FOV,LOW,"in-plane 0.469 mm -> FOV 240 mm (small / paediatric patient, viewed OK)"
+AC4243380,test,kidneys,SMALL_FOV,LOW,"in-plane 0.482 mm -> FOV 247 mm (small / paediatric patient, viewed OK)"
+AC42440ee,val,kidneys,SMALL_FOV,LOW,"in-plane 0.488 mm -> FOV 250 mm (small / paediatric patient, viewed OK)"
+AC4242a03,train,liver,THICK_SLICES,LOW,3.75 mm
+AC42440ee,val,kidneys,THICK_SLICES,LOW,5.00 mm

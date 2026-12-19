@@ -1,0 +1,17 @@
+study_id,split,organ,group,category,severity,action,detail
+AC4214d80,test,liver,A_localized_lesion,SPINE_RECON,HIGH,exclude,"in-plane 0.297 mm -> FOV 152 mm, spine-centred bone-kernel series"
+AC423d938,test,kidneys,A_localized_lesion,SPINE_RECON,HIGH,exclude,"in-plane 0.299 mm -> FOV 153 mm, spine-centred bone-kernel series"
+AC423e010,test,liver,C_clean_normal,SPINE_RECON,HIGH,exclude,"in-plane 0.229 mm -> FOV 117 mm, spine-centred bone-kernel series"
+AC424276b,train,liver,A_localized_lesion,SPINE_RECON,HIGH,exclude,"in-plane 0.330 mm -> FOV 169 mm, spine-centred bone-kernel series"
+AC4243456,train,liver,A_localized_lesion,SPINE_RECON,HIGH,exclude,"in-plane 0.277 mm -> FOV 142 mm, spine-centred bone-kernel series"
+AC4243b14,train,kidneys,A_localized_lesion,SPINE_RECON,HIGH,exclude,"in-plane 0.270 mm -> FOV 138 mm, spine-centred bone-kernel series"
+AC4243b56,train,kidneys,A_localized_lesion,SPINE_RECON,HIGH,exclude,"in-plane 0.315 mm -> FOV 161 mm, spine-centred bone-kernel series"
+AC4243b56,train,liver,C_clean_normal,SPINE_RECON,HIGH,exclude,"in-plane 0.315 mm -> FOV 161 mm, spine-centred bone-kernel series"
+AC4244c35,test,pancreas,A_localized_lesion,SPINE_RECON,HIGH,exclude,"in-plane 0.322 mm -> FOV 165 mm, spine-centred bone-kernel series"
+AC4214836,train,kidneys,A_localized_lesion,SHORT_Z_COVERAGE,MEDIUM,review for task,240 mm
+AC423bf66,test,kidneys,C_clean_normal,SHORT_Z_COVERAGE,MEDIUM,review for task,122 mm
+AC423d29a,train,liver,A_localized_lesion,SHORT_Z_COVERAGE,MEDIUM,review for task,220 mm
+AC423dbed,val,pancreas,C_clean_normal,SHORT_Z_COVERAGE,MEDIUM,review for task,209 mm
+AC42436cf,test,kidneys,B_partial_lesion,SHORT_Z_COVERAGE,MEDIUM,review for task,206 mm
+AC4244d7a,val,kidneys,C_clean_normal,SHORT_Z_COVERAGE,MEDIUM,review for task,184 mm
+AC423ee89,val,pancreas,D_hard_negative,VERY_NOISY,MEDIUM,review for task,extremely noisy sharp-kernel image; organ boundaries barely visible
