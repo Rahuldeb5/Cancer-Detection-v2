@@ -1,0 +1,4 @@
+severity,category,scans
+LOW,AIR_PEAK_SHIFTED,2
+LOW,AP_SUSPECT,2
+LOW,LR_SUSPECT,3

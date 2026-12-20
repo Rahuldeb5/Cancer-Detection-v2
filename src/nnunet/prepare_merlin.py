@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Convert the Merlin CTs into the same format as the nnU-Net training CTs (unlabeled self-training pool).
 
-For every study in data/merlin_{kidneys,liver,pancreas}_1000.csv that is NOT in data/merlin_exclude.csv:
+For every study in data/merlin_{kidneys,liver,pancreas}_1000.csv and data/merlin_pancreas_solid_addon_fields.csv
+that is NOT in data/merlin_exclude.csv:
     <root>/merlin_canonical/<study_id>_0000.nii.gz
         RAS-canonical (CT affine authoritative), int16, clipped to [-1000, 1000] HU (= AbdomenAtlas format),
         qform = sform = canonical affine (code 1), written atomically -- same as prepare_nnunet_raw.py
@@ -10,7 +11,9 @@ For every study in data/merlin_{kidneys,liver,pancreas}_1000.csv that is NOT in 
         training scan in this project), orig_orientation, spacing, shape
     <root>/merlin_pool/{kidney,liver,pancreas}/<study_id>_0000.nii.gz
         RELATIVE symlinks into merlin_canonical/ (survive rsync to the server); each folder is a
-        ready nnUNetv2_predict -i input for that organ's model
+        ready nnUNetv2_predict -i input for that organ's model (the 1000-scan lists only, as used for 403 and 503)
+    <root>/merlin_pool/pancreas_all/
+        the same for pancreas/ + the solid add-on minus data/merlin_pancreas_exclude.csv (for the next student)
 
 Why: nnU-Net does not reorient images, so Merlin (all LAS) must be flipped to RAS like the training CTs.
 The HU clip doesn't change what nnU-Net sees (CTNormalization clips to a soft-tissue window that is
@@ -76,6 +79,19 @@ def main():
             d = info.setdefault(r["study_id"], {"organs": [], "merlin_split": r["split"]})
             d["organs"].append(org)
             d[f"{org}_group"] = r["group"]
+    addon = {}  # study_id -> pool_group (solid-lesion add-on; some of its scans are already in the kidney / liver lists)
+    for r in csv.DictReader(open(REPO / "data" / "merlin_pancreas_solid_addon_fields.csv")):
+        if r["study_id"] not in exclude:
+            addon[r["study_id"]] = r["pool_group"]
+            info.setdefault(r["study_id"], {"organs": [], "merlin_split": r["split"]})
+    pools = {org: {s for s in info if org in info[s]["organs"]} for org in ORGANS.values()}
+    assert not pools["pancreas"] & set(addon), "add-on scan already in the pancreas pool"
+    drop = {r["study_id"] for r in csv.DictReader(open(REPO / "data" / "merlin_pancreas_exclude.csv"))}  # pancreas_all only
+    assert drop <= set(addon), "merlin_pancreas_exclude.csv may only list add-on scans"
+    pools["pancreas_all"] = pools["pancreas"] | (set(addon) - drop)
+    for s, g in addon.items():  # manifest only; pools are already fixed
+        info[s]["organs"].append("pancreas")
+        info[s]["pancreas_group"] = g
     sids = sorted(info)[: args.limit]
     print(f"{len(sids)} scans ({len(exclude)} excluded)", flush=True)
 
@@ -95,23 +111,23 @@ def main():
     if failures:
         raise SystemExit(f"{len(failures)} failed: {failures[:5]}")
 
-    for org in ORGANS.values():
+    for org, members in pools.items():
         pool = args.root / "merlin_pool" / org
         pool.mkdir(parents=True, exist_ok=True)
         for s in sids:
-            if org in info[s]["organs"]:
+            if s in members:
                 link = pool / f"{s}_0000.nii.gz"
                 if link.is_symlink() or link.exists():
                     link.unlink()
                 link.symlink_to(Path("..") / ".." / "merlin_canonical" / f"{s}_0000.nii.gz")
         if args.limit is None:
-            keep = {f"{s}_0000.nii.gz" for s in sids if org in info[s]["organs"]}
+            keep = {f"{s}_0000.nii.gz" for s in sids if s in members}
             stale = [p for p in pool.glob("*_0000.nii.gz") if p.is_symlink() and p.name not in keep]
             for p in stale:
                 p.unlink()
             if stale:
                 print(f"merlin_pool/{org}: removed {len(stale)} stale links: {sorted(p.name for p in stale)}")
-        print(f"merlin_pool/{org}: {sum(org in info[s]['organs'] for s in sids)} scans")
+        print(f"merlin_pool/{org}: {sum(s in members for s in sids)} scans")
 
     rows.sort(key=lambda r: r["study_id"])
     for r in rows:

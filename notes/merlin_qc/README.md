@@ -1,5 +1,7 @@
 # Merlin CT QC
 
+The 182-scan solid-lesion add-on (Dec 20) has its own QC in `solid_addon/README.md`. The download CSV now lists 3,030 scans; this file covers the first 2,874.
+
 Scope: the 2,874 CTs in `/home/rahuldeb5/datasets/MerlinFiltered/<study_id>.nii.gz`, which come from `data/merlin_unique_scans_download.csv`.
 Merlin has **no masks**, so this is image-level QC only. Labels come from radiology-report text, in `data/merlin_{kidneys,liver,pancreas}_1000.csv`.
 

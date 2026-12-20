@@ -1,0 +1,8 @@
+study_id,split,organs,category,severity,detail
+AC4241055,train,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC4242e9b,train,pancreas,AIR_PEAK_SHIFTED,LOW,"air peak -915 HU: noisy / sharp-kernel image, values are HU"
+AC423be82,train,pancreas,AP_SUSPECT,LOW,bone centroid +1.6 vox anterior of body centre
+AC423e910,test,pancreas,AP_SUSPECT,LOW,bone centroid +6.4 vox anterior of body centre
+AC423be82,train,pancreas,LR_SUSPECT,LOW,only 41% of upper soft tissue right of spine
+AC4242f32,test,pancreas;liver,LR_SUSPECT,LOW,only 35% of upper soft tissue right of spine
+AC4243949,train,pancreas,LR_SUSPECT,LOW,only 39% of upper soft tissue right of spine

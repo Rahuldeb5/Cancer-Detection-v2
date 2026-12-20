@@ -12,6 +12,9 @@ Usage:
     python src/nnunet/prepare_test.py --organ pancreas --label lesion   # only the scans with an <organ> lesion
     python src/nnunet/prepare_test.py --organ pancreas --label healthy --sample 110 --sample_seed 0
         # -> test_set/pancreas_healthy110_s0 (random sample, same scans for every model)
+    python src/nnunet/prepare_test.py --csv data/iid_test_pancreas_supplement.csv --organ pancreas --label lesion \
+        --exclude data/iid_test_pancreas_supplement_exclude.csv --name pancreas_lesion_supp
+        # -> test_set/pancreas_lesion_supp (IID_train scans added to the test set on 2026-12-20)
 """
 import argparse
 import csv
@@ -32,16 +35,24 @@ def main():
     ap.add_argument("--sample_seed", type=int, default=0)
     ap.add_argument("--root", type=Path, default=DEFAULT_ROOT)
     ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--name", help="output folder name under test_set/ (default: <organ>[_<label>][<sample>_s<seed>])")
+    ap.add_argument("--exclude", type=Path, help="CSV with a 'BDMAP ID' column: rows to leave out (e.g. not downloadable)")
     args = ap.parse_args()
 
     rows = [r for r in csv.DictReader(open(args.csv)) if r["organ"] == args.organ
             and (args.label is None or r["label"] == args.label)]
     assert len({r["BDMAP ID"] for r in rows}) == len(rows), "duplicate IDs"
+    if args.exclude:
+        drop = {r["BDMAP ID"] for r in csv.DictReader(open(args.exclude))}
+        n0 = len(rows)
+        rows = [r for r in rows if r["BDMAP ID"] not in drop]
+        print(f"--exclude: dropped {n0 - len(rows)} of {n0} rows", flush=True)
     name = args.organ + (f"_{args.label}" if args.label else "")
     if args.sample:
         idx = np.random.default_rng(args.sample_seed).choice(len(rows), args.sample, replace=False)
         rows = [rows[i] for i in sorted(idx)]
         name += f"{args.sample}_s{args.sample_seed}"
+    name = args.name or name
     base = args.root / "test_set" / name
     ct_dir, images, labels = base / "ct_canonical", base / "images", base / "labels"
     for d in (ct_dir, images, labels):

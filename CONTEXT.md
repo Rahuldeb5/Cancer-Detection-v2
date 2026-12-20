@@ -1,6 +1,6 @@
 # CONTEXT.md — Report-Guided Pancreatic Lesion Segmentation
 
-Read this before writing any data-loading, training or evaluation code. Facts were checked against the repo and the `deep` server on 2026-12-19.
+Read this before writing any data-loading, training or evaluation code. Facts were checked against the repo and the `deep` server on 2026-12-19; the Merlin scan facts on 2026-12-20.
 
 - `[OPEN]` = a decision or task still to do. `[UNVERIFIED]` = not supported by anything in the repo or on deep.
 - Task history: `notes/project_summary/tasks.csv`. Raw logs: `logs/README.md`. Training code: `src/README.md`.
@@ -116,13 +116,28 @@ def load_case(ct_path, mask_paths):
 
 ### Merlin (Unlabeled CTs + Real Reports)
 
-- **Scans:** 2,874 downloaded, 15 dropped (`data/merlin_exclude.csv`: 8 spine reconstructions, 6 with short z coverage, 1 very noisy), **2,859 used**: kidney 993, liver 994, pancreas 997. QC: `notes/merlin_qc/README.md`.
+- **Scans:** 3,030 downloaded, 15 dropped (`data/merlin_exclude.csv`: 8 spine reconstructions, 6 with short z coverage, 1 very noisy), **3,015 used**. QC: `notes/merlin_qc/README.md`.
+  - First download (Nov 30): 2,874 scans, 2,859 used: kidney 993, liver 994, pancreas 997.
+  - **Solid-lesion add-on (Dec 20):** 182 more pancreas scans (174 solid, 8 mixed). 156 were new downloads; 26 were already in the kidney or liver lists. None was dropped in QC (`notes/merlin_qc/solid_addon/README.md`).
 - **All Merlin scans are training data.** The `split` column is Merlin's own and is not used.
 - **Report data:** `data/merlin_{kidneys,liver,pancreas}_1000.csv` hold the report sentences plus extracted size, location, certainty and condition. No masks. No patient ID, so one patient may appear more than once.
-- **Use the converted copies:** `merlin_canonical/<study_id>_0000.nii.gz`, with per-organ links in `merlin_pool/{kidney,liver,pancreas}/`, on both machines. They match the training format (RAS, `int16`, clipped to `[-1000, 1000]`), and predictions come out on the same grid.
+- **Use the converted copies:** `merlin_canonical/<study_id>_0000.nii.gz`, with per-organ links in `merlin_pool/`, on both machines. They match the training format (RAS, `int16`, clipped to `[-1000, 1000]`), and predictions come out on the same grid.
 - **Never feed the raw downloads to nnU-Net** (`/home/rahuldeb5/datasets/MerlinFiltered/`). They are LAS and unclipped (padding −3024), and nnU-Net doesn't reorient, so they would be left–right mirrored.
 
-**The pancreas pool is mixed, not all report-positive.** Scans where each teacher predicted a lesion:
+**Two pancreas pools:**
+
+| folder in `merlin_pool/` | scans | use |
+|---|---|---|
+| `pancreas/` | 997 | what 403, 503 and the 303 audit used. Keep it unchanged |
+| `pancreas_all/` | 1,146 | the 997 + 149 add-on scans, for the next student |
+
+- **`data/merlin_pancreas_all.csv`** lists all 1,182 pancreas scans in the format of `merlin_pancreas_scan_fields.csv`, plus `source`, `excluded` and the review columns. The add-on alone: `data/merlin_pancreas_solid_addon_fields.csv`. Use the 1,146 rows with `excluded` empty.
+- **33 doubtful add-on scans were dropped** (decided Dec 20) from `pancreas_all/` only: 12 `likely_no_solid_lesion` and 21 `outside_pancreas`, listed in `data/merlin_pancreas_exclude.csv`. Judged from the report sentences, not the CTs. Their converted CTs are still in `merlin_canonical/`. They are not in `merlin_exclude.csv`, because that file applies to every organ and some are also kidney or liver scans.
+- **Groups of the 149 kept:** A 71, B 64, and a new group `E_no_size_or_location` 14. The add-on's A needs a size and a location anywhere in the report, not in the same sentence as in the first 1,000.
+- **The add-on has only lesion scans.** Solid scans in the pool go from 159 to 301; the 398 C and D scans don't change.
+- Five add-on scans have a wrong or missing size (`check_size` in `review_flag`); the stored values were not changed.
+
+**The pancreas pool is mixed, not all report-positive.** Scans where each teacher predicted a lesion (first 997 only):
 
 | report group | scans | `103` | `303` |
 |---|---|---|---|
@@ -171,6 +186,11 @@ def load_case(ct_path, mask_paths):
 - **Student recipe (identical for every pseudo-mask method):** Trained **from scratch** (random init), stock `nnUNetTrainer_250epochs`, default lr 1e-2, on the $N$ real masks plus pseudo-masks, using the teacher's plans (moved with `nnUNetv2_move_plans_between_datasets`, never re-fingerprinted on Merlin). Not a fine-tune of the weak model: fine-tuning on its own labels starts near zero loss and reinforces its errors, and makes the comparison with the weak model muddy.
 - **Real-mask weighting:** Each real case repeated 5× as extra case IDs (symlinks), so real cases are ~20% of samples (250 of 1,247 for seed-0 pancreas). Fixed before results, same ratio for every student, reported in the paper. At $N$ = 10 or 25 the repeat count must rise to keep 20% (about 25× and 10× with the 997-scan pool). Optional ablation: ratio 1 vs 5.
 - **Completed students:** `Dataset403_Seed0PancreasST` (teacher 103) and `Dataset503_Seed0PancreasOrganST` (teacher 303), both 50 real × 5 + 997 pseudo on the identical pool.
+- **Redoing 503 with `pancreas_all/` (not started):**
+  - 303 must first predict the 149 new scans (same `predict_compact.py` settings as the 997).
+  - Repeat real cases **6×** instead of 5×: 300 of 1,446 samples = 20.7%. With 5× it would be 17.9%.
+  - Use a new dataset ID and a copy of `run_503_seed0.sh`: that script hard-codes 503, the 997-scan pool and 1,247 cases.
+  - The add-on changes the mix of scans (lesion scans only, mostly solid), so compare every method on the same pool. A new student on `pancreas_all/` is not directly comparable with 503.
 - **Scans where the teacher found nothing:** `103` is empty on 228. Of these, **123 are report-positive** (A or B), so they are misses, and 105 have no reported lesion (76 clean normal, 29 hard negative). Keep all of them in the self-training baseline (it must not use reports), but don't describe them as negatives.
 - **Teacher for our report-guided method: `303`** (decided Dec 19). Its baseline is therefore 503, which starts from the same teacher output. Beating only 403 would show little.
 

@@ -20,3 +20,4 @@ task_no,category,task,start_date,end_date,what_it_did,status
 19,Evaluation,"Pancreas test, lesion scans",2026-12-02,2026-12-03,Ran the five pancreas models on the 110 test scans with a pancreatic lesion.,Done
 20,Evaluation,"Pancreas test, healthy scans",2026-12-02,2026-12-03,Ran the same models on 110 randomly sampled healthy scans to measure false alarms.,Done
 21,Evaluation,Pancreas organ Dice,2026-12-03,2026-12-03,Compared 303 and 503 against the AbdomenAtlas pancreas masks. No real difference (both about 0.77 on lesion scans and 0.80 on healthy scans).,Done
+22,Data preparation,Merlin solid-lesion add-on,2026-12-20,2026-12-20,"Added 182 pancreas scans with solid lesions (156 downloaded, 26 already on disk). QC dropped none. Converted, copied to deep and dropped 33 doubtful ones. The new pool has 1,146 scans (997 + 149).",Done

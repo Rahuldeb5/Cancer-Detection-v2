@@ -106,6 +106,41 @@ The A reports matched to candidates from their own scan, another A scan, or a C/
 | binary | another A scan | 33.6 | 9.0 | 14.9 |
 | binary | C+D scan | 14.1 | 2.8 | 5.2 |
 
+### Table 6. Matches by lesion type and size, next to luck (added 2026-12-20)
+
+`location+size` is within 50%. Luck = the same report matched to every one of the 398 C/D scans. This is exact, so the totals (36.8%, 14.8%) differ slightly from the random draws in Table 4 (36.5%, 14.4%).
+
+| type | size_mm | reports | location | luck location | location+size | luck location+size |
+| --- | --- | --- | --- | --- | --- | --- |
+| solid | <10 | 3 | 1 (33.3%) | 33.7% | 1 (33.3%) | 16.4% |
+| solid | 10-20 | 16 | 10 (62.5%) | 33.2% | 8 (50.0%) | 17.1% |
+| solid | 20-50 | 77 | 73 (94.8%) | 40.6% | 59 (76.6%) | 10.5% |
+| solid | >=50 | 21 | 18 (85.7%) | 37.2% | 10 (47.6%) | 1.8% |
+| solid | all | 117 | 102 (87.2%) | 38.8% | 78 (66.7%) | 10.0% |
+| mixed | <10 | 1 | 0 (0.0%) | 23.4% | 0 (0.0%) | 11.1% |
+| mixed | 10-20 | 2 | 2 (100.0%) | 29.1% | 2 (100.0%) | 14.3% |
+| mixed | 20-50 | 13 | 13 (100.0%) | 37.1% | 10 (76.9%) | 10.8% |
+| mixed | >=50 | 3 | 3 (100.0%) | 38.9% | 1 (33.3%) | 1.4% |
+| mixed | all | 19 | 18 (94.7%) | 35.9% | 13 (68.4%) | 9.7% |
+| cystic | <10 | 90 | 32 (35.6%) | 34.7% | 16 (17.8%) | 14.3% |
+| cystic | 10-20 | 129 | 72 (55.8%) | 37.7% | 50 (38.8%) | 20.2% |
+| cystic | 20-50 | 53 | 42 (79.2%) | 38.3% | 32 (60.4%) | 13.3% |
+| cystic | >=50 | 4 | 3 (75.0%) | 30.2% | 2 (50.0%) | 0.5% |
+| cystic | all | 276 | 149 (54.0%) | 36.7% | 100 (36.2%) | 16.7% |
+| indeterminate | <10 | 24 | 7 (29.2%) | 30.6% | 2 (8.3%) | 12.7% |
+| indeterminate | 10-20 | 43 | 30 (69.8%) | 38.5% | 21 (48.8%) | 21.3% |
+| indeterminate | 20-50 | 18 | 14 (77.8%) | 32.4% | 10 (55.6%) | 10.2% |
+| indeterminate | >=50 | 2 | 2 (100.0%) | 27.9% | 0 (0.0%) | 1.4% |
+| indeterminate | all | 87 | 53 (60.9%) | 34.8% | 33 (37.9%) | 16.2% |
+| all | <10 | 118 | 40 (33.9%) | 33.8% | 19 (16.1%) | 14.0% |
+| all | 10-20 | 190 | 114 (60.0%) | 37.4% | 81 (42.6%) | 20.1% |
+| all | 20-50 | 161 | 142 (88.2%) | 38.6% | 111 (68.9%) | 11.4% |
+| all | >=50 | 30 | 26 (86.7%) | 35.8% | 13 (43.3%) | 1.6% |
+| all | all | 499 | 322 (64.5%) | 36.8% | 224 (44.9%) | 14.8% |
+
+- **Below 10 mm, matches are no better than luck** (location 33.9% vs 33.8%; location+size 16.1% vs 14.0%).
+- At 20-50 mm, location+size is far above luck for every type (68.9% vs 11.4% overall).
+
 ### Other measurements
 
 - **Candidates are usually too small.** The best location-matched candidate has a median of 0.81x the reported diameter (solid 0.82x, lesions of 50 mm or more 0.52x). 68 of 322 are below half the reported size and 30 are above 1.5x.
@@ -153,3 +188,42 @@ The A reports matched to candidates from their own scan, another A scan, or a C/
 1. Decide on condition (a), then start Check 4 from `candidates.csv`, using location **and** size.
 2. Look at the scans in anomalies 3 and 4.
 3. Update CONTEXT.md: the sub-segment rule is now defined, and 771 Merlin pancreas scans have TotalSeg masks. Not changed in this task.
+
+---
+
+## Merlin solid-lesion add-on (2026-12-20)
+
+**Goal:** get 182 more solid pancreas scans ready for a larger redo of 503. Status: done. No model was run.
+
+### Result
+
+| step | result |
+|---|---|
+| Overlap | None of the 182 was in the pancreas pool. 26 were already on disk (kidney or liver lists) |
+| Download | 156 scans, 18.6 GB, 0 failed, MD5-checked |
+| QC | 0 excluded, 0 duplicates against all 3,030 Merlin scans |
+| Conversion | 182 of 182 match their raw CT voxel for voxel (after RAS flip and HU clip) |
+| Copy to deep | all 156 new files match by checksum |
+| Pools | new `merlin_pool/pancreas_all/` with 1,179 scans (1,146 after the drop below); `pancreas/` still has 997 |
+
+### Things to know
+
+- **23 scans have neither size nor location** in the report. They are in a new group, `E_no_size_or_location`.
+- **33 scans may not be useful as solid pancreatic lesions:** 12 `likely_no_solid_lesion`, 21 `outside_pancreas`. They are flagged in `review_flag` and were dropped from the pool later that day. The flags come from the report sentences; the CTs were not checked for them.
+- **5 sizes are wrong or missing** (`check_size`): `AC4240a77`, `AC4214199`, `AC42403cb`, `AC423e061`, `AC4242720`. The stored values were not changed.
+- `merlin_unique_scans_download.csv` now lists 3,030 scans and has a `source` column. The 26 shared scans also got their pancreas role there.
+
+### Files
+
+| file | contents |
+|---|---|
+| `data/merlin_pancreas_solid_addon_fields.csv` | the 182 scans in the format of `merlin_pancreas_scan_fields.csv`, plus review columns |
+| `data/merlin_pancreas_all.csv` | all 1,182 pancreas scans; 1,146 have `excluded` empty |
+| `notes/merlin_qc/solid_addon/` | QC results |
+| `src/nnunet/prepare_merlin.py` | now also converts the add-on and builds `pancreas_all/` (also on deep) |
+
+### Next (before redoing 503)
+
+1. ~~Decide whether to drop the 33 doubtful scans.~~ Dropped on 2026-12-20 (`data/merlin_pancreas_exclude.csv`). `pancreas_all/` now has **1,146** scans (997 + 149) on both machines.
+2. Run 303 on the 149 new scans.
+3. Build the student under a new dataset ID, with real cases repeated 6x (see CONTEXT.md, Self-Training).
