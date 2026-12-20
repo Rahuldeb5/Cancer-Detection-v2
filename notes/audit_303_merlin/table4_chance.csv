@@ -1,0 +1,16 @@
+threshold,candidates_from,location %,loc+30 %,loc+50 %
+faint,own scan,64.5,29.7,44.9
+faint,another A scan,55.2,16.1,25.3
+faint,C+D scan,36.5,8.4,14.4
+sure,own scan,59.1,29.5,41.7
+sure,another A scan,48.7,14.3,22.6
+sure,C+D scan,29.8,7.8,12.8
+p01,own scan,52.5,26.1,36.3
+p01,another A scan,43.1,12.3,20.0
+p01,C+D scan,22.4,6.3,10.4
+p10,own scan,46.5,20.0,31.5
+p10,another A scan,37.6,10.4,17.1
+p10,C+D scan,17.6,4.2,7.1
+binary,own scan,42.3,18.6,28.3
+binary,another A scan,33.6,9.0,14.9
+binary,C+D scan,14.1,2.8,5.2

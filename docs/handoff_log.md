@@ -1,0 +1,155 @@
+# Handoff log
+
+## Task 1: 303 Merlin candidate audit vs. report CSV (2026-12-19)
+
+**Source:** task 1 of the task list ("303 Merlin Candidate Audit vs. CSV, Blocker"). Status: done. All 997 study IDs match.
+
+### Result
+
+- **Condition (b) is not met, so candidate discovery (Check 9) stays locked.** 15 of 117 solid lesions in group A (12.8%, 95% CI 8-20) have no faint candidate at the reported sub-segment. The limit was 30-40%.
+- **Condition (a) is only half met.**
+  - Met: 322 of 499 sized A scans (64.5%, CI 60-69) have a location-matched faint candidate. The bar was 60%.
+  - Not met: C and D scans make up 117 of 303's 435 positive scans (26.9%), not the bulk. Most positives are in A (269) and B (49).
+- **Recommendation: go on to Check 4 and keep attention pooling parked, but don't filter on location alone.** Candidates from scans with no lesion (C/D) match a random A report's location 36.5% of the time. Adding size within 50% lowers that to 14.4%, against 44.9% for the scan's own report.
+- **Ceiling for report filtering:** 224 of 499 A scans (44.9%) have a candidate matching location and size within 50%; 148 (29.7%) within 30%. The rest must be resized, or the method must abstain.
+- Wiping C and D removes 117 false-positive scans. Another 58 A scans have a 303 mask, but none of it is at the reported location.
+
+`[DECISION NEEDED]` Condition (a) fails as written. Going on to Check 4 is a judgement based on (b) and the 64.5%.
+
+### Table 1. Group x 303 detection
+
+`binary` = any voxel in 303's own mask. `binary_005` = at least 0.005 cm3 (the 427 in CONTEXT.md). `faint` = any voxel with margin > -6.907.
+
+| group | scans | binary | binary_005 | faint | share of binary calls |
+| --- | --- | --- | --- | --- | --- |
+| A_localized_lesion | 499 | 269 (53.9%, CI 50-58) | 265 (53.1%, CI 49-57) | 409 (82.0%, CI 78-85) | 61.8% |
+| B_partial_lesion | 100 | 49 (49.0%, CI 39-59) | 49 (49.0%, CI 39-59) | 81 (81.0%, CI 72-87) | 11.3% |
+| C_clean_normal | 299 | 73 (24.4%, CI 20-30) | 69 (23.1%, CI 19-28) | 184 (61.5%, CI 56-67) | 16.8% |
+| D_hard_negative | 99 | 44 (44.4%, CI 35-54) | 44 (44.4%, CI 35-54) | 71 (71.7%, CI 62-80) | 10.1% |
+| all | 997 | 435 (43.6%, CI 41-47) | 427 (42.8%, CI 40-46) | 745 (74.7%, CI 72-77) | 100.0% |
+
+After the 3 QC exclusions the groups are 499 / 100 / 299 / 99, not 500 / 100 / 300 / 100. Excluded: `AC4244c35` (A), `AC423dbed` (C), `AC423ee89` (D).
+
+### Table 2. Group A, faint candidates (type x reported size)
+
+Each scan is in exactly one of `no candidate`, `candidate elsewhere only` or `location`. The size columns are subsets of `location`. `zero overlap` = the first two together. Bins include their lower edge (10.0 mm is in 10-20).
+
+| type | size_mm | n | no candidate | candidate elsewhere only | location | location+size 30% | location+size 50% | zero overlap % | zero overlap CI | location % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| solid | <10 | 3 | 2 | 0 | 1 | 1 | 1 | 66.7 | 21-94 | 33.3 |
+| solid | 10-20 | 16 | 3 | 3 | 10 | 7 | 8 | 37.5 | 18-61 | 62.5 |
+| solid | 20-50 | 77 | 1 | 3 | 73 | 43 | 59 | 5.2 | 2-13 | 94.8 |
+| solid | >=50 | 21 | 1 | 2 | 18 | 8 | 10 | 14.3 | 5-35 | 85.7 |
+| solid | all | 117 | 7 | 8 | 102 | 59 | 78 | 12.8 | 8-20 | 87.2 |
+| mixed | <10 | 1 | 0 | 1 | 0 | 0 | 0 | 100.0 | 21-100 | 0.0 |
+| mixed | 10-20 | 2 | 0 | 0 | 2 | 1 | 2 | 0.0 | 0-66 | 100.0 |
+| mixed | 20-50 | 13 | 0 | 0 | 13 | 8 | 10 | 0.0 | 0-23 | 100.0 |
+| mixed | >=50 | 3 | 0 | 0 | 3 | 1 | 1 | 0.0 | 0-56 | 100.0 |
+| mixed | all | 19 | 0 | 1 | 18 | 10 | 13 | 5.3 | 1-25 | 94.7 |
+| cystic | <10 | 90 | 21 | 37 | 32 | 5 | 16 | 64.4 | 54-74 | 35.6 |
+| cystic | 10-20 | 129 | 36 | 21 | 72 | 32 | 50 | 44.2 | 36-53 | 55.8 |
+| cystic | 20-50 | 53 | 6 | 5 | 42 | 16 | 32 | 20.8 | 12-33 | 79.2 |
+| cystic | >=50 | 4 | 1 | 0 | 3 | 1 | 2 | 25.0 | 5-70 | 75.0 |
+| cystic | all | 276 | 64 | 63 | 149 | 54 | 100 | 46.0 | 40-52 | 54.0 |
+| indeterminate | <10 | 24 | 8 | 9 | 7 | 1 | 2 | 70.8 | 51-85 | 29.2 |
+| indeterminate | 10-20 | 43 | 10 | 3 | 30 | 16 | 21 | 30.2 | 19-45 | 69.8 |
+| indeterminate | 20-50 | 18 | 1 | 3 | 14 | 8 | 10 | 22.2 | 9-45 | 77.8 |
+| indeterminate | >=50 | 2 | 0 | 0 | 2 | 0 | 0 | 0.0 | 0-66 | 100.0 |
+| indeterminate | all | 87 | 19 | 15 | 53 | 25 | 33 | 39.1 | 29-50 | 60.9 |
+| all | <10 | 118 | 31 | 47 | 40 | 7 | 19 | 66.1 | 57-74 | 33.9 |
+| all | 10-20 | 190 | 49 | 27 | 114 | 56 | 81 | 40.0 | 33-47 | 60.0 |
+| all | 20-50 | 161 | 8 | 11 | 142 | 75 | 111 | 11.8 | 8-18 | 88.2 |
+| all | >=50 | 30 | 2 | 2 | 26 | 10 | 13 | 13.3 | 5-30 | 86.7 |
+| all | all | 499 | 90 | 87 | 322 | 148 | 224 | 35.5 | 31-40 | 64.5 |
+
+- **Misses are mostly small cystic or indeterminate lesions.** Zero overlap is 66.1% below 10 mm and 11.8% at 20-50 mm.
+- Solid lesions below 20 mm are few (19 scans), so their rates are very uncertain.
+
+### Table 3. Same, by threshold
+
+`faint` margin > -6.907 (every P > 0.001 voxel, plus some at 0.0005-0.001); `sure` margin > -6.213 (only voxels certain to have P > 0.001); `p01`, `p10` margin > logit(0.01), logit(0.1); `binary` 303's own mask.
+
+| threshold | type | n | no candidate | candidate elsewhere only | location | location+size 30% | location+size 50% | zero overlap % | zero overlap CI | location % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| faint | solid | 117 | 7 | 8 | 102 | 59 | 78 | 12.8 | 8-20 | 87.2 |
+| faint | all | 499 | 90 | 87 | 322 | 148 | 224 | 35.5 | 31-40 | 64.5 |
+| sure | solid | 117 | 13 | 6 | 98 | 57 | 76 | 16.2 | 11-24 | 83.8 |
+| sure | all | 499 | 126 | 78 | 295 | 147 | 208 | 40.9 | 37-45 | 59.1 |
+| p01 | solid | 117 | 19 | 4 | 94 | 54 | 67 | 19.7 | 13-28 | 80.3 |
+| p01 | all | 499 | 161 | 76 | 262 | 130 | 181 | 47.5 | 43-52 | 52.5 |
+| p10 | solid | 117 | 24 | 5 | 88 | 42 | 63 | 24.8 | 18-33 | 75.2 |
+| p10 | all | 499 | 202 | 65 | 232 | 100 | 157 | 53.5 | 49-58 | 46.5 |
+| binary | solid | 117 | 27 | 7 | 83 | 35 | 59 | 29.1 | 22-38 | 70.9 |
+| binary | all | 499 | 230 | 58 | 211 | 93 | 141 | 57.7 | 53-62 | 42.3 |
+
+**The 60% bar depends on the threshold.** With `sure` it is 59.1%, just below. The exact P > 0.001 result lies between 59.1% and 64.5%. The solid result passes at every threshold.
+
+### Table 4. Chance level
+
+The A reports matched to candidates from their own scan, another A scan, or a C/D scan (mean of 20 random draws).
+
+| threshold | candidates_from | location % | loc+30 % | loc+50 % |
+| --- | --- | --- | --- | --- |
+| faint | own scan | 64.5 | 29.7 | 44.9 |
+| faint | another A scan | 55.2 | 16.1 | 25.3 |
+| faint | C+D scan | 36.5 | 8.4 | 14.4 |
+| sure | own scan | 59.1 | 29.5 | 41.7 |
+| sure | another A scan | 48.7 | 14.3 | 22.6 |
+| sure | C+D scan | 29.8 | 7.8 | 12.8 |
+| p01 | own scan | 52.5 | 26.1 | 36.3 |
+| p01 | another A scan | 43.1 | 12.3 | 20.0 |
+| p01 | C+D scan | 22.4 | 6.3 | 10.4 |
+| p10 | own scan | 46.5 | 20.0 | 31.5 |
+| p10 | another A scan | 37.6 | 10.4 | 17.1 |
+| p10 | C+D scan | 17.6 | 4.2 | 7.1 |
+| binary | own scan | 42.3 | 18.6 | 28.3 |
+| binary | another A scan | 33.6 | 9.0 | 14.9 |
+| binary | C+D scan | 14.1 | 2.8 | 5.2 |
+
+### Other measurements
+
+- **Candidates are usually too small.** The best location-matched candidate has a median of 0.81x the reported diameter (solid 0.82x, lesions of 50 mm or more 0.52x). 68 of 322 are below half the reported size and 30 are above 1.5x.
+- **166 of the 322 location-matched scans have more than one matching candidate,** so Check 4 needs a tie-break rule.
+- **Stricter location rules** (A scans matched / solid scans matched, faint): any voxel within 20 mm 322 / 102; at least half the candidate within 20 mm 311 / 98; any voxel within 10 mm 305 / 100; touching the sub-segment 274 / 90.
+- **Small specks explain some C/D positives.** With a minimum of 0.1 cm3 the binary positives are A 232, B 46, C 51, D 36; with 0.5 cm3 they are 193, 39, 31, 29.
+- **Using 303's own pancreas instead of TotalSeg** gives almost the same result: 65.3% location match, 12.0% solid zero overlap.
+
+### Anomalies
+
+1. **No Merlin organ masks existed.** TotalSeg 2.18.0 (organs only) was run on 771 scans, including all 745 with a faint voxel. The other 226 have no candidate, so a mask cannot change their result. **They still need masks if a later step uses the pancreas on every scan.**
+2. **The head/body/tail rule was undefined in CONTEXT.md.** One was defined here (see Method). Held-out voxel accuracy is 0.898 on TotalSeg pancreases (Dice head 0.94, body 0.79, tail 0.90).
+3. **Pancreas almost absent in some scans.** `AC4215081` (A, cystic fibrosis) has none in either model. `AC4240827` (A) and `AC423fa9f` (D) use 303's own pancreas because TotalSeg found under 5 cm3. `AC4241513` (A, solid) has 1.0 cm3, so its zero overlap may be an organ-mask failure rather than a missed lesion.
+4. **Two large solid lesions are missed:** `AC423e31e` (57 mm, tail, no faint voxel at all) and `AC424223a` (70 mm, tail, 8 candidates, none near the tail). Also check `AC4242363` (79 mm, body). **Look at these first.**
+5. **Some "solid" zero-overlap cases are doubtful targets:** a lipoma (`AC42157bc`), a likely splenule (`AC424349d`) and masses "adjacent to" or "near" the head (`AC423efc4`, `AC424395b`).
+6. **Report fields:** `AC423f4bb` and `AC4241b04` have no `largest_lesion_location`, so `head_body_tail_all` was used. `AC4213e26` is stored as 10.0 mm but the report says "less than 1 cm". In 34 A scans the largest lesion's type differs from `lesion_type_overall`. About 21 A reports (text search) give a three-axis or craniocaudal size, so the stored "axial" diameter may not be axial.
+7. **Mask vs. saved margin:** 47 scans differ by 2-8 voxels (rounding at margin 0). No scan changes status. Grids and orientation are correct for all 997.
+8. **Left/right check:** no mirrored scan. `AC4243510` was flagged by 1.6 mm, but its kidneys are on the correct sides.
+9. **`merlin_pancreas_scan_fields.csv` was not in the repo.** It was copied from the PC's Downloads folder to `data/`.
+10. **deep ran out of free RAM for a short time** when a first version of the caching script ran beside four TotalSeg jobs. It was stopped and rewritten, and no job was lost.
+
+### Method
+
+- **Candidates:** 26-connected components of 303's saved margin (`_logit.nii.gz`).
+- **Diameter:** largest in-plane distance between voxel centres on any axial slice, in mm from the canonical CT affine (same as the mask QC).
+- **Location match:** any candidate voxel within 20 mm of a reported sub-segment. Neck counts as head or body. "body;tail" matches either.
+- **Size match:** candidate diameter within 30% or 50% of `largest_axial_diameter_mm`.
+- **Head/body/tail rule:** geodesic position along the pancreas from head end (0) to tail tip (1). Head < 0.40, body 0.40-0.64, tail >= 0.64. Fitted on 75 AbdomenAtlas scans, tested on 75 others. Check on 37 Merlin scans with reference sub-segments: accuracy 0.91 on the reference pancreas, 0.90 on 303's.
+- **TotalSeg on two machines:** 247 of the 771 masks were made on the PC's RTX 5070, the rest on deep (same TotalSeg version and weights; torch cu130 on the PC, cu126 on deep). On 2 scans run on both, Dice was above 0.9999 for every organ.
+
+### Files
+
+| file | contents |
+|---|---|
+| `notes/audit_303_merlin/candidates.csv` | **Input for Check 4.** One row per candidate and threshold (use `threshold == "faint"`): volume, axial diameter, margin, centre, distance to and share within 20 mm of head/body/tail |
+| `notes/audit_303_merlin/per_scan.csv` | One row per scan: report fields, candidate counts, location and size matches, best candidate |
+| `notes/audit_303_merlin/table1-5_*.csv` | The tables above, plus candidates per scan |
+| `notes/audit_303_merlin/{organ,laterality,stage1_prediction_check}.csv` | Pancreas and sub-segment volumes, left/right check, prediction check |
+| `src/audit/` | Scripts (also on deep) |
+| deep: `nnUNetv2/organ_masks/totalseg_2.18.0_merlin_pancreas/masks/` | 771 TotalSeg masks |
+| deep: `nnUNetv2/audit_303_merlin/cache/` | Faint voxels of all 997 scans |
+
+### Next
+
+1. Decide on condition (a), then start Check 4 from `candidates.csv`, using location **and** size.
+2. Look at the scans in anomalies 3 and 4.
+3. Update CONTEXT.md: the sub-segment rule is now defined, and 771 Merlin pancreas scans have TotalSeg masks. Not changed in this task.

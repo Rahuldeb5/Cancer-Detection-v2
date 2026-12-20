@@ -1,0 +1,9 @@
+threshold,group,median n,mean n,max n,% none,% none within 20 mm of pancreas
+faint,A_localized_lesion,2.0,2.43,20,18.0,23.0
+faint,B_partial_lesion,2.0,2.35,9,19.0,25.0
+faint,C_clean_normal,1.0,1.39,9,38.5,47.5
+faint,D_hard_negative,2.0,2.56,20,28.3,35.4
+binary,A_localized_lesion,1.0,0.8,5,46.1,50.3
+binary,B_partial_lesion,0.0,0.8,4,51.0,53.0
+binary,C_clean_normal,0.0,0.32,3,75.6,79.9
+binary,D_hard_negative,0.0,0.62,4,55.6,63.6
