@@ -1,0 +1,2 @@
+bid,organ,seeds,severity,category,detail
+BDMAP_00007191,pancreas,test_healthy_rep1,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"

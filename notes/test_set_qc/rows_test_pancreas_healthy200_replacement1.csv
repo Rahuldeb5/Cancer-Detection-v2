@@ -1,0 +1,2 @@
+organ,BDMAP ID,label,cohort,num lesions,largest diameter (cm),total lesion volume (cm^3),organ volume (cm^3),slice thickness (mm)
+pancreas,BDMAP_00007191,healthy,ids_5001+,0,0.0,0.0,108.5,3.0

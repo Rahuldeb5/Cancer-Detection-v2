@@ -1,10 +1,4 @@
 bid,organ,seeds,severity,category,detail
-BDMAP_00001343,pancreas,test_healthy110,HIGH,DUPLICATE_SCAN,same CT as BDMAP_00002381 [not in train/test csvs]: same scan re-quantised (r=1.0)
-BDMAP_00002492,pancreas,test_lesion,HIGH,DUPLICATE_SCAN,same CT as BDMAP_00002959 [not in train/test csvs]: bit-identical after reorienting both to RAS
-BDMAP_00002696,pancreas,test_healthy110,HIGH,DUPLICATE_SCAN,same CT as BDMAP_00003629 [not in train/test csvs]: bit-identical after reorienting both to RAS
-BDMAP_00002709,pancreas,test_lesion,HIGH,DUPLICATE_SCAN,same CT as BDMAP_00002405 [not in train/test csvs]: same scan re-quantised (r=0.99987)
-BDMAP_00003736,pancreas,test_healthy110,HIGH,DUPLICATE_SCAN,same CT as BDMAP_00002834 [not in train/test csvs]: bit-identical after reorienting both to RAS
-BDMAP_00005127,pancreas,test_healthy110,HIGH,DUPLICATE_SCAN,same CT as BDMAP_00003727 [not in train/test csvs]: bit-identical after reorienting both to RAS
 BDMAP_00000467,pancreas,test_lesion,HIGH,LESION_DETACHED_FROM_ORGAN,"3 lesion component(s), 1.25 cm3 total, lie entirely outside the pancreas mask and do not touch it"
 BDMAP_00002951,pancreas,test_lesion,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 2.60 cm3 total, lie entirely outside the pancreas mask and do not touch it"
 BDMAP_00003243,pancreas,test_lesion,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 1.34 cm3 total, lie entirely outside the pancreas mask and do not touch it"

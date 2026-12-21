@@ -1,0 +1,3 @@
+BDMAP ID,reason
+BDMAP_00003864,"AbdomenAtlas pancreas mask 170 cm3, 248 mm superior to TotalSeg pancreas, overlaps no organ (notes/test_set_qc, 2026-12-20)"
+BDMAP_00006938,"AbdomenAtlas pancreas mask empty (ORGAN_PART_EMPTY) in a healthy-pancreas row; no organ label (notes/test_set_qc, 2026-12-20)"

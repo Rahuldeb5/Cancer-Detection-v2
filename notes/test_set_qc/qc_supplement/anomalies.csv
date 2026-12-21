@@ -1,0 +1,530 @@
+bid,organ,seeds,severity,category,detail
+BDMAP_00000204,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 2.33 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00000650,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 0.44 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00000805,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 0.79 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00001190,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 0.40 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00001411,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 2.65 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00001537,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"2 lesion component(s), 26.68 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00001763,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 0.80 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00002339,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 7.59 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00002421,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 0.70 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00002754,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 0.75 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00002938,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 58.23 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00003128,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"3 lesion component(s), 14.26 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00003310,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 1.55 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00003370,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"2 lesion component(s), 3.42 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00003394,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 0.32 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00004038,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 1.41 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00004076,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 2.34 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00004111,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 5.61 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00004380,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 0.48 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00004864,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"1 lesion component(s), 0.30 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00004922,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"2 lesion component(s), 2.78 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00005009,pancreas,test_supp,HIGH,LESION_DETACHED_FROM_ORGAN,"6 lesion component(s), 16.28 cm3 total, lie entirely outside the pancreas mask and do not touch it"
+BDMAP_00004118,pancreas,test_supp,HIGH,LESION_IN_ORGAN_HOLE,26% of the lesion sits in an enclosed hole of the pancreas mask
+BDMAP_00001969,pancreas,test_supp,HIGH,LR_MIRRORED,"anatomy mirrored in world coords (liver/gallbladder/IVC on patient-left, spleen/stomach on right): CT is stored L/R-flipped relative to its affine"
+BDMAP_00003272,pancreas,test_supp,HIGH,LR_MIRRORED,"anatomy mirrored in world coords (liver/gallbladder/IVC on patient-left, spleen/stomach on right): CT is stored L/R-flipped relative to its affine"
+BDMAP_00002109,pancreas,test_supp,HIGH,MASK_AFFINE_MISMATCH,"mask header affine differs from CT for pancreas_head, pancreas_body, pancreas_tail, pancreatic_lesion (voxel data IS aligned with CT; header is wrong -> any world-space reorient/resample of these masks misplaces/flips them; fix: copy CT affine onto masks)"
+BDMAP_00002123,pancreas,test_supp,HIGH,MASK_AFFINE_MISMATCH,"mask header affine differs from CT for pancreas_head, pancreas_body, pancreas_tail, pancreatic_lesion (voxel data IS aligned with CT; header is wrong -> any world-space reorient/resample of these masks misplaces/flips them; fix: copy CT affine onto masks)"
+BDMAP_00000204,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 36% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00000257,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 2% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00000477,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 0% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00000485,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 43% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00000555,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 20% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00000650,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 37% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00000898,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 11% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00001190,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 42% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00001231,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 11% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00001446,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 0% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00001537,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 3% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00001767,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 48% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00002230,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 47% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00002288,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 44% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00002311,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 41% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00002676,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 4% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00002698,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 0% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00003128,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 2% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00003272,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 21% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00003295,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 3% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00003370,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 2% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00003394,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 1% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00003510,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 32% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00003879,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 9% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00004038,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 2% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00004076,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 33% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00004796,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 0% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00004922,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 26% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00005002,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 46% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00005009,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 5% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00005121,pancreas,test_supp,HIGH,ORGAN_MASK_EXCLUDES_LESION,only 40% of lesion voxels inside pancreas mask: organ mask is carved out around the lesion (organ has a gap/'bite' where the lesion is)
+BDMAP_00004038,pancreas,test_supp,HIGH,SEGMENTS_INCOMPLETE,segment union covers 99.9% of pancreas; empty segments: ['pancreas_head']
+BDMAP_00004783,pancreas,test_supp,HIGH,SEGMENTS_INCOMPLETE,segment union covers 100.0% of pancreas; empty segments: ['pancreas_head']
+BDMAP_00005009,pancreas,test_supp,HIGH,SEGMENTS_INCOMPLETE,segment union covers 70.5% of pancreas
+BDMAP_00003879,pancreas,test_supp,HIGH,SEGMENTS_OUTSIDE_ORGAN,35.4% of segment voxels lie outside the pancreas mask
+BDMAP_00005009,pancreas,test_supp,HIGH,SEGMENTS_OUTSIDE_ORGAN,30.8% of segment voxels lie outside the pancreas mask
+BDMAP_00002477,pancreas,test_supp,MEDIUM,CSV_DIAMETER_MISMATCH,largest axial diameter from mask 4.01 cm vs CSV 3.1 cm (3D Feret 5.17); often = touching lesions merged into one component
+BDMAP_00002557,pancreas,test_supp,MEDIUM,CSV_DIAMETER_MISMATCH,largest axial diameter from mask 3.78 cm vs CSV 1.4 cm (3D Feret 3.85); often = touching lesions merged into one component
+BDMAP_00003128,pancreas,test_supp,MEDIUM,CSV_DIAMETER_MISMATCH,largest axial diameter from mask 6.95 cm vs CSV 2.0 cm (3D Feret 7.67); often = touching lesions merged into one component
+BDMAP_00003602,pancreas,test_supp,MEDIUM,CSV_DIAMETER_MISMATCH,largest axial diameter from mask 5.54 cm vs CSV 3.8 cm (3D Feret 6.39); often = touching lesions merged into one component
+BDMAP_00004076,pancreas,test_supp,MEDIUM,CSV_DIAMETER_MISMATCH,largest axial diameter from mask 2.73 cm vs CSV 2.1 cm (3D Feret 3.03); often = touching lesions merged into one component
+BDMAP_00000011,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 0.5 cm
+BDMAP_00000037,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 0.5 cm
+BDMAP_00000038,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.1 cm
+BDMAP_00000106,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.6 cm
+BDMAP_00000133,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.0 cm
+BDMAP_00000184,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.5 cm
+BDMAP_00000204,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.8 cm
+BDMAP_00000221,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 0.8 cm
+BDMAP_00000237,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 0.5 cm
+BDMAP_00000257,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.3 cm
+BDMAP_00000280,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00000332,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.3 cm
+BDMAP_00000343,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.1 cm
+BDMAP_00000360,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.2 cm
+BDMAP_00000416,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.2 cm
+BDMAP_00000431,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.7 cm
+BDMAP_00000470,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.9 cm
+BDMAP_00000477,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.7 cm
+BDMAP_00000485,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 5.4 cm
+BDMAP_00000493,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.5 cm
+BDMAP_00000532,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.1 cm
+BDMAP_00000541,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.5 cm
+BDMAP_00000542,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.0 cm
+BDMAP_00000550,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 0.8 cm
+BDMAP_00000555,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00000584,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00000586,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.1 cm
+BDMAP_00000590,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.4 cm
+BDMAP_00000650,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.2 cm
+BDMAP_00000655,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 0.5 cm
+BDMAP_00000670,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.5 cm
+BDMAP_00000676,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.8 cm
+BDMAP_00000696,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.3 cm
+BDMAP_00000701,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.7 cm
+BDMAP_00000732,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 6.2 cm
+BDMAP_00000805,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 5.4 cm
+BDMAP_00000874,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.2 cm
+BDMAP_00000886,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.4 cm
+BDMAP_00000898,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 11.5 cm
+BDMAP_00000956,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.4 cm
+BDMAP_00000993,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00001031,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00001041,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 0.9 cm
+BDMAP_00001118,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.4 cm
+BDMAP_00001125,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.4 cm
+BDMAP_00001137,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00001164,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.4 cm
+BDMAP_00001175,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.9 cm
+BDMAP_00001190,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.9 cm
+BDMAP_00001197,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.0 cm
+BDMAP_00001204,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.6 cm
+BDMAP_00001205,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.1 cm
+BDMAP_00001231,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.0 cm
+BDMAP_00001240,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.9 cm
+BDMAP_00001411,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 5.6 cm
+BDMAP_00001421,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.2 cm
+BDMAP_00001446,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 6.5 cm
+BDMAP_00001473,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.7 cm
+BDMAP_00001491,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.7 cm
+BDMAP_00001504,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 6.1 cm
+BDMAP_00001537,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 6.0 cm
+BDMAP_00001545,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.9 cm
+BDMAP_00001560,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.4 cm
+BDMAP_00001565,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.3 cm
+BDMAP_00001591,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.0 cm
+BDMAP_00001644,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.2 cm
+BDMAP_00001668,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00001712,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.4 cm
+BDMAP_00001722,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.9 cm
+BDMAP_00001746,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.7 cm
+BDMAP_00001763,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.7 cm
+BDMAP_00001767,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.0 cm
+BDMAP_00001804,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.5 cm
+BDMAP_00001812,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.1 cm
+BDMAP_00001814,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.6 cm
+BDMAP_00001880,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 0.9 cm
+BDMAP_00001954,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.1 cm
+BDMAP_00001965,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 5.0 cm
+BDMAP_00001969,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.5 cm
+BDMAP_00002103,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.2 cm
+BDMAP_00002109,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.3 cm
+BDMAP_00002123,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.2 cm
+BDMAP_00002225,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.8 cm
+BDMAP_00002230,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.2 cm
+BDMAP_00002233,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.4 cm
+BDMAP_00002288,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.1 cm
+BDMAP_00002311,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.0 cm
+BDMAP_00002313,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.3 cm
+BDMAP_00002339,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.7 cm
+BDMAP_00002348,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.3 cm
+BDMAP_00002362,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.4 cm
+BDMAP_00002387,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.0 cm
+BDMAP_00002411,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.1 cm
+BDMAP_00002421,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.7 cm
+BDMAP_00002436,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.9 cm
+BDMAP_00002477,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.1 cm
+BDMAP_00002500,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.5 cm
+BDMAP_00002545,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.8 cm
+BDMAP_00002546,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00002557,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.4 cm
+BDMAP_00002564,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.2 cm
+BDMAP_00002579,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.7 cm
+BDMAP_00002580,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.8 cm
+BDMAP_00002610,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 0.8 cm
+BDMAP_00002616,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.6 cm
+BDMAP_00002633,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.2 cm
+BDMAP_00002676,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.7 cm
+BDMAP_00002698,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 6.5 cm
+BDMAP_00002754,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.2 cm
+BDMAP_00002793,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.5 cm
+BDMAP_00002810,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.3 cm
+BDMAP_00002929,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.2 cm
+BDMAP_00002938,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 5.1 cm
+BDMAP_00002944,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.5 cm
+BDMAP_00002956,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.3 cm
+BDMAP_00003017,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.2 cm
+BDMAP_00003036,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.8 cm
+BDMAP_00003050,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.5 cm
+BDMAP_00003114,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.7 cm
+BDMAP_00003121,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.5 cm
+BDMAP_00003128,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.0 cm
+BDMAP_00003130,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.3 cm
+BDMAP_00003141,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.8 cm
+BDMAP_00003160,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.4 cm
+BDMAP_00003177,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 5.1 cm
+BDMAP_00003262,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.0 cm
+BDMAP_00003272,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.5 cm
+BDMAP_00003275,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.0 cm
+BDMAP_00003283,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.6 cm
+BDMAP_00003295,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 8.3 cm
+BDMAP_00003310,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.7 cm
+BDMAP_00003370,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.9 cm
+BDMAP_00003394,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 5.3 cm
+BDMAP_00003396,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.9 cm
+BDMAP_00003427,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.1 cm
+BDMAP_00003438,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.5 cm
+BDMAP_00003452,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.6 cm
+BDMAP_00003483,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.5 cm
+BDMAP_00003496,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.0 cm
+BDMAP_00003502,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.4 cm
+BDMAP_00003510,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00003534,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.5 cm
+BDMAP_00003590,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.1 cm
+BDMAP_00003592,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.8 cm
+BDMAP_00003601,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.0 cm
+BDMAP_00003602,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.8 cm
+BDMAP_00003631,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.6 cm
+BDMAP_00003633,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.2 cm
+BDMAP_00003657,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.4 cm
+BDMAP_00003703,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.3 cm
+BDMAP_00003705,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 0.7 cm
+BDMAP_00003731,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.5 cm
+BDMAP_00003760,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.6 cm
+BDMAP_00003781,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.7 cm
+BDMAP_00003789,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.6 cm
+BDMAP_00003822,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.9 cm
+BDMAP_00003842,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.5 cm
+BDMAP_00003871,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.0 cm
+BDMAP_00003879,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.4 cm
+BDMAP_00004023,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.2 cm
+BDMAP_00004038,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.9 cm
+BDMAP_00004060,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.4 cm
+BDMAP_00004073,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.1 cm
+BDMAP_00004076,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.1 cm
+BDMAP_00004077,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00004079,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00004111,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.1 cm
+BDMAP_00004115,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.4 cm
+BDMAP_00004118,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.9 cm
+BDMAP_00004128,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.0 cm
+BDMAP_00004155,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.5 cm
+BDMAP_00004222,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.9 cm
+BDMAP_00004231,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.5 cm
+BDMAP_00004264,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.5 cm
+BDMAP_00004286,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.9 cm
+BDMAP_00004307,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.4 cm
+BDMAP_00004359,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 7.8 cm
+BDMAP_00004368,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.0 cm
+BDMAP_00004380,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.4 cm
+BDMAP_00004392,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00004438,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.2 cm
+BDMAP_00004511,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.5 cm
+BDMAP_00004514,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00004550,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00004624,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.1 cm
+BDMAP_00004632,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.4 cm
+BDMAP_00004641,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.3 cm
+BDMAP_00004713,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.9 cm
+BDMAP_00004728,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.9 cm
+BDMAP_00004783,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.7 cm
+BDMAP_00004796,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 6.8 cm
+BDMAP_00004841,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00004846,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.5 cm
+BDMAP_00004864,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.2 cm
+BDMAP_00004880,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00004895,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.2 cm
+BDMAP_00004909,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.3 cm
+BDMAP_00004922,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.5 cm
+BDMAP_00004927,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.9 cm
+BDMAP_00004934,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.3 cm
+BDMAP_00004954,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00004992,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.3 cm
+BDMAP_00004994,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 0.7 cm
+BDMAP_00005002,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 5.0 cm
+BDMAP_00005009,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.1 cm
+BDMAP_00005022,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.0 cm
+BDMAP_00005027,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.0 cm
+BDMAP_00005056,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 3.1 cm
+BDMAP_00005109,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.9 cm
+BDMAP_00005121,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.8 cm
+BDMAP_00005153,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 4.6 cm
+BDMAP_00005158,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 1.4 cm
+BDMAP_00005185,pancreas,test_supp,MEDIUM,CSV_LABEL_VS_DIAMETER,label 'lesion' but CSV largest diameter 2.8 cm
+BDMAP_00001473,pancreas,test_supp,MEDIUM,CSV_LESION_COUNT_MISMATCH,CSV 3 lesions vs 2 connected components (2 > 0.1 cm3); sizes 12.07;3.25
+BDMAP_00002230,pancreas,test_supp,MEDIUM,CSV_LESION_COUNT_MISMATCH,CSV 2 lesions vs 3 connected components (3 > 0.1 cm3); sizes 3.79;3.11;0.75
+BDMAP_00000532,pancreas,test_supp,MEDIUM,CSV_SLICE_THICKNESS_WRONG,"CSV slice thickness 0.774 mm but true slice spacing is 5.0 mm (axcodes IPL: CSV took spacing[2], which is in-plane for this orientation)"
+BDMAP_00000805,pancreas,test_supp,MEDIUM,CSV_SLICE_THICKNESS_WRONG,"CSV slice thickness 0.9 mm but true slice spacing is 5.0 mm (axcodes IPL: CSV took spacing[2], which is in-plane for this orientation)"
+BDMAP_00002288,pancreas,test_supp,MEDIUM,CSV_SLICE_THICKNESS_WRONG,"CSV slice thickness 0.6933594 mm but true slice spacing is 5.0 mm (axcodes IPL: CSV took spacing[2], which is in-plane for this orientation)"
+BDMAP_00002421,pancreas,test_supp,MEDIUM,CSV_SLICE_THICKNESS_WRONG,"CSV slice thickness 0.766 mm but true slice spacing is 5.0 mm (axcodes IPL: CSV took spacing[2], which is in-plane for this orientation)"
+BDMAP_00002545,pancreas,test_supp,MEDIUM,CSV_SLICE_THICKNESS_WRONG,"CSV slice thickness 0.76171875 mm but true slice spacing is 5.0 mm (axcodes IPL: CSV took spacing[2], which is in-plane for this orientation)"
+BDMAP_00003128,pancreas,test_supp,MEDIUM,CSV_SLICE_THICKNESS_WRONG,"CSV slice thickness 0.7675781 mm but true slice spacing is 4.0 mm (axcodes IPL: CSV took spacing[2], which is in-plane for this orientation)"
+BDMAP_00004922,pancreas,test_supp,MEDIUM,CSV_SLICE_THICKNESS_WRONG,"CSV slice thickness 0.921875 mm but true slice spacing is 5.0 mm (axcodes IPL: CSV took spacing[2], which is in-plane for this orientation)"
+BDMAP_00005009,pancreas,test_supp,MEDIUM,CSV_SLICE_THICKNESS_WRONG,"CSV slice thickness 0.82421875 mm but true slice spacing is 5.0 mm (axcodes IPL: CSV took spacing[2], which is in-plane for this orientation)"
+BDMAP_00003177,pancreas,test_supp,MEDIUM,MASK_AFFINE_MISMATCH,"mask header affine differs from CT for liver, kidney_left, kidney_right, lung_left, lung_right (voxel data IS aligned with CT; header is wrong -> any world-space reorient/resample of these masks misplaces/flips them; fix: copy CT affine onto masks)"
+BDMAP_00000011,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000037,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000038,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000106,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000133,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000184,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000204,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000221,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000237,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000257,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000280,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000332,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000343,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000360,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000416,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000431,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000470,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000477,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000485,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000493,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000532,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000541,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000542,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000550,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000555,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000584,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000586,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000590,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000650,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000655,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000670,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000676,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000696,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000701,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000732,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000805,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000874,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000886,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000898,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00000956,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000993,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001031,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001041,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001118,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001125,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001137,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001164,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001175,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001190,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001197,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001204,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001205,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001231,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001240,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001411,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001421,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001446,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001473,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001491,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001504,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001537,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001545,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001560,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001565,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001591,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001644,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001668,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001712,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001722,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001746,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001763,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001767,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001804,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001812,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001814,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00001880,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001954,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001965,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00001969,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002103,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002109,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002123,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002225,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002230,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002233,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002288,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002311,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00002313,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00002339,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002348,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002362,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002387,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00002411,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00002421,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002436,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002477,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002500,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002545,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002546,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002557,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002564,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002579,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002580,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002610,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002616,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00002633,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002676,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002698,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002754,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002793,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00002810,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00002929,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002938,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00002944,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00002956,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003017,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003036,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003050,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003114,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003121,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003128,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003130,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003141,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003160,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003177,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003262,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003272,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003275,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003283,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003295,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003310,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003370,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003394,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003396,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003427,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003438,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003452,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003483,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003496,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003502,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003510,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003534,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003590,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003592,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003601,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003602,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003631,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003633,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003657,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003703,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003705,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003731,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003760,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003781,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00003789,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003822,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003842,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003871,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00003879,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004023,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004038,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004060,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004073,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004076,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004077,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004079,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004111,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004115,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004118,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004128,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004155,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004222,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004231,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004264,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004286,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004307,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004359,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004368,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004380,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004392,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004438,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004511,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004514,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004550,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004624,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004632,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004641,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004713,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004728,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004783,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004796,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004841,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004846,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004864,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004880,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004895,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004909,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004922,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004927,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004934,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00004954,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004992,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00004994,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00005002,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00005009,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00005022,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00005027,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00005056,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00005109,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00005121,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00005153,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00005158,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"4 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail;pancreatic_lesion]"
+BDMAP_00005185,pancreas,test_supp,MEDIUM,MASK_STORED_SCALED_INT8,"3 mask(s) stored as int8 -128/127 with scl_slope=1/255, scl_inter=0.502: raw!=0 -> 100% foreground, get_fdata()==1 -> empty (value is 1.00000006). Use >0.5 after scaling. [pancreas_head;pancreas_body;pancreas_tail]"
+BDMAP_00000532,pancreas,test_supp,MEDIUM,PERMUTED_AXES,"axcodes IPL, shape 96x414x511: slice (S/I) axis is voxel axis 0, not 2. Valid affine, but code that assumes array[..., z] is axial reads sagittal slices"
+BDMAP_00000805,pancreas,test_supp,MEDIUM,PERMUTED_AXES,"axcodes IPL, shape 131x365x512: slice (S/I) axis is voxel axis 0, not 2. Valid affine, but code that assumes array[..., z] is axial reads sagittal slices"
+BDMAP_00002288,pancreas,test_supp,MEDIUM,PERMUTED_AXES,"axcodes IPL, shape 84x315x512: slice (S/I) axis is voxel axis 0, not 2. Valid affine, but code that assumes array[..., z] is axial reads sagittal slices"
+BDMAP_00002421,pancreas,test_supp,MEDIUM,PERMUTED_AXES,"axcodes IPL, shape 91x347x475: slice (S/I) axis is voxel axis 0, not 2. Valid affine, but code that assumes array[..., z] is axial reads sagittal slices"
+BDMAP_00002545,pancreas,test_supp,MEDIUM,PERMUTED_AXES,"axcodes IPL, shape 91x381x512: slice (S/I) axis is voxel axis 0, not 2. Valid affine, but code that assumes array[..., z] is axial reads sagittal slices"
+BDMAP_00003128,pancreas,test_supp,MEDIUM,PERMUTED_AXES,"axcodes IPL, shape 163x403x512: slice (S/I) axis is voxel axis 0, not 2. Valid affine, but code that assumes array[..., z] is axial reads sagittal slices"
+BDMAP_00004922,pancreas,test_supp,MEDIUM,PERMUTED_AXES,"axcodes IPL, shape 89x299x489: slice (S/I) axis is voxel axis 0, not 2. Valid affine, but code that assumes array[..., z] is axial reads sagittal slices"
+BDMAP_00005009,pancreas,test_supp,MEDIUM,PERMUTED_AXES,"axcodes IPL, shape 60x347x512: slice (S/I) axis is voxel axis 0, not 2. Valid affine, but code that assumes array[..., z] is axial reads sagittal slices"
+BDMAP_00001137,pancreas,test_supp,MEDIUM,SEGMENTS_INCOMPLETE,segment union covers 92.5% of pancreas
+BDMAP_00001965,pancreas,test_supp,MEDIUM,SEGMENTS_INCOMPLETE,segment union covers 80.9% of pancreas
+BDMAP_00002288,pancreas,test_supp,MEDIUM,SEGMENTS_INCOMPLETE,segment union covers 84.3% of pancreas
+BDMAP_00003310,pancreas,test_supp,MEDIUM,SEGMENTS_INCOMPLETE,segment union covers 87.3% of pancreas
+BDMAP_00003842,pancreas,test_supp,MEDIUM,SEGMENTS_INCOMPLETE,segment union covers 89.7% of pancreas
+BDMAP_00003879,pancreas,test_supp,MEDIUM,SEGMENTS_INCOMPLETE,segment union covers 87.7% of pancreas
+BDMAP_00004922,pancreas,test_supp,MEDIUM,SEGMENTS_INCOMPLETE,segment union covers 87.2% of pancreas
+BDMAP_00001137,pancreas,test_supp,MEDIUM,SEGMENTS_OUTSIDE_ORGAN,9.6% of segment voxels lie outside the pancreas mask
+BDMAP_00001965,pancreas,test_supp,MEDIUM,SEGMENTS_OUTSIDE_ORGAN,8.1% of segment voxels lie outside the pancreas mask
+BDMAP_00002288,pancreas,test_supp,MEDIUM,SEGMENTS_OUTSIDE_ORGAN,9.2% of segment voxels lie outside the pancreas mask
+BDMAP_00003310,pancreas,test_supp,MEDIUM,SEGMENTS_OUTSIDE_ORGAN,14.0% of segment voxels lie outside the pancreas mask
+BDMAP_00000237,pancreas,test_supp,LOW,CSV_LESION_COUNT_TINY_COMPONENTS,CSV 1 vs 3 components; difference explained by components <= 0.1 cm3; sizes 0.05;0.04;0.02
+BDMAP_00001767,pancreas,test_supp,LOW,LUNG_MASK_WRONG,lung_left/right centroid below liver: lung masks label bowel/stomach gas (not one of the 3 organs)
+BDMAP_00003310,pancreas,test_supp,LOW,LUNG_MASK_WRONG,lung_left/right centroid below liver: lung masks label bowel/stomach gas (not one of the 3 organs)
+BDMAP_00003879,pancreas,test_supp,LOW,LUNG_MASK_WRONG,lung_left/right centroid below liver: lung masks label bowel/stomach gas (not one of the 3 organs)
+BDMAP_00004118,pancreas,test_supp,LOW,ORGAN_ENCLOSED_HOLE,2.4 cm3 of 3D-enclosed holes in pancreas mask not containing lesion (kidney: usually renal sinus/collecting system)

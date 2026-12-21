@@ -225,5 +225,6 @@ The A reports matched to candidates from their own scan, another A scan, or a C/
 ### Next (before redoing 503)
 
 1. ~~Decide whether to drop the 33 doubtful scans.~~ Dropped on 2026-12-20 (`data/merlin_pancreas_exclude.csv`). `pancreas_all/` now has **1,146** scans (997 + 149) on both machines.
-2. Run 303 on the 149 new scans.
-3. Build the student under a new dataset ID, with real cases repeated 6x (see CONTEXT.md, Self-Training).
+2. ~~Run 303 on the 149 new scans.~~ Done 2026-12-20 on deep GPU 1 (15:07 to 19:05). 0 errors; lesion in 130/149 (87%). Outputs in `merlin_predictions/pancreas/Dataset303_…__seg_addon/`; all 1,146 linked in `…__seg_all/`. Reproducibility checks on 4 old scans passed. Logs: `logs/deep/pipeline/run_303_addon.log`, `merlin_303_addon.log`.
+3. ~~Build the student under a new dataset ID~~ Started 2026-12-20 as **603** (503's recipe on the 1,146 pool, real x6, GPU 0) and **703** (603 + 239 report-chosen solid scans x2, real x7, GPU 1), by `src/nnunet/run_603_703_seed0.sh` in tmux `p603`. Dataset, plan and preprocessing checks all passed. Trained Dec 20 20:35/20:45 to Dec 21 05:58/06:24 (about 120 s per epoch, CPU-bound with two runs). Val Dice 503 0.241, 603 0.228, 703 0.200; detected 9/16, 8/16, 8/16; healthy clean 4/4, 2/4, 3/4. No difference is significant on 16 scans. Test not run (on hold).
+4. Score 603 and 703 on the fixed pancreas test sets together with the other models, when test is back on.

@@ -1,0 +1,2 @@
+seed,severity,category,n_rows,n_scans
+test_healthy_rep1,MEDIUM,MASK_STORED_SCALED_INT8,1,1

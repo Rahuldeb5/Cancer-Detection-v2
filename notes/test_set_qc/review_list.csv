@@ -1,0 +1,42 @@
+set,BDMAP ID,recommendation,evidence,status
+pancreas_lesion_supp,BDMAP_00001411,remove_or_clean,"2.65 cm3 lesion piece 477 mm superior to TS pancreas, touches no organ",stray piece erased (2026-12-20)
+pancreas_lesion_supp,BDMAP_00003370,remove_or_clean,"2.43 cm3 lesion piece 431 mm superior to TS pancreas, touches no organ",stray piece erased (2026-12-20)
+pancreas_lesion_supp,BDMAP_00004076,remove_or_clean,"2.27 cm3 lesion piece 445 mm superior to TS pancreas, touches no organ; also CSV diameter mismatch; z-downsampled",stray piece erased (2026-12-20)
+pancreas_lesion_supp,BDMAP_00004380,remove_or_clean,"0.48 cm3 lesion piece 433 mm superior to TS pancreas, touches no organ",stray piece erased (2026-12-20)
+pancreas_lesion_supp,BDMAP_00000805,remove_or_clean,"0.79 cm3 piece 97 mm posterior / 48 mm superior, touches no organ (main lesions OK)",stray piece erased (2026-12-20)
+pancreas_lesion_supp,BDMAP_00002421,remove_or_clean,"0.70 cm3 piece 127 mm right / 54 mm inferior, touches no organ (main lesion OK)",stray piece erased (2026-12-20)
+pancreas_lesion_supp,BDMAP_00001537,remove_or_clean,"main 25.7 cm3 lesion touches no organ, 0% inside TS pancreas; 0.94 cm3 piece 123 mm inferior",dropped (2026-12-20)
+pancreas_lesion_supp,BDMAP_00003128,remove_or_clean,main 13.3 cm3 lesion sits on left kidney (79-118 mm from pancreas centre); CSV diameter 2.0 vs mask 6.95 cm,dropped (2026-12-20)
+pancreas_lesion_supp,BDMAP_00005009,remove_or_clean,"7 lesion pieces, 5 detached (up to 75 mm), 0.9% inside TS pancreas",dropped (2026-12-20)
+pancreas_lesion_supp,BDMAP_00002123,remove_or_clean,"AA pancreas overlaps no TS organ; lesion 44 mm from TS pancreas, touches nothing; TS pancreas only 0.7 cm3; MASK_AFFINE_MISMATCH on lesion masks",dropped (2026-12-20)
+pancreas_lesion,BDMAP_00004219,remove_or_clean,"1.77 cm3 piece 458 mm superior to TS pancreas, touches no organ",dropped (2026-12-20)
+pancreas_lesion,BDMAP_00005856,remove_or_clean,2.30 cm3 piece 463 mm inferior to TS pancreas,stray piece erased (2026-12-20)
+pancreas_lesion,BDMAP_00004493,remove_or_clean,0.95 cm3 piece 193 mm inferior to TS pancreas,stray piece erased (2026-12-20)
+pancreas_healthy110_s0,BDMAP_00003864,remove_or_clean,"AA pancreas 170 cm3, centroid 248 mm superior to TS pancreas, overlaps no TS organ (Dice 0); organ label is wrong",dropped (2026-12-20)
+pancreas_lesion_supp,BDMAP_00001969,review,"AA QC LR_MIRRORED; TS also fails (pancreas 0.3 cm3, liver 153 cm3); flips do not fix; look at CT","kept, not reviewed"
+pancreas_lesion_supp,BDMAP_00003272,review,AA QC LR_MIRRORED; TS pancreas 7.9 cm3 vs AA 76.5 cm3; lesion 37 mm from TS pancreas,"kept, not reviewed"
+pancreas_lesion_supp,BDMAP_00000204,review,"2.33 cm3 piece on the liver, 21 mm from TS pancreas","kept, not reviewed"
+pancreas_lesion_supp,BDMAP_00002339,review,"7.6 cm3 lesion 0% inside TS pancreas, 10.5 mm away","kept, not reviewed"
+pancreas_lesion_supp,BDMAP_00003394,review,0.32 cm3 piece 76 mm left / 63 mm superior; main lesion mostly on liver,"kept, not reviewed"
+pancreas_lesion_supp,BDMAP_00004922,review,2 of 3 pieces detached (20 and 50 mm),"kept, not reviewed"
+pancreas_lesion_supp,BDMAP_00002557,review,CSV diameter 1.4 cm vs mask 3.78 cm,"kept, not reviewed"
+pancreas_lesion_supp,BDMAP_00002477,review,CSV diameter mismatch,"kept, not reviewed"
+pancreas_lesion_supp,BDMAP_00003602,review,CSV diameter mismatch,"kept, not reviewed"
+pancreas_lesion,BDMAP_00000467,review,"3 pieces 80-92 mm inferior to TS pancreas, AA/TS organ Dice 0.04","kept, not reviewed"
+pancreas_lesion,BDMAP_00005626,review,detached piece ~62 mm from TS pancreas,"kept, not reviewed"
+pancreas_lesion,BDMAP_00007386,review,detached piece ~80 mm from TS pancreas,"kept, not reviewed"
+pancreas_lesion,BDMAP_00001219,review,7.26 cm3 piece touching left kidney,"kept, not reviewed"
+pancreas_lesion,BDMAP_00000118,review,"TS pancreas 1.81 cm3, AA/TS Dice 0.057, lesion 22.7 mm away; MASK_AFFINE_MISMATCH","kept, not reviewed"
+pancreas_lesion,BDMAP_00003325,review,lesion 0% inside 18 cm3 TS pancreas,"kept, not reviewed"
+pancreas_lesion,BDMAP_00007003,review,CSV diameter 1.8 cm vs mask 2.85 cm,"kept, not reviewed"
+pancreas_healthy110_s0,BDMAP_00005135,review,"ORGAN_HU_IMPLAUSIBLE confirmed by TS (5.8% < -200 HU), AA/TS Dice 0.78: probably fatty pancreas, keep","kept, not reviewed; also in pancreas_healthy200"
+pancreas_healthy110_s0,BDMAP_00003757,review,"AA pancreas 13 cm3 vs TS 96 cm3 (AA is partial, Dice 0.19); matters only for organ-restricted scoring","kept, not reviewed; also in pancreas_healthy200"
+pancreas_healthy110_s0,BDMAP_00003142,review,"AA pancreas 18 cm3 vs TS 83 cm3 (partial, Dice 0.31)","kept, not reviewed; also in pancreas_healthy200"
+pancreas_healthy110_s0,BDMAP_00003374,review,"AA pancreas 15 cm3 vs TS 47 cm3 (partial, Dice 0.32)","kept, not reviewed; also in pancreas_healthy200"
+pancreas_healthy200,BDMAP_00006938,remove_or_clean,AbdomenAtlas pancreas mask empty (ORGAN_PART_EMPTY) in a healthy row,not drawn: excluded and replaced by BDMAP_00007191 (2026-12-20)
+pancreas_healthy200,BDMAP_00002636,review,LR_MIRRORED (CT stored L/R-flipped relative to its affine); MASK_AFFINE_MISMATCH on sub-segment masks only,"kept, not reviewed"
+pancreas_healthy200,BDMAP_00001960,review,"AA pancreas 6.5 cm3, ~90% inside TS pancreas 119 cm3 (partial AA mask, Dice 0.09)","kept, not reviewed"
+pancreas_healthy200,BDMAP_00004019,review,"AA pancreas 11.6 cm3 inside TS 65 cm3 (partial, Dice 0.28); AA QC SEGMENTS_INCOMPLETE","kept, not reviewed"
+pancreas_healthy200,BDMAP_00002915,review,"AA pancreas 40 cm3 vs TS 92 cm3 (partial, Dice 0.49); AA QC SEGMENTS_OUTSIDE_ORGAN","kept, not reviewed"
+pancreas_healthy200,BDMAP_00002142,review,only ~6 cm3 of pancreas in view (72 slices); AA and TS agree (Dice 0.87),"kept, not reviewed"
+pancreas_healthy200,BDMAP_00003844,review,only ~2-4 cm3 of pancreas in view (125 slices); AA and TS agree (Dice 0.59); AA QC SEGMENTS_INCOMPLETE,"kept, not reviewed"

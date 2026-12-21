@@ -27,7 +27,9 @@ INPUTS = {"1": "CT -> lesion (2-class softmax)",
           "4": "CT -> lesion (2-class softmax); real x5 + teacher pseudo-labels",
           "2": "CT -> organ+lesion; region-based sigmoid (TotalSegmentator organ label)",
           "3": "CT -> organ+lesion; 3-class softmax (TotalSegmentator organ label)",
-          "5": "CT -> organ+lesion; 3-class softmax; real x5 + 303 pseudo-labels (organ+lesion)"}
+          "5": "CT -> organ+lesion; 3-class softmax; real x5 + 303 pseudo-labels (organ+lesion)",
+          "6": "CT -> organ+lesion; 3-class softmax; real x6 + 303 pseudo-labels on pancreas_all (1,146)",
+          "7": "CT -> organ+lesion; 3-class softmax; real x7 + 303 pseudo-labels on pancreas_all, 239 solid x2 (report-chosen)"}
 
 
 def main():

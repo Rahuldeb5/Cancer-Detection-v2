@@ -1,0 +1,5 @@
+BDMAP_00003844 shape=(511, 352, 125) AA=4.3cm3 TSpanc=1.8cm3 TSliver=1215cm3 dice=0.588 dice_flipLR=0.256 dice_flipAP=0.000 dice_flipSI=0.000 AA_minus_TS_centroid_mm=[-1, -3, 0] AA_overlaps_TS={'pancreas': 1322}
+BDMAP_00004019 shape=(243, 182, 144) AA=11.6cm3 TSpanc=64.8cm3 TSliver=1331cm3 dice=0.277 dice_flipLR=0.000 dice_flipAP=0.120 dice_flipSI=0.000 AA_minus_TS_centroid_mm=[-35, -18, 18] AA_overlaps_TS={'pancreas': 3134}
+BDMAP_00001960 shape=(481, 377, 603) AA=6.5cm3 TSpanc=118.7cm3 TSliver=2015cm3 dice=0.093 dice_flipLR=0.000 dice_flipAP=0.041 dice_flipSI=0.000 AA_minus_TS_centroid_mm=[-21, -30, 7] AA_overlaps_TS={'pancreas': 7622}
+BDMAP_00002142 shape=(231, 196, 72) AA=6.6cm3 TSpanc=5.6cm3 TSliver=1093cm3 dice=0.875 dice_flipLR=0.089 dice_flipAP=0.000 dice_flipSI=0.000 AA_minus_TS_centroid_mm=[0, 0, 0] AA_overlaps_TS={'pancreas': 1589}
+BDMAP_00002915 shape=(505, 413, 582) AA=40.0cm3 TSpanc=92.2cm3 TSliver=1387cm3 dice=0.490 dice_flipLR=0.341 dice_flipAP=0.000 dice_flipSI=0.000 AA_minus_TS_centroid_mm=[19, 1, -16] AA_overlaps_TS={'pancreas': 82153}

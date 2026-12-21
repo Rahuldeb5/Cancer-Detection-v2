@@ -1,0 +1,31 @@
+BDMAP_00004219 comp1 1.77cm3 HU=31 offset_from_pancreas_RAS_mm=[1, -45, 458] touches={} z_extent=978
+BDMAP_00005856 comp1 4.73cm3 HU=55 offset_from_pancreas_RAS_mm=[7, 16, -3] touches={'pancreas': 3086} z_extent=279
+BDMAP_00005856 comp2 2.30cm3 HU=43 offset_from_pancreas_RAS_mm=[60, -41, -463] touches={} z_extent=279
+BDMAP_00004493 comp1 0.94cm3 HU=90 offset_from_pancreas_RAS_mm=[-5, 5, 17] touches={'liver': 6, 'pancreas': 855} z_extent=99
+BDMAP_00004493 comp2 0.95cm3 HU=53 offset_from_pancreas_RAS_mm=[-3, 48, -193] touches={} z_extent=99
+nnUNetv2/test_set/pancreas_healthy110_s0:
+ct_canonical
+images
+labels
+manifest.csv
+organ_labels
+test.csv
+
+nnUNetv2/test_set/pancreas_lesion:
+ct_canonical
+images
+labels
+manifest.csv
+organ_labels
+test.csv
+
+nnUNetv2/test_set/pancreas_lesion_supp:
+ct_canonical
+images
+labels
+manifest.csv
+organ_labels
+test.csv
+pancreas_healthy110_s0
+pancreas_lesion
+pancreas_lesion_supp

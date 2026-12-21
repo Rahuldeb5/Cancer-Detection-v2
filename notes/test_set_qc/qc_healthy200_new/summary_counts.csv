@@ -1,0 +1,13 @@
+seed,severity,category,n_rows,n_scans
+test_healthy_new,HIGH,LR_MIRRORED,1,1
+test_healthy_new,HIGH,MASK_AFFINE_MISMATCH,1,1
+test_healthy_new,HIGH,SEGMENTS_INCOMPLETE,2,2
+test_healthy_new,HIGH,SEGMENTS_OUTSIDE_ORGAN,1,1
+test_healthy_new,HIGH,TRAIN_TEST_LEAK,2,2
+test_healthy_new,LOW,LUNG_MASK_WRONG,1,1
+test_healthy_new,MEDIUM,CSV_SLICE_THICKNESS_WRONG,9,9
+test_healthy_new,MEDIUM,MASK_STORED_SCALED_INT8,90,90
+test_healthy_new,MEDIUM,ORGAN_PART_EMPTY,1,1
+test_healthy_new,MEDIUM,PERMUTED_AXES,9,9
+test_healthy_new,MEDIUM,SEGMENTS_INCOMPLETE,3,3
+test_healthy_new,MEDIUM,SEGMENTS_OUTSIDE_ORGAN,1,1

@@ -1,6 +1,6 @@
 # CONTEXT.md — Report-Guided Pancreatic Lesion Segmentation
 
-Read this before writing any data-loading, training or evaluation code. Facts were checked against the repo and the `deep` server on 2026-12-19; the Merlin scan facts on 2026-12-20.
+Read this before writing any data-loading, training or evaluation code. Facts were checked against the repo and the `deep` server on 2026-12-19; the Merlin scan facts, the 303 add-on outputs and 603/703 on 2026-12-20 and 21.
 
 - `[OPEN]` = a decision or task still to do. `[UNVERIFIED]` = not supported by anything in the repo or on deep.
 - Task history: `notes/project_summary/tasks.csv`. Raw logs: `logs/README.md`. Training code: `src/README.md`.
@@ -21,7 +21,7 @@ Read this before writing any data-loading, training or evaluation code. Facts we
   - Organ masks decide **where to look**, never **what is there**: no mask holes, shape or contour as candidate or selection features (TotalSeg carves tumors and cysts out of organs).
   - Training organ label = `fill_holes(TotalSeg organ) ∪ GT lesion`.
   - Same masks and version for every method and set. AbdomenAtlas organ masks are only a reference check.
-  - `[OPEN]` Only the 150 seed-0 CTs are segmented so far. Seeds 1 and 2, val, test and Merlin are not.
+  - `[OPEN]` Segmented so far: the 150 seed-0 CTs and all four pancreas test sets (`nnUNetv2/organ_masks/totalseg_2.18.0_test/<set>/masks`, Dec 20, used for QC only). Seeds 1 and 2, val, liver/kidney test and the full Merlin set are not.
 - **Sub-segments:** TotalSeg gives whole pancreas only. Head/body/tail for report matching come from one geometric rule applied to the TotalSeg pancreas on every set, validated against AbdomenAtlas head/body/tail masks. `[OPEN: rule not defined]`
 
 ### Compute
@@ -48,6 +48,8 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 | 3xx | organ + lesion, **flat 3-class softmax** | 303 |
 | 4xx | student of 1xx | 403 (teacher 103) |
 | 5xx | student of 3xx | 503 (teacher 303) |
+| 6xx | student of 3xx on `pancreas_all/` (1,146 Merlin) | 603 (teacher 303), Dec 21 |
+| 7xx | as 6xx, solid-lesion scans repeated (report-chosen) | 703 (teacher 303), Dec 21 |
 
 **Pancreas results, seed 0** (val = 16 lesion + 4 healthy; test = 110 lesion + 110 healthy):
 
@@ -58,10 +60,13 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 | 303 | 0.156 | 0.210 | 55/110 | 83.6% |
 | 403 | 0.080 | 0.058 | 30/110 | 0.9% |
 | 503 | 0.241 | **0.234** | **73/110** | 61.8% |
+| 603 | 0.228 | not run | not run | not run |
+| 703 | 0.200 | not run | not run | not run |
 
 - **503 vs its teacher 303 (paired, test):** detection +16 points (p < 0.001), but healthy scans with no false alarm −22 points (p < 0.001). The Dice gain is not significant (+0.023, 95% CI −0.001 to +0.049).
+- **603 and 703 (val only; test on hold, Dec 21):** val lesion scans detected 503 9/16, 603 8/16, 703 8/16; healthy val scans with no false alarm 4/4, 2/4, 3/4. Per-scan Dice differences are not significant (paired Wilcoxon on the 16: 503 vs 603 p = 0.59, 503 vs 703 p = 0.26, 603 vs 703 p = 0.16). Val cannot tell them apart.
 - **Val and test rank the models differently.** With 16 lesion scans, val is too small to choose between models.
-- **Test has already been scored for all five models.** Don't tune on it. Fix choices on val or a new held-out set first.
+- **Test has already been scored for all five models** (on the pre-fix sets; see the test-set notes below). Don't tune on it. Fix choices on val or a new held-out set first.
 - **Kidney and liver (val only, n = 16 lesion scans each):** Dice 101 = 0.453, 201 = 0.614; 102 = 0.531, 202 = 0.519.
 - **Organ Dice:** 303 and 503 are the same (0.770 on lesion scans, about 0.80 on healthy scans).
 
@@ -76,13 +81,32 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 
 ### AbdomenAtlas 3.0 Mini (Labelled Masks & Test Set)
 
-- **Paths:** `/home/rahuldeb5/datasets/AbdomenAtlasFiltered/{image_only,mask_only}/<BDMAP_ID>/` (1,523 scans = seeds ∪ test ∪ reserve).
-- **The tarballs and the metadata CSV are no longer on the PC** (`AbdomenAtlas3.0Mini/` is gone). Any scan outside those 1,523 must be downloaded again, then extracted with `scripts/filter_abdomenatlas.py --keep-tarballs`.
+- **Paths:** `/home/rahuldeb5/datasets/AbdomenAtlasFiltered/{image_only,mask_only}/<BDMAP_ID>/` (1,736 scans = seeds ∪ test ∪ reserve ∪ val ∪ pancreas test supplement).
+- **Tarballs:** not on the PC (only `AbdomenAtlas3.0Mini/AbdomenAtlas3.0MiniWithMeta.csv` was restored, Dec 20). The 46 supplement tarballs are kept on deep in `/home/admin/ssd/datasets/AbdomenAtlas3.0Mini` (297 GB). Download new scans on deep, then extract with `scripts/filter_abdomenatlas.py --keep-tarballs`.
+- **Hugging Face repo truncated (2026-12-10):** squashed to one commit (`c4f82141`). The old revision is gone, and image tarballs now stop at `BDMAP_00005195` (masks still go to 09262). Scans with higher IDs that are not already on disk can no longer be downloaded.
 - **Seeds:** `data/iid_train_labeled_seed{0,1,2}.csv`, QC-clean. Each has 50 rows per organ: 10 healthy, 5 lesions of 1–2 cm, 35 of 2–8 cm. QC docs: `notes/train_mask_qc/README.md`, `notes/train_set_rebuild/README.md`.
 - **Validation:** `data/iid_train_val.csv`, 60 scans = 20 per organ (16 lesion, 4 healthy), shared by all seeds. See `notes/val_set/README.md`.
-- **Test:** `data/iid_test.csv`, 926 scans with one row per organ. Pancreas: 110 lesion, 816 healthy; the evaluation uses all 110 lesion scans and 110 healthy ones sampled with seed 0. Liver: 131 lesion. Kidney: 218 lesion.
+- **Test:** `data/iid_test.csv`, 926 scans with one row per organ. Pancreas: 110 lesion, 816 healthy. Liver: 131 lesion. Kidney: 218 lesion.
+- **Pancreas test sets (prepared, under `nnUNetv2/test_set/`, identical on PC and deep; current as of Dec 20):**
+
+  | set | scans | what |
+  |---|---|---|
+  | `pancreas_lesion` | 109 | all `iid_test.csv` pancreas lesion rows minus 1 dropped |
+  | `pancreas_lesion_supp` | 209 | supplement (below) minus 4 dropped |
+  | `pancreas_healthy200` | 200 | **the healthy set to use from now on**: 109 kept from `pancreas_healthy110_s0` + 91 new (`data/iid_test_pancreas_healthy200.csv`, built by `scripts/build_healthy200.py`) |
+  | `pancreas_healthy110_s0` | 109 | the old healthy set (seed-0 sample) minus 1 dropped; superseded, kept because past scores used it |
+
+- **Pancreas test supplement (Dec 20):** `data/iid_test_pancreas_supplement.csv`, 290 extra pancreas lesion rows taken from `IID_train` (so they are also in the unlabeled exclude list). 213 were downloaded; the 77 no longer on Hugging Face are in `data/iid_test_pancreas_supplement_exclude.csv`.
+- **Test-set label fixes (Dec 20), listed in `data/test_label_fixes.csv` and applied in place by `scripts/apply_test_label_fixes.py`:**
+  - Erased a far-off stray lesion piece (126–467 mm from the rest, touching no organ) in 8 scans. `test.csv` lesion count, volume and diameter were updated where needed.
+  - Dropped 6 scans with wrong labels: 1 lesion, 4 supplement, 1 healthy.
+  - Originals are in `<set>/_qc_backup/` and `<set>/_dropped/`; each set's `qc_fixes_applied.csv` logs what changed.
+  - Healthy `BDMAP_00006938` (empty pancreas mask) was never drawn into the 200; `data/iid_test_pancreas_healthy_exclude.csv`.
+  - Details and the remaining review-only flags: `notes/test_set_qc/README.md`, `review_list.csv`.
+- **Scores are out of date.** The five models' existing test scores used the unfixed `pancreas_lesion` and `pancreas_healthy110_s0`. `[OPEN: predict and score pancreas_lesion, pancreas_lesion_supp and pancreas_healthy200 for all models together]`
+- **Test preparation:** `src/nnunet/prepare_test.py` + `prepare_organ_labels.py`, then `predict_compact.py` + `score_test.py`. No nnU-Net preprocessing step exists for the test set.
 - **Leakage check (Dec 19):** seeds, val and test share no scan, and no known duplicate pair crosses them.
-- **AbdomenAtlas unlabeled pool (not planned; rules if ever needed):** `IID_train` minus `data/iid_train_unlabeled_exclude.csv` (`applies_to = all` + current seed), minus `iid_train_val.csv`, minus that seed's labeled scans. The full IID_train list is not in the repo, and most of its scans are not on disk.
+- **AbdomenAtlas unlabeled pool (not planned; rules if ever needed):** `IID_train` minus `data/iid_train_unlabeled_exclude.csv` (530 scans, including the 290 test-supplement IDs; `applies_to = all` + current seed), minus `iid_train_val.csv`, minus that seed's labeled scans. The full IID_train list is not in the repo, and most of its scans are not on disk.
 - **Duplicates:** metadata checks miss twins (e.g. `BDMAP_00002501 ↔ test BDMAP_00003580`). Run `scripts/qc_find_duplicate_cts.py` on any new scans; copies can be flipped, permuted or L/R mirrored. `IID_test` has 4 internal duplicate pairs and at least one L/R mirror (`BDMAP_00002117`), left as is.
 - **Reserve is nearly used up.** After the seeds and val, no clean row is left for liver 2–8 cm, liver healthy or pancreas 2–8 cm. Clean 1–2 cm rows left: pancreas 5, liver 2, kidney 7. Kidney 2–8 cm has 16.
 - **Changing a seed:** use `scripts/rebuild_train_seeds.py`, then re-run the final QC (`notes/train_set_rebuild/README.md` §8). It skips the 60 val scans and adds them to the unlabeled exclude list.
@@ -171,13 +195,15 @@ def load_case(ct_path, mask_paths):
 
 - **Offline, in rounds (teacher → student), not online.** The teacher runs once over the whole pool; outputs are saved; each method turns the same saved outputs into pseudo-masks; a student is trained. Round 2 (student becomes teacher) is an optional ablation. Reasons: report checking needs saved candidates, pseudo-mask quality must be measurable, and baselines must share one teacher output.
 - **Merlin inference:** `src/nnunet/predict_compact.py` on `merlin_pool/<organ>/` (nnU-Net naming, full CT, no manual resampling). Its masks match `nnUNetv2_predict` except for a few borderline voxels.
-- **Saved teacher outputs** (pancreas, 997 scans each, on deep under `nnUNetv2/merlin_predictions/pancreas/`):
+- **Saved teacher outputs** (pancreas, 997 scans each unless noted, on deep under `nnUNetv2/merlin_predictions/pancreas/`):
 
   | folder | contents |
   |---|---|
   | `Dataset103_…__nnUNetTrainer_250epochs/` | mask, uint8 probability |
   | `Dataset103_…__nnUNetTrainer_250epochs__logit/` | the same, plus lesion logit |
   | `Dataset303_…__nnUNetTrainer_250epochs__seg/` | mask, full 0/1/2 map, uint8 lesion and pancreas probabilities, lesion margin |
+| `Dataset303_…__nnUNetTrainer_250epochs__seg_addon/` | the same 5 outputs for the 149 add-on scans (Dec 20, GPU 1, same settings) |
+| `Dataset303_…__nnUNetTrainer_250epochs__seg_all/` | relative links to all 1,146 `pancreas_all/` scans (997 from `__seg/`, 149 from `__seg_addon/`); point the next student here |
 
 - **Low-threshold candidates: use the logit files.** The uint8 probabilities lose everything below about 0.002, and our candidate threshold is 0.001.
   - `103`: fixed on Dec 2. `_logit.nii.gz` is `int16` × 0.001, floored at −15 (P ≈ 3e-7), so P = sigmoid(logit). P > 0.001 means logit > −6.907.
@@ -185,11 +211,19 @@ def load_case(ct_path, mask_paths):
 - **Pseudo-mask rules per method:** Self-training = the teacher's own argmax mask (0.5 for 2-class), unfiltered, no report use (not even to drop scans). Ours = low-threshold candidates (303 margin > −6.907); the report selects, sizes, or abstains; normal-pancreas reports give all-background negatives; ignore label for organs the report does not address.
 - **Student recipe (identical for every pseudo-mask method):** Trained **from scratch** (random init), stock `nnUNetTrainer_250epochs`, default lr 1e-2, on the $N$ real masks plus pseudo-masks, using the teacher's plans (moved with `nnUNetv2_move_plans_between_datasets`, never re-fingerprinted on Merlin). Not a fine-tune of the weak model: fine-tuning on its own labels starts near zero loss and reinforces its errors, and makes the comparison with the weak model muddy.
 - **Real-mask weighting:** Each real case repeated 5× as extra case IDs (symlinks), so real cases are ~20% of samples (250 of 1,247 for seed-0 pancreas). Fixed before results, same ratio for every student, reported in the paper. At $N$ = 10 or 25 the repeat count must rise to keep 20% (about 25× and 10× with the 997-scan pool). Optional ablation: ratio 1 vs 5.
-- **Completed students:** `Dataset403_Seed0PancreasST` (teacher 103) and `Dataset503_Seed0PancreasOrganST` (teacher 303), both 50 real × 5 + 997 pseudo on the identical pool.
-- **Redoing 503 with `pancreas_all/` (not started):**
-  - 303 must first predict the 149 new scans (same `predict_compact.py` settings as the 997).
-  - Repeat real cases **6×** instead of 5×: 300 of 1,446 samples = 20.7%. With 5× it would be 17.9%.
-  - Use a new dataset ID and a copy of `run_503_seed0.sh`: that script hard-codes 503, the 997-scan pool and 1,247 cases.
+- **Completed students:** `Dataset403_Seed0PancreasST` (teacher 103) and `Dataset503_Seed0PancreasOrganST` (teacher 303), both 50 real × 5 + 997 pseudo on the identical pool. Real-case repeats are set per student to keep about 20% (6× for 603, 7× for 703).
+- **Redoing 503 with `pancreas_all/` (done Dec 21 as 603 and 703, `src/nnunet/run_603_703_seed0.sh`; trained Dec 20 20:35 to Dec 21 06:24, about 120 s per epoch with both running, CPU-bound):**
+  - ~~303 must first predict the 149 new scans~~ Done Dec 20 (`__seg_addon/`, linked with the 997 in `__seg_all/`). Re-predicting 4 old scans (2 with lesions) on the same GPU gave identical lesion masks; margins differ by at most 0.64, and only far below the candidate threshold. `__seg/` was left untouched (file-listing md5 checked before and after).
+  - 303 finds a lesion in 130 of the 149 (87%): A 59/71, B 57/64, E 14/14. Median lesion 5.9 cm³. Empty pancreas in 1 (AC4243402). The 19 with no lesion are listed in `logs/deep/pipeline/merlin_303_addon_pseudo_stats.csv` (lesion_cm3 = 0); keep them in self-training like the other misses.
+  - **`Dataset603_Seed0PancreasOrganSTAll`** = 503's recipe on the bigger pool: 50 real × **6** + 1,146 pseudo = 1,446 case IDs (20.7% real; 5× would give 17.9%). No report use. GPU 0.
+  - **`Dataset703_Seed0PancreasOrganSTSolid`** = 603 plus the 239 solid scans repeated once more (2× each): 50 real × **7** + 1,146 + 239 = 1,735 case IDs (20.2% real). Solid scans with a 303 lesion go from 16.5% of samples to 27.6%. GPU 1.
+    - The 239 = report `lesion_type_overall == solid` (301 in the pool) **and** 303 predicted a lesion. The 62 solid scans where 303 found nothing are not repeated, since repeating them would double "no lesion" labels on lesion scans. Lists: `data/merlin_pancreas_solid_oversample_ids.txt` and `…_oversample.csv` (`scripts/build_solid_oversample_list.py`).
+    - **703 uses reports** (to choose what to repeat), so it is not a report-free self-training baseline. Treat it as a simple report-guided variant. 303 finds a lesion in 239/301 solid scans but only 126/311 cystic ones.
+  - Same teacher outputs (`__seg_all/`), plans moved from 303, stock `nnUNetTrainer_250epochs`, fold all, random init, both on 2080 Tis (paired with 303 and 503).
+  - **Preprocessed files are mostly links:** 603 links the real cases to 303's files and the 997 old Merlin scans to **503's preprocessed folder (do not delete it)**, and preprocessed only the 149 new scans. 703 links everything to 603's folder.
+  - Evaluation: val only (20 scans). **AbdomenAtlas test is on hold** (Dec 20).
+  - Where things are (deep, `nnUNetv2/`): `nnUNet_raw/Dataset{603,703}_…/` (with `real_ids.txt`, `pseudo_ids.txt`, 603's `old_ids.txt`/`new_ids.txt`, 703's `oversample_ids.txt`), `nnUNet_preprocessed/…`, `nnUNet_results/…/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_all/`, `exports/`, val predictions in `predictions/iid_train_val/seed0/pancreas/Dataset{603,703}_…__nnUNetTrainer_250epochs/`. Log: `logs/run_603_703.log`. Repo copies: `logs/deep/pipeline/` (run, val and dataset READMEs) and `logs/deep/nnunet_training/Dataset{603,703}_…/`.
+  - `[OPEN]` Test scoring of 603 and 703 (with the other models, on the fixed test sets) once test is back on.
   - The add-on changes the mix of scans (lesion scans only, mostly solid), so compare every method on the same pool. A new student on `pancreas_all/` is not directly comparable with 503.
 - **Scans where the teacher found nothing:** `103` is empty on 228. Of these, **123 are report-positive** (A or B), so they are misses, and 105 have no reported lesion (76 clean normal, 29 hard negative). Keep all of them in the self-training baseline (it must not use reports), but don't describe them as negatives.
 - **Teacher for our report-guided method: `303`** (decided Dec 19). Its baseline is therefore 503, which starts from the same teacher output. Beating only 403 would show little.

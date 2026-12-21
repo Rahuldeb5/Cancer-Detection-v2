@@ -1,0 +1,40 @@
+BDMAP_00000204 comp1 1.60cm3 HU=90 offset_from_pancreas_RAS_mm=[-29, 8, 13] touches={'pancreas': 1566} z_extent=58
+BDMAP_00000204 comp2 2.33cm3 HU=91 offset_from_pancreas_RAS_mm=[38, 47, -7] touches={'liver': 2288} z_extent=58
+BDMAP_00000204 comp3 1.02cm3 HU=75 offset_from_pancreas_RAS_mm=[53, 11, -12] touches={'liver': 196, 'pancreas': 492} z_extent=58
+BDMAP_00000805 comp1 18.21cm3 HU=17 offset_from_pancreas_RAS_mm=[-34, -3, 12] touches={'pancreas': 4848} z_extent=131
+BDMAP_00000805 comp2 0.79cm3 HU=33 offset_from_pancreas_RAS_mm=[-42, -97, 48] touches={} z_extent=131
+BDMAP_00000805 comp3 41.01cm3 HU=15 offset_from_pancreas_RAS_mm=[36, 1, -18] touches={'pancreas': 7267} z_extent=131
+BDMAP_00001411 comp1 28.59cm3 HU=65 offset_from_pancreas_RAS_mm=[-6, 0, 12] touches={'liver': 3295, 'pancreas': 8378} z_extent=350
+BDMAP_00001411 comp2 2.65cm3 HU=32 offset_from_pancreas_RAS_mm=[14, 31, 477] touches={} z_extent=350
+BDMAP_00001537 comp1 25.74cm3 HU=24 offset_from_pancreas_RAS_mm=[-45, 30, -8] touches={} z_extent=410
+BDMAP_00001537 comp2 0.94cm3 HU=33 offset_from_pancreas_RAS_mm=[-1, 35, -123] touches={} z_extent=410
+BDMAP_00001537 comp3 0.75cm3 HU=39 offset_from_pancreas_RAS_mm=[20, 9, -43] touches={'pancreas': 513} z_extent=410
+BDMAP_00001969 comp1 3.30cm3 HU=2 offset_from_pancreas_RAS_mm=[-10, -4, -19] touches={} z_extent=663
+BDMAP_00002123 comp1 5.98cm3 HU=31 offset_from_pancreas_RAS_mm=[59, -27, -18] touches={} z_extent=299
+BDMAP_00002421 comp1 1.89cm3 HU=77 offset_from_pancreas_RAS_mm=[13, 22, 5] touches={'liver': 53, 'pancreas': 1367} z_extent=91
+BDMAP_00002421 comp2 0.70cm3 HU=20 offset_from_pancreas_RAS_mm=[127, 18, -54] touches={} z_extent=91
+BDMAP_00003128 comp1 0.43cm3 HU=45 offset_from_pancreas_RAS_mm=[-118, -41, 20] touches={'kidney_left': 232} z_extent=163
+BDMAP_00003128 comp2 0.52cm3 HU=13 offset_from_pancreas_RAS_mm=[-79, -26, 40] touches={} z_extent=163
+BDMAP_00003128 comp3 13.30cm3 HU=40 offset_from_pancreas_RAS_mm=[-52, -19, -40] touches={'kidney_left': 2601} z_extent=163
+BDMAP_00003128 comp4 1.11cm3 HU=30 offset_from_pancreas_RAS_mm=[-48, -3, 15] touches={'pancreas': 855} z_extent=163
+BDMAP_00003272 comp1 1.25cm3 HU=57 offset_from_pancreas_RAS_mm=[-53, -18, -33] touches={} z_extent=91
+BDMAP_00003370 comp1 5.01cm3 HU=63 offset_from_pancreas_RAS_mm=[19, -8, 20] touches={'liver': 15, 'pancreas': 1338} z_extent=340
+BDMAP_00003370 comp2 2.43cm3 HU=29 offset_from_pancreas_RAS_mm=[24, 19, 431] touches={} z_extent=340
+BDMAP_00003370 comp3 0.99cm3 HU=62 offset_from_pancreas_RAS_mm=[31, 8, 1] touches={'liver': 281, 'pancreas': 1082} z_extent=340
+BDMAP_00003394 comp1 0.32cm3 HU=69 offset_from_pancreas_RAS_mm=[-76, 6, 63] touches={} z_extent=679
+BDMAP_00003394 comp2 41.95cm3 HU=54 offset_from_pancreas_RAS_mm=[-26, -8, 41] touches={'liver': 31797, 'pancreas': 11746} z_extent=679
+BDMAP_00004076 comp1 0.98cm3 HU=77 offset_from_pancreas_RAS_mm=[13, 27, 15] touches={'pancreas': 1463} z_extent=361
+BDMAP_00004076 comp2 2.27cm3 HU=24 offset_from_pancreas_RAS_mm=[28, 13, 445] touches={} z_extent=361
+BDMAP_00004380 comp1 3.38cm3 HU=31 offset_from_pancreas_RAS_mm=[-28, -4, 25] touches={'liver': 53, 'pancreas': 2432} z_extent=340
+BDMAP_00004380 comp2 0.48cm3 HU=21 offset_from_pancreas_RAS_mm=[6, 93, 433] touches={} z_extent=340
+BDMAP_00004922 comp1 1.56cm3 HU=51 offset_from_pancreas_RAS_mm=[-40, -5, -32] touches={} z_extent=89
+BDMAP_00004922 comp2 1.03cm3 HU=45 offset_from_pancreas_RAS_mm=[-35, -5, 9] touches={'pancreas': 654} z_extent=89
+BDMAP_00004922 comp3 1.22cm3 HU=53 offset_from_pancreas_RAS_mm=[-36, -20, -56] touches={} z_extent=89
+BDMAP_00005009 comp1 0.71cm3 HU=67 offset_from_pancreas_RAS_mm=[-60, -4, 2] touches={} z_extent=60
+BDMAP_00005009 comp2 0.35cm3 HU=64 offset_from_pancreas_RAS_mm=[-65, -17, -46] touches={} z_extent=60
+BDMAP_00005009 comp3 2.17cm3 HU=84 offset_from_pancreas_RAS_mm=[-50, -12, 33] touches={'pancreas': 671} z_extent=60
+BDMAP_00005009 comp4 7.81cm3 HU=77 offset_from_pancreas_RAS_mm=[-37, -17, -11] touches={'pancreas': 104} z_extent=60
+BDMAP_00005009 comp5 0.43cm3 HU=47 offset_from_pancreas_RAS_mm=[-53, -8, -36] touches={} z_extent=60
+BDMAP_00005009 comp6 5.38cm3 HU=77 offset_from_pancreas_RAS_mm=[-40, -2, -70] touches={} z_extent=60
+BDMAP_00005009 comp7 1.60cm3 HU=38 offset_from_pancreas_RAS_mm=[-36, 37, -75] touches={} z_extent=60
+BDMAP_00001763 comp1 0.80cm3 HU=-1 offset_from_pancreas_RAS_mm=[-20, -9, 2] touches={'pancreas': 4615} z_extent=641

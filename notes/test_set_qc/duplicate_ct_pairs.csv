@@ -1,0 +1,7 @@
+bid_a,split_a,bid_b,split_b,sorted_shape,hist_L1,flip_world,pearson_r,exact
+BDMAP_00000162,test,BDMAP_00003645,test,93x373x512,0.0,none,1.0,True
+BDMAP_00000667,test,BDMAP_00002675,test,80x439x512,0.0,none,1.0,True
+BDMAP_00001410,test,BDMAP_00002798,test,55x425x512,0.0,none,1.0,True
+BDMAP_00001906,train_seed1,BDMAP_00002720,train_seed2,261x339x437,0.0,none,1.0,True
+BDMAP_00002501,reserve,BDMAP_00003580,test,32x368x470,0.0,none,1.0,True
+BDMAP_00000043,train_seed2,BDMAP_00002992,train_seed1,377x469x617,0.0,none,1.0,True
