@@ -227,4 +227,69 @@ The A reports matched to candidates from their own scan, another A scan, or a C/
 1. ~~Decide whether to drop the 33 doubtful scans.~~ Dropped on 2026-12-20 (`data/merlin_pancreas_exclude.csv`). `pancreas_all/` now has **1,146** scans (997 + 149) on both machines.
 2. ~~Run 303 on the 149 new scans.~~ Done 2026-12-20 on deep GPU 1 (15:07 to 19:05). 0 errors; lesion in 130/149 (87%). Outputs in `merlin_predictions/pancreas/Dataset303_…__seg_addon/`; all 1,146 linked in `…__seg_all/`. Reproducibility checks on 4 old scans passed. Logs: `logs/deep/pipeline/run_303_addon.log`, `merlin_303_addon.log`.
 3. ~~Build the student under a new dataset ID~~ Started 2026-12-20 as **603** (503's recipe on the 1,146 pool, real x6, GPU 0) and **703** (603 + 239 report-chosen solid scans x2, real x7, GPU 1), by `src/nnunet/run_603_703_seed0.sh` in tmux `p603`. Dataset, plan and preprocessing checks all passed. Trained Dec 20 20:35/20:45 to Dec 21 05:58/06:24 (about 120 s per epoch, CPU-bound with two runs). Val Dice 503 0.241, 603 0.228, 703 0.200; detected 9/16, 8/16, 8/16; healthy clean 4/4, 2/4, 3/4. No difference is significant on 16 scans. Test not run (on hold).
-4. Score 603 and 703 on the fixed pancreas test sets together with the other models, when test is back on.
+4. ~~Score 603 and 703 on the fixed pancreas test sets together with the other models.~~ Done 2026-12-22, see the 2026-12-22 entry. **603 and 703 are not used further; 503 is the active model.**
+
+## 2026-12-21 — Merlin frozen layer4 (MaskCLIP) spatial probe (PC, RTX 5070)
+
+**Result: FAIL.** Merlin's frozen CLIP encoder shows no usable spatial signal for pancreatic lesions before pooling. Inside the oracle pancreas box, Top-1 is at chance for every prompt, metric and score type.
+
+| | value |
+|---|---|
+| Scans | 50 (seeds 0–2 + val + 5 reserve 1–2 cm; seed 42): 15 `<20 mm`, 35 `≥20 mm` (native 3D max diameter). FOV: all 50 inside 224×224×160 |
+| Gate (`<20 mm`, short ensemble, `dot`, pos − neg, Top-1, oracle box, any overlap) | 0/15 vs exact chance 0.083, Poisson-binomial p = 1 → **FAIL** |
+| All 50, same variant | 6/50 = 0.12 vs chance 0.13 |
+| Oracle pancreas-size prior (box cell with most GT pancreas∪tumor) | 31/50 = 0.62; `<20 mm` 4/15 |
+| Sanity checks | identical input to Merlin's own transforms; head = single `Conv3d(2048, 512, 1×1×1)`; layer4 (1, 2048, 10, 7, 7) = (z', x', y'); cell mean = global embedding (1e-6); thin-slab axis and alignment checks pass |
+
+### Things to know
+
+- **Cell footprint:** layer4 cell j is centred at input voxel 16j (z) and 32j (x, y), half a cell before the naive 16×32×32 blocks. The first run's block-footprint slab check failed in z. Centred footprints are primary, and blocks are reported as a sensitivity check (`rf_alignment.txt`).
+- **Block footprint:** short ensemble `dot` diff hits 14/50 in the box vs 0.13 chance (p = 0.003). It's one of more than 480 exploratory variants, it's below the pancreas prior, and the gate fails there too (3/15 vs 0.10, p = 0.18).
+- **Whole-volume rates** beat uniform 1/490 chance only as much as an "upper abdomen" prior would; the oracle prior does far better.
+- Only 15 scans under 20 mm exist in the off-test pool (3D diameter ≥ the CSV's axial diameter), so the small stratum has low power.
+- **Merlin assets on the PC:** `/home/rahuldeb5/models/Cancer-Detection-v2/merlin/` (repo pinned at e1552df, CLIP checkpoint, Longformer config and tokenizer only). monai 1.6.2, transformers 5.27.1, nltk and tabulate were added to `.venv`.
+
+### Files
+
+| file | contents |
+|---|---|
+| `outputs/merlin_maskclip_probe/probe_merlin_maskclip.py` | the probe (`--n-scans --seed --out-dir --summarize-only`) |
+| `…/summary_table.{md,csv}`, `gate.json` | stratified hit rates vs exact chance, Poisson-binomial p for every variant |
+| `…/per_scan_results.csv`, `per_scan_long.csv` | per-scan N, K, chance and hit flags |
+| `…/overlays/` | 8 axial PNGs (`<20 mm` has only 1 hit for the overlay variant) |
+| `…/rf_alignment.txt`, `rf_alignment_check.py`, `sanity_checks.json` | alignment evidence |
+| `logs/pc/merlin_maskclip_probe/run_20261221_1650.log` | run log |
+
+## 2026-12-22 — Test on the bigger test set; continuing with 503
+
+**Decision: continue with `503`. Ignore 603 and 703** (don't build on them, compare against them or include them in new runs; files are kept). **The bigger test set is the one to use from now on:** `pancreas_lesion_all` (318 lesion scans = 109 original + 209 supplement) and `pancreas_healthy200` (200 healthy).
+
+### Results (seed 0)
+
+| model | lesion Dice | lesion scans detected | false lesions per lesion scan | healthy scans with no false alarm | false lesions per healthy scan | organ Dice lesion / healthy |
+|---|---|---|---|---|---|---|
+| 103 | 0.184 | 146/318 (46%) | 0.64 | 88/200 (44.0%) | 0.99 | n/a |
+| 303 | 0.196 | 160/318 (50%) | 0.28 | 169/200 (84.5%) | 0.16 | 0.770 / 0.804 |
+| **503** | **0.234** | **199/318 (63%)** | 0.51 | 123/200 (61.5%) | 0.47 | 0.768 / 0.810 |
+| 603 | 0.223 | 192/318 (60%) | 0.42 | 135/200 (67.5%) | 0.35 | 0.771 / 0.810 |
+| 703 | 0.233 | 185/318 (58%) | 0.44 | 137/200 (68.5%) | 0.39 | 0.771 / 0.811 |
+
+- **Dice vs 503 (paired bootstrap):** 603 −0.011 (p = 0.02), 703 −0.001 (p = 0.85), 303 −0.039 (p < 0.001), 103 −0.050 (p < 0.001).
+- **503 by lesion size** (Dice, scans detected): <1 cm 0.013, 1/15; 1–2 cm 0.155, 42/95; 2–5 cm 0.312, 134/179; ≥5 cm 0.131, 22/29. Large lesions are usually found but badly outlined, and organ Dice is also low there (0.570).
+
+### Where things are
+
+deep paths are under `/home/admin/ssd/Cancer-Detection-v2/nnUNetv2/`.
+
+| what | path |
+|---|---|
+| 503 weights (only on deep) | `nnUNet_results/Dataset503_Seed0PancreasOrganST/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_all/checkpoint_final.pth` |
+| 503 export zip (deep) | `exports/Dataset503_Seed0PancreasOrganST.zip` |
+| 603 and 703 (unused) | same two folders, `Dataset603_Seed0PancreasOrganSTAll` and `Dataset703_Seed0PancreasOrganSTSolid` |
+| predictions, all five models (deep) | `predictions/iid_test_fixed/seed0/<set>/Dataset<ID>_…__nnUNetTrainer_250epochs/` |
+| scores (deep) | `predictions/iid_test_fixed/seed0/<set>/{results.csv,results_vs503.csv,per_case__*.csv}`, `…/organ_dice/<set>/` |
+| scores (repo) | `outputs/iid_test_fixed_seed0/` |
+| tables (repo) | `figures/test_comparison_103_303_503_603_703.png`, `figures/test_503_detailed_results.png` |
+| logs (repo) | `logs/deep/test_fixed/` |
+
+The `timing*.csv` files of this test run were deleted on both machines (not needed).

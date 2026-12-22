@@ -1,0 +1,14 @@
+layer4 receptive-field alignment check (rf_alignment_check.py, 2026-12-21, two scans: BDMAP_00000835, BDMAP_00000973)
+Method: invert a thin input slab (2 voxels in z, 4 in x/y) at every position along one axis of the Merlin-preprocessed
+volume; record sum|delta layer4| per feature index along that axis. "peak" = input position each cell responds to most.
+
+z  peak (both scans): 0.5 16.5 32.5 48.5 64.5 80.5|78.5 96.5 110.5 128.5 144.5        -> cell j centred at voxel ~16j
+x  peak: 25.5 41.5|53.5 73.5|65.5 97.5|105.5 137.5|117.5 169.5|161.5 197.5              -> ~32j (edge cells pulled inward)
+y  peak:  5.5 33.5|41.5 65.5|73.5 97.5|105.5 137.5|129.5 161.5|157.5 193.5              -> ~32j
+z  first input voxel owned (argmax cell): 0 6 22 38 58|54 70 90 104|106 124 138|140      -> boundaries ~16j-8
+x  first input voxel owned: 0 12 48 88 124 156 188 ; y: 0 12 44 84 120 160 192|188
+
+Conclusion: stride-2, pad-1 convolutions centre layer4 index j at input voxel s*j (s = 16 in z, 32 in x/y), half a
+cell (24 mm) before the centre of the naive block [s*j, s*(j+1)). The first run's sanity check (invert nominal block
+z 64-79) peaked at cell 5 (1.00) vs cell 4 (0.92). Primary footprint therefore = [s*j - s/2, s*j + s/2), edge cells
+absorbing the remainder; the naive block footprint is reported as a sensitivity analysis.

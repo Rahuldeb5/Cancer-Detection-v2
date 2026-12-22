@@ -37,7 +37,24 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 
 ---
 
-## Current State (Dec 19, 2026)
+## Current State (Dec 22, 2026)
+
+> **Active pancreas model: `503`** (decided Dec 22). Continue with `Dataset503_Seed0PancreasOrganST`. **Ignore 603 and 703**: don't build on them, compare against them or include them in new runs. Their files are kept.
+>
+> **Test set to use (decided Dec 22):** `pancreas_lesion_all` (318 lesion scans) + `pancreas_healthy200` (200 healthy).
+
+**Where 503 is** (deep, under `/home/admin/ssd/Cancer-Detection-v2/nnUNetv2/`):
+
+| what | path |
+|---|---|
+| weights | `nnUNet_results/Dataset503_Seed0PancreasOrganST/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_all/checkpoint_final.pth` (**only on deep**, no copy on the PC) |
+| export zip | `exports/Dataset503_Seed0PancreasOrganST.zip` (232 MB; final weights + plans) |
+| test predictions | `predictions/iid_test_fixed/seed0/{pancreas_lesion_all,pancreas_healthy200}/Dataset503_Seed0PancreasOrganST__nnUNetTrainer_250epochs/` |
+| test scores | `predictions/iid_test_fixed/seed0/<set>/{results.csv,results_vs503.csv,per_case__Dataset503_*.csv}`, organ Dice in `organ_dice/<set>/`; all CSVs also in the repo, `outputs/iid_test_fixed_seed0/` |
+| val predictions and scores | `predictions/iid_train_val/seed0/pancreas/` |
+| result tables (PC repo) | `figures/test_503_detailed_results.png`, `figures/test_comparison_103_303_503_603_703.png` (made by `scripts/make_test_tables.py`) |
+
+603 and 703 sit in the same folders under `Dataset603_Seed0PancreasOrganSTAll` and `Dataset703_Seed0PancreasOrganSTSolid`.
 
 **Dataset IDs:** `Dataset{type}{seed}{organ}`, with organ 1 = kidney, 2 = liver, 3 = pancreas. Everything so far is $N$ = 50 per organ.
 
@@ -47,11 +64,26 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 | 2xx | organ + lesion, **region-based** (nested) | 201, 202, 203 |
 | 3xx | organ + lesion, **flat 3-class softmax** | 303 |
 | 4xx | student of 1xx | 403 (teacher 103) |
-| 5xx | student of 3xx | 503 (teacher 303) |
-| 6xx | student of 3xx on `pancreas_all/` (1,146 Merlin) | 603 (teacher 303), Dec 21 |
-| 7xx | as 6xx, solid-lesion scans repeated (report-chosen) | 703 (teacher 303), Dec 21 |
+| 5xx | student of 3xx | **503** (teacher 303), **the active model** |
+| 6xx | student of 3xx on `pancreas_all/` (1,146 Merlin) | 603 (teacher 303), Dec 21. **Not used further** |
+| 7xx | as 6xx, solid-lesion scans repeated (report-chosen) | 703 (teacher 303), Dec 21. **Not used further** |
 
-**Pancreas results, seed 0** (val = 16 lesion + 4 healthy; test = 110 lesion + 110 healthy):
+**Pancreas test results, seed 0, fixed test sets (Dec 21–22)** (lesion = `pancreas_lesion_all`, 318 = 109 original + 209 supplement; healthy = `pancreas_healthy200`). Same scorers as before (`score_test.py`, `score_organ.py`); TTA on, `checkpoint_final.pth`.
+
+| model | val Dice | test Dice (318) | Dice 109 / 209 | lesion scans detected | FP lesions per lesion scan | healthy scans with no false alarm (200) | FP lesions per healthy scan | organ Dice lesion / healthy |
+|---|---|---|---|---|---|---|---|---|
+| 103 | 0.258 | 0.184 | 0.158 / 0.198 | 146/318 (46%) | 0.64 | 44.0% | 0.99 | n/a (no organ class) |
+| 303 | 0.156 | 0.196 | 0.212 / 0.187 | 160/318 (50%) | 0.28 | **84.5%** | **0.16** | 0.770 / 0.804 |
+| 503 | 0.241 | **0.234** | 0.236 / 0.233 | **199/318 (63%)** | 0.51 | 61.5% | 0.47 | 0.768 / 0.810 |
+| 603 | 0.228 | 0.223 | 0.220 / 0.225 | 192/318 (60%) | 0.42 | 67.5% | 0.35 | 0.771 / 0.810 |
+| 703 | 0.200 | 0.233 | 0.232 / 0.234 | 185/318 (58%) | 0.44 | 68.5% | 0.39 | 0.771 / 0.811 |
+
+- **Paired vs 503 (bootstrap, fixed sets):** 603 Dice −0.011 [−0.020, −0.002] p = 0.02; 703 Dice −0.001 [−0.011, +0.009] p = 0.85. Healthy no-false-alarm rate: 603 +6.0 points (p = 0.07), 703 +7.0 points [+1.0, +13.0] (p = 0.03). FP per healthy scan: 603 −0.11 (p = 0.007), 703 −0.08 (p = 0.05). 303 vs 503: Dice −0.039 (p < 0.001), healthy +23 points (p < 0.001).
+- **Reading:** 703 ties 503 on Dice and trades about 14 fewer detected lesion scans for about 14 more clean healthy scans; 603 is slightly worse than 503 on Dice. Organ Dice is the same for 303/503/603/703. On the 209 supplement, 103 beats 303 on Dice (0.198 vs 0.187, n.s.), unlike on the original 109.
+- Where: deep `nnUNetv2/predictions/iid_test_fixed/seed0/<set>/{results.csv (vs 103), results_vs503.csv, per_case__*.csv}` and `organ_dice/<set>/`; repo copies in `outputs/iid_test_fixed_seed0/`; logs in `logs/deep/test_fixed/` (driver `src/nnunet/run_test_fixed_seed0.sh`). 103/303/503 predictions on the 109 old lesion and 109 old healthy scans were reused by hard link (unchanged scans); everything else was predicted fresh on deep GPUs 0+1.
+- 203 and 403 were not re-run; their test numbers below are on the old sets only. The `input` column of `results.csv` shows "?" for 603/703 (no description in `score_test.py`), cosmetic.
+
+**Earlier results on the pre-fix sets** (val = 16 lesion + 4 healthy; test = 110 lesion + 110 healthy, before the Dec 20 fixes; superseded by the table above):
 
 | model | val Dice | test Dice | test lesion scans detected | test healthy scans with no false alarm |
 |---|---|---|---|---|
@@ -60,15 +92,15 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 | 303 | 0.156 | 0.210 | 55/110 | 83.6% |
 | 403 | 0.080 | 0.058 | 30/110 | 0.9% |
 | 503 | 0.241 | **0.234** | **73/110** | 61.8% |
-| 603 | 0.228 | not run | not run | not run |
-| 703 | 0.200 | not run | not run | not run |
+| 603 | 0.228 | — | — | — |
+| 703 | 0.200 | — | — | — |
 
-- **503 vs its teacher 303 (paired, test):** detection +16 points (p < 0.001), but healthy scans with no false alarm −22 points (p < 0.001). The Dice gain is not significant (+0.023, 95% CI −0.001 to +0.049).
-- **603 and 703 (val only; test on hold, Dec 21):** val lesion scans detected 503 9/16, 603 8/16, 703 8/16; healthy val scans with no false alarm 4/4, 2/4, 3/4. Per-scan Dice differences are not significant (paired Wilcoxon on the 16: 503 vs 603 p = 0.59, 503 vs 703 p = 0.26, 603 vs 703 p = 0.16). Val cannot tell them apart.
+- **503 vs its teacher 303 (paired, old test sets):** detection +16 points (p < 0.001), but healthy scans with no false alarm −22 points (p < 0.001). The Dice gain is not significant (+0.023, 95% CI −0.001 to +0.049).
+- **603 and 703 on val (Dec 21):** val lesion scans detected 503 9/16, 603 8/16, 703 8/16; healthy val scans with no false alarm 4/4, 2/4, 3/4. Per-scan Dice differences are not significant (paired Wilcoxon on the 16: 503 vs 603 p = 0.59, 503 vs 703 p = 0.26, 603 vs 703 p = 0.16). Val cannot tell them apart.
 - **Val and test rank the models differently.** With 16 lesion scans, val is too small to choose between models.
-- **Test has already been scored for all five models** (on the pre-fix sets; see the test-set notes below). Don't tune on it. Fix choices on val or a new held-out set first.
+- **Test has now been scored twice** (pre-fix sets, then the fixed sets on Dec 22), and 503 was kept over 603/703 after seeing those scores. Don't tune on it. Fix choices on val or a new held-out set first.
 - **Kidney and liver (val only, n = 16 lesion scans each):** Dice 101 = 0.453, 201 = 0.614; 102 = 0.531, 202 = 0.519.
-- **Organ Dice:** 303 and 503 are the same (0.770 on lesion scans, about 0.80 on healthy scans).
+- **Organ Dice:** 303, 503, 603 and 703 are the same (about 0.77 on lesion scans, 0.80–0.81 on healthy scans).
 
 **Not done:**
 - our report-guided method, the R-Super baseline, and $N$ = 10 and 25
@@ -87,13 +119,14 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 - **Seeds:** `data/iid_train_labeled_seed{0,1,2}.csv`, QC-clean. Each has 50 rows per organ: 10 healthy, 5 lesions of 1–2 cm, 35 of 2–8 cm. QC docs: `notes/train_mask_qc/README.md`, `notes/train_set_rebuild/README.md`.
 - **Validation:** `data/iid_train_val.csv`, 60 scans = 20 per organ (16 lesion, 4 healthy), shared by all seeds. See `notes/val_set/README.md`.
 - **Test:** `data/iid_test.csv`, 926 scans with one row per organ. Pancreas: 110 lesion, 816 healthy. Liver: 131 lesion. Kidney: 218 lesion.
-- **Pancreas test sets (prepared, under `nnUNetv2/test_set/`, identical on PC and deep; current as of Dec 20):**
+- **Pancreas test sets (prepared, under `nnUNetv2/test_set/`, identical on PC and deep; current as of Dec 22; **use `pancreas_lesion_all` + `pancreas_healthy200`**):**
 
   | set | scans | what |
   |---|---|---|
   | `pancreas_lesion` | 109 | all `iid_test.csv` pancreas lesion rows minus 1 dropped |
   | `pancreas_lesion_supp` | 209 | supplement (below) minus 4 dropped |
   | `pancreas_healthy200` | 200 | **the healthy set to use from now on**: 109 kept from `pancreas_healthy110_s0` + 91 new (`data/iid_test_pancreas_healthy200.csv`, built by `scripts/build_healthy200.py`) |
+  | `pancreas_lesion_all` | 318 | hard-linked pool of `pancreas_lesion` + `pancreas_lesion_supp`; the lesion set scores are reported on |
   | `pancreas_healthy110_s0` | 109 | the old healthy set (seed-0 sample) minus 1 dropped; superseded, kept because past scores used it |
 
 - **Pancreas test supplement (Dec 20):** `data/iid_test_pancreas_supplement.csv`, 290 extra pancreas lesion rows taken from `IID_train` (so they are also in the unlabeled exclude list). 213 were downloaded; the 77 no longer on Hugging Face are in `data/iid_test_pancreas_supplement_exclude.csv`.
@@ -103,7 +136,7 @@ Read this before writing any data-loading, training or evaluation code. Facts we
   - Originals are in `<set>/_qc_backup/` and `<set>/_dropped/`; each set's `qc_fixes_applied.csv` logs what changed.
   - Healthy `BDMAP_00006938` (empty pancreas mask) was never drawn into the 200; `data/iid_test_pancreas_healthy_exclude.csv`.
   - Details and the remaining review-only flags: `notes/test_set_qc/README.md`, `review_list.csv`.
-- **Scores are out of date.** The five models' existing test scores used the unfixed `pancreas_lesion` and `pancreas_healthy110_s0`. `[OPEN: predict and score pancreas_lesion, pancreas_lesion_supp and pancreas_healthy200 for all models together]`
+- **Scored (Dec 22):** 103, 303, 503, 603 and 703 on all four current sets; results in the pancreas results table above.
 - **Test preparation:** `src/nnunet/prepare_test.py` + `prepare_organ_labels.py`, then `predict_compact.py` + `score_test.py`. No nnU-Net preprocessing step exists for the test set.
 - **Leakage check (Dec 19):** seeds, val and test share no scan, and no known duplicate pair crosses them.
 - **AbdomenAtlas unlabeled pool (not planned; rules if ever needed):** `IID_train` minus `data/iid_train_unlabeled_exclude.csv` (530 scans, including the 290 test-supplement IDs; `applies_to = all` + current seed), minus `iid_train_val.csv`, minus that seed's labeled scans. The full IID_train list is not in the repo, and most of its scans are not on disk.
@@ -212,7 +245,7 @@ def load_case(ct_path, mask_paths):
 - **Student recipe (identical for every pseudo-mask method):** Trained **from scratch** (random init), stock `nnUNetTrainer_250epochs`, default lr 1e-2, on the $N$ real masks plus pseudo-masks, using the teacher's plans (moved with `nnUNetv2_move_plans_between_datasets`, never re-fingerprinted on Merlin). Not a fine-tune of the weak model: fine-tuning on its own labels starts near zero loss and reinforces its errors, and makes the comparison with the weak model muddy.
 - **Real-mask weighting:** Each real case repeated 5× as extra case IDs (symlinks), so real cases are ~20% of samples (250 of 1,247 for seed-0 pancreas). Fixed before results, same ratio for every student, reported in the paper. At $N$ = 10 or 25 the repeat count must rise to keep 20% (about 25× and 10× with the 997-scan pool). Optional ablation: ratio 1 vs 5.
 - **Completed students:** `Dataset403_Seed0PancreasST` (teacher 103) and `Dataset503_Seed0PancreasOrganST` (teacher 303), both 50 real × 5 + 997 pseudo on the identical pool. Real-case repeats are set per student to keep about 20% (6× for 603, 7× for 703).
-- **Redoing 503 with `pancreas_all/` (done Dec 21 as 603 and 703, `src/nnunet/run_603_703_seed0.sh`; trained Dec 20 20:35 to Dec 21 06:24, about 120 s per epoch with both running, CPU-bound):**
+- **[Not used further since Dec 22; kept for reference] Redoing 503 with `pancreas_all/` (done Dec 21 as 603 and 703, `src/nnunet/run_603_703_seed0.sh`; trained Dec 20 20:35 to Dec 21 06:24, about 120 s per epoch with both running, CPU-bound):**
   - ~~303 must first predict the 149 new scans~~ Done Dec 20 (`__seg_addon/`, linked with the 997 in `__seg_all/`). Re-predicting 4 old scans (2 with lesions) on the same GPU gave identical lesion masks; margins differ by at most 0.64, and only far below the candidate threshold. `__seg/` was left untouched (file-listing md5 checked before and after).
   - 303 finds a lesion in 130 of the 149 (87%): A 59/71, B 57/64, E 14/14. Median lesion 5.9 cm³. Empty pancreas in 1 (AC4243402). The 19 with no lesion are listed in `logs/deep/pipeline/merlin_303_addon_pseudo_stats.csv` (lesion_cm3 = 0); keep them in self-training like the other misses.
   - **`Dataset603_Seed0PancreasOrganSTAll`** = 503's recipe on the bigger pool: 50 real × **6** + 1,146 pseudo = 1,446 case IDs (20.7% real; 5× would give 17.9%). No report use. GPU 0.
@@ -221,12 +254,35 @@ def load_case(ct_path, mask_paths):
     - **703 uses reports** (to choose what to repeat), so it is not a report-free self-training baseline. Treat it as a simple report-guided variant. 303 finds a lesion in 239/301 solid scans but only 126/311 cystic ones.
   - Same teacher outputs (`__seg_all/`), plans moved from 303, stock `nnUNetTrainer_250epochs`, fold all, random init, both on 2080 Tis (paired with 303 and 503).
   - **Preprocessed files are mostly links:** 603 links the real cases to 303's files and the 997 old Merlin scans to **503's preprocessed folder (do not delete it)**, and preprocessed only the 149 new scans. 703 links everything to 603's folder.
-  - Evaluation: val only (20 scans). **AbdomenAtlas test is on hold** (Dec 20).
+  - Evaluation: val (20 scans), then the fixed AbdomenAtlas test sets (Dec 22).
   - Where things are (deep, `nnUNetv2/`): `nnUNet_raw/Dataset{603,703}_…/` (with `real_ids.txt`, `pseudo_ids.txt`, 603's `old_ids.txt`/`new_ids.txt`, 703's `oversample_ids.txt`), `nnUNet_preprocessed/…`, `nnUNet_results/…/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_all/`, `exports/`, val predictions in `predictions/iid_train_val/seed0/pancreas/Dataset{603,703}_…__nnUNetTrainer_250epochs/`. Log: `logs/run_603_703.log`. Repo copies: `logs/deep/pipeline/` (run, val and dataset READMEs) and `logs/deep/nnunet_training/Dataset{603,703}_…/`.
-  - `[OPEN]` Test scoring of 603 and 703 (with the other models, on the fixed test sets) once test is back on.
+  - Test (Dec 22, fixed sets): Dice 0.223 (603) and 0.233 (703) vs 0.234 for 503; see the pancreas results table.
   - The add-on changes the mix of scans (lesion scans only, mostly solid), so compare every method on the same pool. A new student on `pancreas_all/` is not directly comparable with 503.
 - **Scans where the teacher found nothing:** `103` is empty on 228. Of these, **123 are report-positive** (A or B), so they are misses, and 105 have no reported lesion (76 clean normal, 29 hard negative). Keep all of them in the self-training baseline (it must not use reports), but don't describe them as negatives.
 - **Teacher for our report-guided method: `303`** (decided Dec 19). Its baseline is therefore 503, which starts from the same teacher output. Beating only 403 would show little.
+
+---
+
+## Merlin Frozen-Encoder Spatial Probe (Dec 21, PC)
+
+- **Question:** does Merlin's CLIP image encoder keep a usable spatial lesion signal before global pooling? This is MaskCLIP-style: the frozen `contrastive_head` is applied to each of the 10×7×7 `layer4` cells and scored against text prompts. No training.
+- **Answer: no.** The gate failed. Inside the oracle pancreas box, Top-1 hit rates are at chance for every prompt, metric and score type. For `<20 mm`, the primary variant (short-prompt ensemble, `dot`, pos − neg) hit 0/15 vs chance 0.083. A trivial pancreas-size prior (the box cell with the most GT pancreas∪tumor voxels) hits 0.62 on all 50 scans vs at most 0.16–0.28 for any Merlin variant. Don't build pseudo-labels or candidate selection on Merlin cell maps.
+- **Details:** `outputs/merlin_maskclip_probe/summary_table.md`, `per_scan_results.csv`, `overlays/`. Log: `logs/pc/merlin_maskclip_probe/`.
+- **Scans:** 50 from the pancreas lesion rows of seeds 0–2 + val + the 5 clean unused reserve 1–2 cm rows (138 in the pool). Only **15 are `<20 mm`** by native 3D max diameter (largest component), so the `<20 mm` stratum has 15, not 25. All 50 tumors stayed inside Merlin's 224×224×160 crop.
+- **Merlin assets on the PC** (`/home/rahuldeb5/models/Cancer-Detection-v2/merlin/`):
+  - `Merlin/`: repo pinned at `e1552df`.
+  - `weights/`: only the 1.08 GB CLIP checkpoint.
+  - `clinical_longformer/`: config and tokenizer only. The Longformer weights come from the Merlin checkpoint; strict load passes.
+  - **Packages:** `monai`, `transformers`, `nltk` and `tabulate` are installed in the project `.venv`.
+  - **Load it** with `load_merlin()` in the probe script. It bypasses `merlin/__init__` (which needs `peft`) and the ImageNet download.
+- **Facts checked by the probe (reuse them):**
+  - Our safe-loader + MetaTensor pipeline gives exactly the CT input that Merlin's own `ImageTransforms` gives (max difference 0).
+  - `contrastive_head` is a single `Conv3d(2048, 512, 1×1×1)`, and `avgpool` is `AdaptiveAvgPool3d(1)`. So the mean of the projected cells equals Merlin's global embedding (max difference 1e-6).
+  - `layer4` is `(1, 2048, 10, 7, 7)` = (z', x', y'). Merlin permutes its `(B, 1, X, Y, Z)` input to put z first.
+  - **Cell j is centred at input voxel 16j (z) and 32j (x, y),** not at the centre of block `[s·j, s·(j+1))`. It sits half a cell (24 mm) earlier, because of the stride-2, pad-1 convolutions. Primary footprint: `[s·j − s/2, s·j + s/2)`; naive blocks are a sensitivity analysis.
+  - The in-plane alignment is soft: the 7-wide grid has large receptive fields, and the cell that responds most to a region moves by ±8 voxels with image content. See `rf_alignment.txt`.
+  - With block footprints, the short ensemble scores 14/50 in the box vs 0.13 chance (p = 0.003, one of 480+ exploratory variants). That is still far below the pancreas prior. The gate fails either way.
+- **Run:** PC RTX 5070, about 1.4 min for 50 scans. GPU peak 1.7 GB; at least 12.6 GB of RAM free throughout.
 
 ---
 

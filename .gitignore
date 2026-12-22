@@ -3,8 +3,14 @@ scripts
 
 *.png
 
+!figures/*
+
 .env
 
 results/
 
 logs/
+
+*.npz
+
+*.pyc

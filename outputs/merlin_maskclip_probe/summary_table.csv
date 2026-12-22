@@ -1,0 +1,1513 @@
+prompt,metric,score,scope,crit,k,stratum,n,hits,hit_rate,chance,margin,p_poisson_binom,scope_label,footprint
+report_ens,cos,diff,box,any,1,<20mm,15,0,0.0,0.0833,-0.0833,1.0,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,any,1,>=20mm,35,6,0.1714,0.1478,0.0236,0.416,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,any,1,All,50,6,0.12,0.1285,-0.0085,0.6424,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,any,3,<20mm,15,2,0.1333,0.2367,-0.1033,0.9081,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,any,3,>=20mm,35,11,0.3143,0.3714,-0.0571,0.8334,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,any,3,All,50,13,0.26,0.331,-0.071,0.911,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,any_blk,1,<20mm,15,1,0.0667,0.0987,-0.032,0.7961,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box,any_blk,1,>=20mm,35,9,0.2571,0.1492,0.108,0.0583,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box,any_blk,1,All,50,10,0.2,0.134,0.066,0.1158,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box,any_blk,3,<20mm,15,5,0.3333,0.2718,0.0615,0.3839,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box,any_blk,3,>=20mm,35,15,0.4286,0.3736,0.055,0.2873,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box,any_blk,3,All,50,20,0.4,0.343,0.057,0.2194,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,major,1,>=20mm,29,3,0.1034,0.0507,0.0528,0.1792,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,major,1,All,44,3,0.0682,0.0485,0.0196,0.3611,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,major,3,<20mm,15,1,0.0667,0.1333,-0.0667,0.8856,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,major,3,>=20mm,29,6,0.2069,0.152,0.0549,0.2701,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,major,3,All,44,7,0.1591,0.1456,0.0134,0.4646,oracle box (pancreas∪tumor),centered
+report_ens,cos,diff,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box,major_blk,1,>=20mm,30,1,0.0333,0.0475,-0.0142,0.7692,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box,major_blk,1,All,44,1,0.0227,0.0477,-0.025,0.8847,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box,major_blk,3,<20mm,14,2,0.1429,0.1446,-0.0018,0.6246,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box,major_blk,3,>=20mm,30,4,0.1333,0.1425,-0.0091,0.6394,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box,major_blk,3,All,44,6,0.1364,0.1432,-0.0068,0.619,oracle box (pancreas∪tumor),block
+report_ens,cos,diff,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+report_ens,cos,diff,box20,any,1,>=20mm,35,5,0.1429,0.0607,0.0821,0.0567,oracle box +20 mm,centered
+report_ens,cos,diff,box20,any,1,All,50,5,0.1,0.0538,0.0462,0.1283,oracle box +20 mm,centered
+report_ens,cos,diff,box20,any,3,<20mm,15,2,0.1333,0.1106,0.0228,0.5074,oracle box +20 mm,centered
+report_ens,cos,diff,box20,any,3,>=20mm,35,8,0.2286,0.1714,0.0572,0.2363,oracle box +20 mm,centered
+report_ens,cos,diff,box20,any,3,All,50,10,0.2,0.1531,0.0469,0.2224,oracle box +20 mm,centered
+report_ens,cos,diff,box20,any_blk,1,<20mm,15,1,0.0667,0.0421,0.0245,0.4788,oracle box +20 mm,block
+report_ens,cos,diff,box20,any_blk,1,>=20mm,35,8,0.2286,0.0717,0.1569,0.0022,oracle box +20 mm,block
+report_ens,cos,diff,box20,any_blk,1,All,50,9,0.18,0.0628,0.1172,0.0029,oracle box +20 mm,block
+report_ens,cos,diff,box20,any_blk,3,<20mm,15,3,0.2,0.1216,0.0784,0.2693,oracle box +20 mm,block
+report_ens,cos,diff,box20,any_blk,3,>=20mm,35,14,0.4,0.1968,0.2032,0.0027,oracle box +20 mm,block
+report_ens,cos,diff,box20,any_blk,3,All,50,17,0.34,0.1742,0.1658,0.0021,oracle box +20 mm,block
+report_ens,cos,diff,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+report_ens,cos,diff,box20,major,1,>=20mm,29,2,0.069,0.021,0.048,0.1231,oracle box +20 mm,centered
+report_ens,cos,diff,box20,major,1,All,44,2,0.0455,0.0206,0.0248,0.2301,oracle box +20 mm,centered
+report_ens,cos,diff,box20,major,3,<20mm,15,1,0.0667,0.06,0.0067,0.6053,oracle box +20 mm,centered
+report_ens,cos,diff,box20,major,3,>=20mm,29,3,0.1034,0.0629,0.0405,0.2741,oracle box +20 mm,centered
+report_ens,cos,diff,box20,major,3,All,44,4,0.0909,0.0619,0.029,0.2891,oracle box +20 mm,centered
+report_ens,cos,diff,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+report_ens,cos,diff,box20,major_blk,1,>=20mm,30,1,0.0333,0.0213,0.012,0.4768,oracle box +20 mm,block
+report_ens,cos,diff,box20,major_blk,1,All,44,1,0.0227,0.0208,0.0019,0.6041,oracle box +20 mm,block
+report_ens,cos,diff,box20,major_blk,3,<20mm,14,1,0.0714,0.0592,0.0123,0.5749,oracle box +20 mm,block
+report_ens,cos,diff,box20,major_blk,3,>=20mm,30,3,0.1,0.064,0.036,0.3005,oracle box +20 mm,block
+report_ens,cos,diff,box20,major_blk,3,All,44,4,0.0909,0.0624,0.0285,0.2942,oracle box +20 mm,block
+report_ens,cos,diff,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+report_ens,cos,diff,whole,any,1,>=20mm,35,4,0.1143,0.0064,0.1079,0.0001,whole-volume,centered
+report_ens,cos,diff,whole,any,1,All,50,4,0.08,0.0056,0.0744,0.0002,whole-volume,centered
+report_ens,cos,diff,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+report_ens,cos,diff,whole,any,3,>=20mm,35,7,0.2,0.0189,0.1811,0.0,whole-volume,centered
+report_ens,cos,diff,whole,any,3,All,50,8,0.16,0.0167,0.1433,0.0,whole-volume,centered
+report_ens,cos,diff,whole,any_blk,1,<20mm,15,1,0.0667,0.0044,0.0623,0.0634,whole-volume,block
+report_ens,cos,diff,whole,any_blk,1,>=20mm,35,6,0.1714,0.0068,0.1646,0.0,whole-volume,block
+report_ens,cos,diff,whole,any_blk,1,All,50,7,0.14,0.0061,0.1339,0.0,whole-volume,block
+report_ens,cos,diff,whole,any_blk,3,<20mm,15,2,0.1333,0.013,0.1203,0.0156,whole-volume,block
+report_ens,cos,diff,whole,any_blk,3,>=20mm,35,9,0.2571,0.0203,0.2368,0.0,whole-volume,block
+report_ens,cos,diff,whole,any_blk,3,All,50,11,0.22,0.0181,0.2019,0.0,whole-volume,block
+report_ens,cos,diff,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+report_ens,cos,diff,whole,major,1,>=20mm,29,1,0.0345,0.002,0.0324,0.0575,whole-volume,centered
+report_ens,cos,diff,whole,major,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,centered
+report_ens,cos,diff,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+report_ens,cos,diff,whole,major,3,>=20mm,29,3,0.1034,0.0061,0.0973,0.0007,whole-volume,centered
+report_ens,cos,diff,whole,major,3,All,44,3,0.0682,0.0061,0.0621,0.0025,whole-volume,centered
+report_ens,cos,diff,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+report_ens,cos,diff,whole,major_blk,1,>=20mm,30,1,0.0333,0.002,0.0313,0.0594,whole-volume,block
+report_ens,cos,diff,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+report_ens,cos,diff,whole,major_blk,3,<20mm,14,1,0.0714,0.0061,0.0653,0.0824,whole-volume,block
+report_ens,cos,diff,whole,major_blk,3,>=20mm,30,2,0.0667,0.0061,0.0605,0.0146,whole-volume,block
+report_ens,cos,diff,whole,major_blk,3,All,44,3,0.0682,0.0061,0.0621,0.0025,whole-volume,block
+report_ens,cos,raw,box,any,1,<20mm,15,0,0.0,0.0833,-0.0833,1.0,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,any,1,>=20mm,35,4,0.1143,0.1478,-0.0335,0.7934,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,any,1,All,50,4,0.08,0.1285,-0.0485,0.9086,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,any,3,<20mm,15,3,0.2,0.2367,-0.0367,0.7332,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,any,3,>=20mm,35,9,0.2571,0.3714,-0.1142,0.9624,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,any,3,All,50,12,0.24,0.331,-0.091,0.955,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,any_blk,1,<20mm,15,2,0.1333,0.0987,0.0346,0.4465,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box,any_blk,1,>=20mm,35,4,0.1143,0.1492,-0.0349,0.7998,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box,any_blk,1,All,50,6,0.12,0.134,-0.014,0.686,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box,any_blk,3,<20mm,15,4,0.2667,0.2718,-0.0051,0.6233,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box,any_blk,3,>=20mm,35,15,0.4286,0.3736,0.055,0.2873,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box,any_blk,3,All,50,19,0.38,0.343,0.037,0.3257,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,major,1,>=20mm,29,2,0.069,0.0507,0.0183,0.4368,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,major,1,All,44,2,0.0455,0.0485,-0.0031,0.638,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,major,3,<20mm,15,0,0.0,0.1333,-0.1333,1.0,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,major,3,>=20mm,29,5,0.1724,0.152,0.0204,0.4577,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,major,3,All,44,5,0.1136,0.1456,-0.032,0.7918,oracle box (pancreas∪tumor),centered
+report_ens,cos,raw,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box,major_blk,1,>=20mm,30,0,0.0,0.0475,-0.0475,1.0,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box,major_blk,1,All,44,0,0.0,0.0477,-0.0477,1.0,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box,major_blk,3,<20mm,14,3,0.2143,0.1446,0.0696,0.3297,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box,major_blk,3,>=20mm,30,5,0.1667,0.1425,0.0242,0.4288,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box,major_blk,3,All,44,8,0.1818,0.1432,0.0387,0.288,oracle box (pancreas∪tumor),block
+report_ens,cos,raw,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+report_ens,cos,raw,box20,any,1,>=20mm,35,2,0.0571,0.0607,-0.0036,0.6391,oracle box +20 mm,centered
+report_ens,cos,raw,box20,any,1,All,50,2,0.04,0.0538,-0.0138,0.7614,oracle box +20 mm,centered
+report_ens,cos,raw,box20,any,3,<20mm,15,3,0.2,0.1106,0.0894,0.225,oracle box +20 mm,centered
+report_ens,cos,raw,box20,any,3,>=20mm,35,5,0.1429,0.1714,-0.0285,0.7482,oracle box +20 mm,centered
+report_ens,cos,raw,box20,any,3,All,50,8,0.16,0.1531,0.0069,0.5083,oracle box +20 mm,centered
+report_ens,cos,raw,box20,any_blk,1,<20mm,15,0,0.0,0.0421,-0.0421,1.0,oracle box +20 mm,block
+report_ens,cos,raw,box20,any_blk,1,>=20mm,35,4,0.1143,0.0717,0.0426,0.2375,oracle box +20 mm,block
+report_ens,cos,raw,box20,any_blk,1,All,50,4,0.08,0.0628,0.0172,0.3856,oracle box +20 mm,block
+report_ens,cos,raw,box20,any_blk,3,<20mm,15,2,0.1333,0.1216,0.0118,0.5653,oracle box +20 mm,block
+report_ens,cos,raw,box20,any_blk,3,>=20mm,35,5,0.1429,0.1968,-0.0539,0.861,oracle box +20 mm,block
+report_ens,cos,raw,box20,any_blk,3,All,50,7,0.14,0.1742,-0.0342,0.8057,oracle box +20 mm,block
+report_ens,cos,raw,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+report_ens,cos,raw,box20,major,1,>=20mm,29,1,0.0345,0.021,0.0135,0.4595,oracle box +20 mm,centered
+report_ens,cos,raw,box20,major,1,All,44,1,0.0227,0.0206,0.0021,0.6009,oracle box +20 mm,centered
+report_ens,cos,raw,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+report_ens,cos,raw,box20,major,3,>=20mm,29,2,0.069,0.0629,0.006,0.5531,oracle box +20 mm,centered
+report_ens,cos,raw,box20,major,3,All,44,2,0.0455,0.0619,-0.0165,0.7663,oracle box +20 mm,centered
+report_ens,cos,raw,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+report_ens,cos,raw,box20,major_blk,1,>=20mm,30,0,0.0,0.0213,-0.0213,1.0,oracle box +20 mm,block
+report_ens,cos,raw,box20,major_blk,1,All,44,0,0.0,0.0208,-0.0208,1.0,oracle box +20 mm,block
+report_ens,cos,raw,box20,major_blk,3,<20mm,14,1,0.0714,0.0592,0.0123,0.5749,oracle box +20 mm,block
+report_ens,cos,raw,box20,major_blk,3,>=20mm,30,1,0.0333,0.064,-0.0307,0.8637,oracle box +20 mm,block
+report_ens,cos,raw,box20,major_blk,3,All,44,2,0.0455,0.0624,-0.017,0.7709,oracle box +20 mm,block
+report_ens,cos,raw,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+report_ens,cos,raw,whole,any,1,>=20mm,35,1,0.0286,0.0064,0.0222,0.2002,whole-volume,centered
+report_ens,cos,raw,whole,any,1,All,50,1,0.02,0.0056,0.0144,0.2447,whole-volume,centered
+report_ens,cos,raw,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+report_ens,cos,raw,whole,any,3,>=20mm,35,2,0.0571,0.0189,0.0382,0.1416,whole-volume,centered
+report_ens,cos,raw,whole,any,3,All,50,3,0.06,0.0167,0.0433,0.0505,whole-volume,centered
+report_ens,cos,raw,whole,any_blk,1,<20mm,15,0,0.0,0.0044,-0.0044,1.0,whole-volume,block
+report_ens,cos,raw,whole,any_blk,1,>=20mm,35,2,0.0571,0.0068,0.0503,0.0236,whole-volume,block
+report_ens,cos,raw,whole,any_blk,1,All,50,2,0.04,0.0061,0.0339,0.0371,whole-volume,block
+report_ens,cos,raw,whole,any_blk,3,<20mm,15,1,0.0667,0.013,0.0537,0.1787,whole-volume,block
+report_ens,cos,raw,whole,any_blk,3,>=20mm,35,2,0.0571,0.0203,0.0368,0.1579,whole-volume,block
+report_ens,cos,raw,whole,any_blk,3,All,50,3,0.06,0.0181,0.0419,0.0613,whole-volume,block
+report_ens,cos,raw,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+report_ens,cos,raw,whole,major,1,>=20mm,29,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+report_ens,cos,raw,whole,major,1,All,44,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+report_ens,cos,raw,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+report_ens,cos,raw,whole,major,3,>=20mm,29,1,0.0345,0.0061,0.0284,0.1631,whole-volume,centered
+report_ens,cos,raw,whole,major,3,All,44,1,0.0227,0.0061,0.0166,0.2368,whole-volume,centered
+report_ens,cos,raw,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+report_ens,cos,raw,whole,major_blk,1,>=20mm,30,0,0.0,0.002,-0.002,1.0,whole-volume,block
+report_ens,cos,raw,whole,major_blk,1,All,44,0,0.0,0.002,-0.002,1.0,whole-volume,block
+report_ens,cos,raw,whole,major_blk,3,<20mm,14,1,0.0714,0.0061,0.0653,0.0824,whole-volume,block
+report_ens,cos,raw,whole,major_blk,3,>=20mm,30,1,0.0333,0.0061,0.0272,0.1683,whole-volume,block
+report_ens,cos,raw,whole,major_blk,3,All,44,2,0.0455,0.0061,0.0393,0.0299,whole-volume,block
+report_ens,dot,diff,box,any,1,<20mm,15,1,0.0667,0.0833,-0.0167,0.7323,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,any,1,>=20mm,35,7,0.2,0.1478,0.0522,0.2451,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,any,1,All,50,8,0.16,0.1285,0.0315,0.3046,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,any,3,<20mm,15,3,0.2,0.2367,-0.0367,0.7332,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,any,3,>=20mm,35,14,0.4,0.3714,0.0286,0.4182,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,any,3,All,50,17,0.34,0.331,0.009,0.5003,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,any_blk,1,<20mm,15,2,0.1333,0.0987,0.0346,0.4465,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box,any_blk,1,>=20mm,35,7,0.2,0.1492,0.0508,0.2532,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box,any_blk,1,All,50,9,0.18,0.134,0.046,0.2128,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box,any_blk,3,<20mm,15,6,0.4,0.2718,0.1282,0.1894,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box,any_blk,3,>=20mm,35,19,0.5429,0.3736,0.1693,0.0187,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box,any_blk,3,All,50,25,0.5,0.343,0.157,0.0091,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,major,1,>=20mm,29,4,0.1379,0.0507,0.0873,0.056,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,major,1,All,44,4,0.0909,0.0485,0.0424,0.1632,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,major,3,<20mm,15,2,0.1333,0.1333,0.0,0.6158,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,major,3,>=20mm,29,9,0.3103,0.152,0.1583,0.0221,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,major,3,All,44,11,0.25,0.1456,0.1044,0.0447,oracle box (pancreas∪tumor),centered
+report_ens,dot,diff,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box,major_blk,1,>=20mm,30,1,0.0333,0.0475,-0.0142,0.7692,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box,major_blk,1,All,44,1,0.0227,0.0477,-0.025,0.8847,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box,major_blk,3,<20mm,14,4,0.2857,0.1446,0.1411,0.1305,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box,major_blk,3,>=20mm,30,9,0.3,0.1425,0.1575,0.0188,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box,major_blk,3,All,44,13,0.2955,0.1432,0.1523,0.0064,oracle box (pancreas∪tumor),block
+report_ens,dot,diff,box20,any,1,<20mm,15,1,0.0667,0.0377,0.029,0.4388,oracle box +20 mm,centered
+report_ens,dot,diff,box20,any,1,>=20mm,35,5,0.1429,0.0607,0.0821,0.0567,oracle box +20 mm,centered
+report_ens,dot,diff,box20,any,1,All,50,6,0.12,0.0538,0.0662,0.0491,oracle box +20 mm,centered
+report_ens,dot,diff,box20,any,3,<20mm,15,3,0.2,0.1106,0.0894,0.225,oracle box +20 mm,centered
+report_ens,dot,diff,box20,any,3,>=20mm,35,11,0.3143,0.1714,0.1429,0.024,oracle box +20 mm,centered
+report_ens,dot,diff,box20,any,3,All,50,14,0.28,0.1531,0.1269,0.0131,oracle box +20 mm,centered
+report_ens,dot,diff,box20,any_blk,1,<20mm,15,2,0.1333,0.0421,0.0912,0.1283,oracle box +20 mm,block
+report_ens,dot,diff,box20,any_blk,1,>=20mm,35,7,0.2,0.0717,0.1283,0.0093,oracle box +20 mm,block
+report_ens,dot,diff,box20,any_blk,1,All,50,9,0.18,0.0628,0.1172,0.0029,oracle box +20 mm,block
+report_ens,dot,diff,box20,any_blk,3,<20mm,15,3,0.2,0.1216,0.0784,0.2693,oracle box +20 mm,block
+report_ens,dot,diff,box20,any_blk,3,>=20mm,35,16,0.4571,0.1968,0.2604,0.0002,oracle box +20 mm,block
+report_ens,dot,diff,box20,any_blk,3,All,50,19,0.38,0.1742,0.2058,0.0002,oracle box +20 mm,block
+report_ens,dot,diff,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+report_ens,dot,diff,box20,major,1,>=20mm,29,2,0.069,0.021,0.048,0.1231,oracle box +20 mm,centered
+report_ens,dot,diff,box20,major,1,All,44,2,0.0455,0.0206,0.0248,0.2301,oracle box +20 mm,centered
+report_ens,dot,diff,box20,major,3,<20mm,15,2,0.1333,0.06,0.0733,0.2261,oracle box +20 mm,centered
+report_ens,dot,diff,box20,major,3,>=20mm,29,7,0.2414,0.0629,0.1785,0.0017,oracle box +20 mm,centered
+report_ens,dot,diff,box20,major,3,All,44,9,0.2045,0.0619,0.1426,0.0013,oracle box +20 mm,centered
+report_ens,dot,diff,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+report_ens,dot,diff,box20,major_blk,1,>=20mm,30,1,0.0333,0.0213,0.012,0.4768,oracle box +20 mm,block
+report_ens,dot,diff,box20,major_blk,1,All,44,1,0.0227,0.0208,0.0019,0.6041,oracle box +20 mm,block
+report_ens,dot,diff,box20,major_blk,3,<20mm,14,1,0.0714,0.0592,0.0123,0.5749,oracle box +20 mm,block
+report_ens,dot,diff,box20,major_blk,3,>=20mm,30,7,0.2333,0.064,0.1693,0.0023,oracle box +20 mm,block
+report_ens,dot,diff,box20,major_blk,3,All,44,8,0.1818,0.0624,0.1194,0.0052,oracle box +20 mm,block
+report_ens,dot,diff,whole,any,1,<20mm,15,1,0.0667,0.0038,0.0629,0.0557,whole-volume,centered
+report_ens,dot,diff,whole,any,1,>=20mm,35,4,0.1143,0.0064,0.1079,0.0001,whole-volume,centered
+report_ens,dot,diff,whole,any,1,All,50,5,0.1,0.0056,0.0944,0.0,whole-volume,centered
+report_ens,dot,diff,whole,any,3,<20mm,15,2,0.1333,0.0114,0.1219,0.0123,whole-volume,centered
+report_ens,dot,diff,whole,any,3,>=20mm,35,9,0.2571,0.0189,0.2382,0.0,whole-volume,centered
+report_ens,dot,diff,whole,any,3,All,50,11,0.22,0.0167,0.2033,0.0,whole-volume,centered
+report_ens,dot,diff,whole,any_blk,1,<20mm,15,2,0.1333,0.0044,0.129,0.0019,whole-volume,block
+report_ens,dot,diff,whole,any_blk,1,>=20mm,35,5,0.1429,0.0068,0.136,0.0,whole-volume,block
+report_ens,dot,diff,whole,any_blk,1,All,50,7,0.14,0.0061,0.1339,0.0,whole-volume,block
+report_ens,dot,diff,whole,any_blk,3,<20mm,15,3,0.2,0.013,0.187,0.0008,whole-volume,block
+report_ens,dot,diff,whole,any_blk,3,>=20mm,35,12,0.3429,0.0203,0.3226,0.0,whole-volume,block
+report_ens,dot,diff,whole,any_blk,3,All,50,15,0.3,0.0181,0.2819,0.0,whole-volume,block
+report_ens,dot,diff,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+report_ens,dot,diff,whole,major,1,>=20mm,29,2,0.069,0.002,0.0669,0.0016,whole-volume,centered
+report_ens,dot,diff,whole,major,1,All,44,2,0.0455,0.002,0.0434,0.0037,whole-volume,centered
+report_ens,dot,diff,whole,major,3,<20mm,15,1,0.0667,0.0061,0.0605,0.088,whole-volume,centered
+report_ens,dot,diff,whole,major,3,>=20mm,29,6,0.2069,0.0061,0.2008,0.0,whole-volume,centered
+report_ens,dot,diff,whole,major,3,All,44,7,0.1591,0.0061,0.153,0.0,whole-volume,centered
+report_ens,dot,diff,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+report_ens,dot,diff,whole,major_blk,1,>=20mm,30,1,0.0333,0.002,0.0313,0.0594,whole-volume,block
+report_ens,dot,diff,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+report_ens,dot,diff,whole,major_blk,3,<20mm,14,1,0.0714,0.0061,0.0653,0.0824,whole-volume,block
+report_ens,dot,diff,whole,major_blk,3,>=20mm,30,6,0.2,0.0061,0.1939,0.0,whole-volume,block
+report_ens,dot,diff,whole,major_blk,3,All,44,7,0.1591,0.0061,0.153,0.0,whole-volume,block
+report_ens,dot,raw,box,any,1,<20mm,15,0,0.0,0.0833,-0.0833,1.0,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,any,1,>=20mm,35,5,0.1429,0.1478,-0.0049,0.6135,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,any,1,All,50,5,0.1,0.1285,-0.0285,0.7979,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,any,3,<20mm,15,3,0.2,0.2367,-0.0367,0.7332,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,any,3,>=20mm,35,12,0.3429,0.3714,-0.0285,0.7161,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,any,3,All,50,15,0.3,0.331,-0.031,0.7471,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,any_blk,1,<20mm,15,2,0.1333,0.0987,0.0346,0.4465,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box,any_blk,1,>=20mm,35,5,0.1429,0.1492,-0.0063,0.6226,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box,any_blk,1,All,50,7,0.14,0.134,0.006,0.5163,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box,any_blk,3,<20mm,15,4,0.2667,0.2718,-0.0051,0.6233,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box,any_blk,3,>=20mm,35,16,0.4571,0.3736,0.0836,0.1727,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box,any_blk,3,All,50,20,0.4,0.343,0.057,0.2194,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,major,1,>=20mm,29,3,0.1034,0.0507,0.0528,0.1792,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,major,1,All,44,3,0.0682,0.0485,0.0196,0.3611,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,major,3,<20mm,15,0,0.0,0.1333,-0.1333,1.0,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,major,3,>=20mm,29,6,0.2069,0.152,0.0549,0.2701,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,major,3,All,44,6,0.1364,0.1456,-0.0093,0.6372,oracle box (pancreas∪tumor),centered
+report_ens,dot,raw,box,major_blk,1,<20mm,14,1,0.0714,0.0482,0.0232,0.5003,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box,major_blk,1,>=20mm,30,2,0.0667,0.0475,0.0192,0.4208,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box,major_blk,1,All,44,3,0.0682,0.0477,0.0205,0.351,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box,major_blk,3,<20mm,14,3,0.2143,0.1446,0.0696,0.3297,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box,major_blk,3,>=20mm,30,7,0.2333,0.1425,0.0909,0.1216,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box,major_blk,3,All,44,10,0.2273,0.1432,0.0841,0.0866,oracle box (pancreas∪tumor),block
+report_ens,dot,raw,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+report_ens,dot,raw,box20,any,1,>=20mm,35,3,0.0857,0.0607,0.025,0.3586,oracle box +20 mm,centered
+report_ens,dot,raw,box20,any,1,All,50,3,0.06,0.0538,0.0062,0.5106,oracle box +20 mm,centered
+report_ens,dot,raw,box20,any,3,<20mm,15,1,0.0667,0.1106,-0.0439,0.83,oracle box +20 mm,centered
+report_ens,dot,raw,box20,any,3,>=20mm,35,7,0.2,0.1714,0.0286,0.3919,oracle box +20 mm,centered
+report_ens,dot,raw,box20,any,3,All,50,8,0.16,0.1531,0.0069,0.5083,oracle box +20 mm,centered
+report_ens,dot,raw,box20,any_blk,1,<20mm,15,1,0.0667,0.0421,0.0245,0.4788,oracle box +20 mm,block
+report_ens,dot,raw,box20,any_blk,1,>=20mm,35,2,0.0571,0.0717,-0.0146,0.7325,oracle box +20 mm,block
+report_ens,dot,raw,box20,any_blk,1,All,50,3,0.06,0.0628,-0.0028,0.6204,oracle box +20 mm,block
+report_ens,dot,raw,box20,any_blk,3,<20mm,15,2,0.1333,0.1216,0.0118,0.5653,oracle box +20 mm,block
+report_ens,dot,raw,box20,any_blk,3,>=20mm,35,7,0.2,0.1968,0.0032,0.5548,oracle box +20 mm,block
+report_ens,dot,raw,box20,any_blk,3,All,50,9,0.18,0.1742,0.0058,0.5189,oracle box +20 mm,block
+report_ens,dot,raw,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+report_ens,dot,raw,box20,major,1,>=20mm,29,2,0.069,0.021,0.048,0.1231,oracle box +20 mm,centered
+report_ens,dot,raw,box20,major,1,All,44,2,0.0455,0.0206,0.0248,0.2301,oracle box +20 mm,centered
+report_ens,dot,raw,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+report_ens,dot,raw,box20,major,3,>=20mm,29,2,0.069,0.0629,0.006,0.5531,oracle box +20 mm,centered
+report_ens,dot,raw,box20,major,3,All,44,2,0.0455,0.0619,-0.0165,0.7663,oracle box +20 mm,centered
+report_ens,dot,raw,box20,major_blk,1,<20mm,14,1,0.0714,0.0197,0.0517,0.2434,oracle box +20 mm,block
+report_ens,dot,raw,box20,major_blk,1,>=20mm,30,0,0.0,0.0213,-0.0213,1.0,oracle box +20 mm,block
+report_ens,dot,raw,box20,major_blk,1,All,44,1,0.0227,0.0208,0.0019,0.6041,oracle box +20 mm,block
+report_ens,dot,raw,box20,major_blk,3,<20mm,14,1,0.0714,0.0592,0.0123,0.5749,oracle box +20 mm,block
+report_ens,dot,raw,box20,major_blk,3,>=20mm,30,4,0.1333,0.064,0.0693,0.1214,oracle box +20 mm,block
+report_ens,dot,raw,box20,major_blk,3,All,44,5,0.1136,0.0624,0.0512,0.1372,oracle box +20 mm,block
+report_ens,dot,raw,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+report_ens,dot,raw,whole,any,1,>=20mm,35,3,0.0857,0.0064,0.0794,0.0014,whole-volume,centered
+report_ens,dot,raw,whole,any,1,All,50,3,0.06,0.0056,0.0544,0.0028,whole-volume,centered
+report_ens,dot,raw,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+report_ens,dot,raw,whole,any,3,>=20mm,35,5,0.1429,0.0189,0.1239,0.0005,whole-volume,centered
+report_ens,dot,raw,whole,any,3,All,50,6,0.12,0.0167,0.1033,0.0002,whole-volume,centered
+report_ens,dot,raw,whole,any_blk,1,<20mm,15,1,0.0667,0.0044,0.0623,0.0634,whole-volume,block
+report_ens,dot,raw,whole,any_blk,1,>=20mm,35,1,0.0286,0.0068,0.0217,0.2134,whole-volume,block
+report_ens,dot,raw,whole,any_blk,1,All,50,2,0.04,0.0061,0.0339,0.0371,whole-volume,block
+report_ens,dot,raw,whole,any_blk,3,<20mm,15,1,0.0667,0.013,0.0537,0.1787,whole-volume,block
+report_ens,dot,raw,whole,any_blk,3,>=20mm,35,5,0.1429,0.0203,0.1226,0.0006,whole-volume,block
+report_ens,dot,raw,whole,any_blk,3,All,50,6,0.12,0.0181,0.1019,0.0003,whole-volume,block
+report_ens,dot,raw,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+report_ens,dot,raw,whole,major,1,>=20mm,29,2,0.069,0.002,0.0669,0.0016,whole-volume,centered
+report_ens,dot,raw,whole,major,1,All,44,2,0.0455,0.002,0.0434,0.0037,whole-volume,centered
+report_ens,dot,raw,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+report_ens,dot,raw,whole,major,3,>=20mm,29,2,0.069,0.0061,0.0628,0.0136,whole-volume,centered
+report_ens,dot,raw,whole,major,3,All,44,2,0.0455,0.0061,0.0393,0.0299,whole-volume,centered
+report_ens,dot,raw,whole,major_blk,1,<20mm,14,1,0.0714,0.002,0.0694,0.0282,whole-volume,block
+report_ens,dot,raw,whole,major_blk,1,>=20mm,30,0,0.0,0.002,-0.002,1.0,whole-volume,block
+report_ens,dot,raw,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+report_ens,dot,raw,whole,major_blk,3,<20mm,14,1,0.0714,0.0061,0.0653,0.0824,whole-volume,block
+report_ens,dot,raw,whole,major_blk,3,>=20mm,30,3,0.1,0.0061,0.0939,0.0008,whole-volume,block
+report_ens,dot,raw,whole,major_blk,3,All,44,4,0.0909,0.0061,0.0848,0.0002,whole-volume,block
+short_ens,cos,diff,box,any,1,<20mm,15,1,0.0667,0.0833,-0.0167,0.7323,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,any,1,>=20mm,35,5,0.1429,0.1478,-0.0049,0.6135,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,any,1,All,50,6,0.12,0.1285,-0.0085,0.6424,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,any,3,<20mm,15,2,0.1333,0.2367,-0.1033,0.9081,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,any,3,>=20mm,35,14,0.4,0.3714,0.0286,0.4182,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,any,3,All,50,16,0.32,0.331,-0.011,0.6298,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,any_blk,1,<20mm,15,1,0.0667,0.0987,-0.032,0.7961,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box,any_blk,1,>=20mm,35,8,0.2286,0.1492,0.0794,0.1305,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box,any_blk,1,All,50,9,0.18,0.134,0.046,0.2128,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box,any_blk,3,<20mm,15,4,0.2667,0.2718,-0.0051,0.6233,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box,any_blk,3,>=20mm,35,15,0.4286,0.3736,0.055,0.2873,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box,any_blk,3,All,50,19,0.38,0.343,0.037,0.3257,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box,major,1,<20mm,15,1,0.0667,0.0444,0.0222,0.4953,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,major,1,>=20mm,29,2,0.069,0.0507,0.0183,0.4368,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,major,1,All,44,3,0.0682,0.0485,0.0196,0.3611,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,major,3,<20mm,15,1,0.0667,0.1333,-0.0667,0.8856,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,major,3,>=20mm,29,5,0.1724,0.152,0.0204,0.4577,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,major,3,All,44,6,0.1364,0.1456,-0.0093,0.6372,oracle box (pancreas∪tumor),centered
+short_ens,cos,diff,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box,major_blk,1,>=20mm,30,2,0.0667,0.0475,0.0192,0.4208,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box,major_blk,1,All,44,2,0.0455,0.0477,-0.0023,0.6283,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box,major_blk,3,<20mm,14,1,0.0714,0.1446,-0.0732,0.8902,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box,major_blk,3,>=20mm,30,5,0.1667,0.1425,0.0242,0.4288,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box,major_blk,3,All,44,6,0.1364,0.1432,-0.0068,0.619,oracle box (pancreas∪tumor),block
+short_ens,cos,diff,box20,any,1,<20mm,15,1,0.0667,0.0377,0.029,0.4388,oracle box +20 mm,centered
+short_ens,cos,diff,box20,any,1,>=20mm,35,4,0.1143,0.0607,0.0535,0.1589,oracle box +20 mm,centered
+short_ens,cos,diff,box20,any,1,All,50,5,0.1,0.0538,0.0462,0.1283,oracle box +20 mm,centered
+short_ens,cos,diff,box20,any,3,<20mm,15,2,0.1333,0.1106,0.0228,0.5074,oracle box +20 mm,centered
+short_ens,cos,diff,box20,any,3,>=20mm,35,11,0.3143,0.1714,0.1429,0.024,oracle box +20 mm,centered
+short_ens,cos,diff,box20,any,3,All,50,13,0.26,0.1531,0.1069,0.0308,oracle box +20 mm,centered
+short_ens,cos,diff,box20,any_blk,1,<20mm,15,0,0.0,0.0421,-0.0421,1.0,oracle box +20 mm,block
+short_ens,cos,diff,box20,any_blk,1,>=20mm,35,7,0.2,0.0717,0.1283,0.0093,oracle box +20 mm,block
+short_ens,cos,diff,box20,any_blk,1,All,50,7,0.14,0.0628,0.0772,0.0328,oracle box +20 mm,block
+short_ens,cos,diff,box20,any_blk,3,<20mm,15,2,0.1333,0.1216,0.0118,0.5653,oracle box +20 mm,block
+short_ens,cos,diff,box20,any_blk,3,>=20mm,35,12,0.3429,0.1968,0.1461,0.0232,oracle box +20 mm,block
+short_ens,cos,diff,box20,any_blk,3,All,50,14,0.28,0.1742,0.1058,0.0346,oracle box +20 mm,block
+short_ens,cos,diff,box20,major,1,<20mm,15,1,0.0667,0.02,0.0467,0.2615,oracle box +20 mm,centered
+short_ens,cos,diff,box20,major,1,>=20mm,29,1,0.0345,0.021,0.0135,0.4595,oracle box +20 mm,centered
+short_ens,cos,diff,box20,major,1,All,44,2,0.0455,0.0206,0.0248,0.2301,oracle box +20 mm,centered
+short_ens,cos,diff,box20,major,3,<20mm,15,1,0.0667,0.06,0.0067,0.6053,oracle box +20 mm,centered
+short_ens,cos,diff,box20,major,3,>=20mm,29,4,0.1379,0.0629,0.075,0.1057,oracle box +20 mm,centered
+short_ens,cos,diff,box20,major,3,All,44,5,0.1136,0.0619,0.0517,0.134,oracle box +20 mm,centered
+short_ens,cos,diff,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+short_ens,cos,diff,box20,major_blk,1,>=20mm,30,2,0.0667,0.0213,0.0453,0.1337,oracle box +20 mm,block
+short_ens,cos,diff,box20,major_blk,1,All,44,2,0.0455,0.0208,0.0246,0.233,oracle box +20 mm,block
+short_ens,cos,diff,box20,major_blk,3,<20mm,14,0,0.0,0.0592,-0.0592,1.0,oracle box +20 mm,block
+short_ens,cos,diff,box20,major_blk,3,>=20mm,30,4,0.1333,0.064,0.0693,0.1214,oracle box +20 mm,block
+short_ens,cos,diff,box20,major_blk,3,All,44,4,0.0909,0.0624,0.0285,0.2942,oracle box +20 mm,block
+short_ens,cos,diff,whole,any,1,<20mm,15,1,0.0667,0.0038,0.0629,0.0557,whole-volume,centered
+short_ens,cos,diff,whole,any,1,>=20mm,35,2,0.0571,0.0064,0.0508,0.0208,whole-volume,centered
+short_ens,cos,diff,whole,any,1,All,50,3,0.06,0.0056,0.0544,0.0028,whole-volume,centered
+short_ens,cos,diff,whole,any,3,<20mm,15,2,0.1333,0.0114,0.1219,0.0123,whole-volume,centered
+short_ens,cos,diff,whole,any,3,>=20mm,35,8,0.2286,0.0189,0.2096,0.0,whole-volume,centered
+short_ens,cos,diff,whole,any,3,All,50,10,0.2,0.0167,0.1833,0.0,whole-volume,centered
+short_ens,cos,diff,whole,any_blk,1,<20mm,15,0,0.0,0.0044,-0.0044,1.0,whole-volume,block
+short_ens,cos,diff,whole,any_blk,1,>=20mm,35,4,0.1143,0.0068,0.1075,0.0001,whole-volume,block
+short_ens,cos,diff,whole,any_blk,1,All,50,4,0.08,0.0061,0.0739,0.0002,whole-volume,block
+short_ens,cos,diff,whole,any_blk,3,<20mm,15,1,0.0667,0.013,0.0537,0.1787,whole-volume,block
+short_ens,cos,diff,whole,any_blk,3,>=20mm,35,11,0.3143,0.0203,0.294,0.0,whole-volume,block
+short_ens,cos,diff,whole,any_blk,3,All,50,12,0.24,0.0181,0.2219,0.0,whole-volume,block
+short_ens,cos,diff,whole,major,1,<20mm,15,1,0.0667,0.002,0.0646,0.0302,whole-volume,centered
+short_ens,cos,diff,whole,major,1,>=20mm,29,1,0.0345,0.002,0.0324,0.0575,whole-volume,centered
+short_ens,cos,diff,whole,major,1,All,44,2,0.0455,0.002,0.0434,0.0037,whole-volume,centered
+short_ens,cos,diff,whole,major,3,<20mm,15,1,0.0667,0.0061,0.0605,0.088,whole-volume,centered
+short_ens,cos,diff,whole,major,3,>=20mm,29,3,0.1034,0.0061,0.0973,0.0007,whole-volume,centered
+short_ens,cos,diff,whole,major,3,All,44,4,0.0909,0.0061,0.0848,0.0002,whole-volume,centered
+short_ens,cos,diff,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_ens,cos,diff,whole,major_blk,1,>=20mm,30,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_ens,cos,diff,whole,major_blk,1,All,44,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_ens,cos,diff,whole,major_blk,3,<20mm,14,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_ens,cos,diff,whole,major_blk,3,>=20mm,30,3,0.1,0.0061,0.0939,0.0008,whole-volume,block
+short_ens,cos,diff,whole,major_blk,3,All,44,3,0.0682,0.0061,0.0621,0.0025,whole-volume,block
+short_ens,cos,raw,box,any,1,<20mm,15,1,0.0667,0.0833,-0.0167,0.7323,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,any,1,>=20mm,35,5,0.1429,0.1478,-0.0049,0.6135,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,any,1,All,50,6,0.12,0.1285,-0.0085,0.6424,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,any,3,<20mm,15,4,0.2667,0.2367,0.03,0.4918,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,any,3,>=20mm,35,14,0.4,0.3714,0.0286,0.4182,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,any,3,All,50,18,0.36,0.331,0.029,0.372,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,any_blk,1,<20mm,15,3,0.2,0.0987,0.1013,0.1758,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box,any_blk,1,>=20mm,35,8,0.2286,0.1492,0.0794,0.1305,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box,any_blk,1,All,50,11,0.22,0.134,0.086,0.0565,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box,any_blk,3,<20mm,15,4,0.2667,0.2718,-0.0051,0.6233,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box,any_blk,3,>=20mm,35,16,0.4571,0.3736,0.0836,0.1727,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box,any_blk,3,All,50,20,0.4,0.343,0.057,0.2194,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,major,1,>=20mm,29,2,0.069,0.0507,0.0183,0.4368,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,major,1,All,44,2,0.0455,0.0485,-0.0031,0.638,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,major,3,<20mm,15,1,0.0667,0.1333,-0.0667,0.8856,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,major,3,>=20mm,29,8,0.2759,0.152,0.1239,0.0592,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,major,3,All,44,9,0.2045,0.1456,0.0589,0.1792,oracle box (pancreas∪tumor),centered
+short_ens,cos,raw,box,major_blk,1,<20mm,14,1,0.0714,0.0482,0.0232,0.5003,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box,major_blk,1,>=20mm,30,0,0.0,0.0475,-0.0475,1.0,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box,major_blk,1,All,44,1,0.0227,0.0477,-0.025,0.8847,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box,major_blk,3,<20mm,14,3,0.2143,0.1446,0.0696,0.3297,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box,major_blk,3,>=20mm,30,5,0.1667,0.1425,0.0242,0.4288,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box,major_blk,3,All,44,8,0.1818,0.1432,0.0387,0.288,oracle box (pancreas∪tumor),block
+short_ens,cos,raw,box20,any,1,<20mm,15,1,0.0667,0.0377,0.029,0.4388,oracle box +20 mm,centered
+short_ens,cos,raw,box20,any,1,>=20mm,35,1,0.0286,0.0607,-0.0322,0.8912,oracle box +20 mm,centered
+short_ens,cos,raw,box20,any,1,All,50,2,0.04,0.0538,-0.0138,0.7614,oracle box +20 mm,centered
+short_ens,cos,raw,box20,any,3,<20mm,15,3,0.2,0.1106,0.0894,0.225,oracle box +20 mm,centered
+short_ens,cos,raw,box20,any,3,>=20mm,35,8,0.2286,0.1714,0.0572,0.2363,oracle box +20 mm,centered
+short_ens,cos,raw,box20,any,3,All,50,11,0.22,0.1531,0.0669,0.127,oracle box +20 mm,centered
+short_ens,cos,raw,box20,any_blk,1,<20mm,15,2,0.1333,0.0421,0.0912,0.1283,oracle box +20 mm,block
+short_ens,cos,raw,box20,any_blk,1,>=20mm,35,4,0.1143,0.0717,0.0426,0.2375,oracle box +20 mm,block
+short_ens,cos,raw,box20,any_blk,1,All,50,6,0.12,0.0628,0.0572,0.0879,oracle box +20 mm,block
+short_ens,cos,raw,box20,any_blk,3,<20mm,15,2,0.1333,0.1216,0.0118,0.5653,oracle box +20 mm,block
+short_ens,cos,raw,box20,any_blk,3,>=20mm,35,12,0.3429,0.1968,0.1461,0.0232,oracle box +20 mm,block
+short_ens,cos,raw,box20,any_blk,3,All,50,14,0.28,0.1742,0.1058,0.0346,oracle box +20 mm,block
+short_ens,cos,raw,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_ens,cos,raw,box20,major,1,>=20mm,29,0,0.0,0.021,-0.021,1.0,oracle box +20 mm,centered
+short_ens,cos,raw,box20,major,1,All,44,0,0.0,0.0206,-0.0206,1.0,oracle box +20 mm,centered
+short_ens,cos,raw,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+short_ens,cos,raw,box20,major,3,>=20mm,29,4,0.1379,0.0629,0.075,0.1057,oracle box +20 mm,centered
+short_ens,cos,raw,box20,major,3,All,44,4,0.0909,0.0619,0.029,0.2891,oracle box +20 mm,centered
+short_ens,cos,raw,box20,major_blk,1,<20mm,14,1,0.0714,0.0197,0.0517,0.2434,oracle box +20 mm,block
+short_ens,cos,raw,box20,major_blk,1,>=20mm,30,0,0.0,0.0213,-0.0213,1.0,oracle box +20 mm,block
+short_ens,cos,raw,box20,major_blk,1,All,44,1,0.0227,0.0208,0.0019,0.6041,oracle box +20 mm,block
+short_ens,cos,raw,box20,major_blk,3,<20mm,14,1,0.0714,0.0592,0.0123,0.5749,oracle box +20 mm,block
+short_ens,cos,raw,box20,major_blk,3,>=20mm,30,1,0.0333,0.064,-0.0307,0.8637,oracle box +20 mm,block
+short_ens,cos,raw,box20,major_blk,3,All,44,2,0.0455,0.0624,-0.017,0.7709,oracle box +20 mm,block
+short_ens,cos,raw,whole,any,1,<20mm,15,1,0.0667,0.0038,0.0629,0.0557,whole-volume,centered
+short_ens,cos,raw,whole,any,1,>=20mm,35,1,0.0286,0.0064,0.0222,0.2002,whole-volume,centered
+short_ens,cos,raw,whole,any,1,All,50,2,0.04,0.0056,0.0344,0.0319,whole-volume,centered
+short_ens,cos,raw,whole,any,3,<20mm,15,2,0.1333,0.0114,0.1219,0.0123,whole-volume,centered
+short_ens,cos,raw,whole,any,3,>=20mm,35,5,0.1429,0.0189,0.1239,0.0005,whole-volume,centered
+short_ens,cos,raw,whole,any,3,All,50,7,0.14,0.0167,0.1233,0.0,whole-volume,centered
+short_ens,cos,raw,whole,any_blk,1,<20mm,15,2,0.1333,0.0044,0.129,0.0019,whole-volume,block
+short_ens,cos,raw,whole,any_blk,1,>=20mm,35,1,0.0286,0.0068,0.0217,0.2134,whole-volume,block
+short_ens,cos,raw,whole,any_blk,1,All,50,3,0.06,0.0061,0.0539,0.0035,whole-volume,block
+short_ens,cos,raw,whole,any_blk,3,<20mm,15,2,0.1333,0.013,0.1203,0.0156,whole-volume,block
+short_ens,cos,raw,whole,any_blk,3,>=20mm,35,8,0.2286,0.0203,0.2083,0.0,whole-volume,block
+short_ens,cos,raw,whole,any_blk,3,All,50,10,0.2,0.0181,0.1819,0.0,whole-volume,block
+short_ens,cos,raw,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_ens,cos,raw,whole,major,1,>=20mm,29,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_ens,cos,raw,whole,major,1,All,44,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_ens,cos,raw,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_ens,cos,raw,whole,major,3,>=20mm,29,3,0.1034,0.0061,0.0973,0.0007,whole-volume,centered
+short_ens,cos,raw,whole,major,3,All,44,3,0.0682,0.0061,0.0621,0.0025,whole-volume,centered
+short_ens,cos,raw,whole,major_blk,1,<20mm,14,1,0.0714,0.002,0.0694,0.0282,whole-volume,block
+short_ens,cos,raw,whole,major_blk,1,>=20mm,30,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_ens,cos,raw,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+short_ens,cos,raw,whole,major_blk,3,<20mm,14,1,0.0714,0.0061,0.0653,0.0824,whole-volume,block
+short_ens,cos,raw,whole,major_blk,3,>=20mm,30,1,0.0333,0.0061,0.0272,0.1683,whole-volume,block
+short_ens,cos,raw,whole,major_blk,3,All,44,2,0.0455,0.0061,0.0393,0.0299,whole-volume,block
+short_ens,dot,diff,box,any,1,<20mm,15,0,0.0,0.0833,-0.0833,1.0,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,any,1,>=20mm,35,6,0.1714,0.1478,0.0236,0.416,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,any,1,All,50,6,0.12,0.1285,-0.0085,0.6424,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,any,3,<20mm,15,3,0.2,0.2367,-0.0367,0.7332,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,any,3,>=20mm,35,18,0.5143,0.3714,0.1429,0.0422,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,any,3,All,50,21,0.42,0.331,0.089,0.0982,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,any_blk,1,<20mm,15,3,0.2,0.0987,0.1013,0.1758,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box,any_blk,1,>=20mm,35,11,0.3143,0.1492,0.1651,0.0076,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box,any_blk,1,All,50,14,0.28,0.134,0.146,0.0034,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box,any_blk,3,<20mm,15,5,0.3333,0.2718,0.0615,0.3839,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box,any_blk,3,>=20mm,35,15,0.4286,0.3736,0.055,0.2873,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box,any_blk,3,All,50,20,0.4,0.343,0.057,0.2194,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,major,1,>=20mm,29,3,0.1034,0.0507,0.0528,0.1792,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,major,1,All,44,3,0.0682,0.0485,0.0196,0.3611,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,major,3,<20mm,15,1,0.0667,0.1333,-0.0667,0.8856,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,major,3,>=20mm,29,8,0.2759,0.152,0.1239,0.0592,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,major,3,All,44,9,0.2045,0.1456,0.0589,0.1792,oracle box (pancreas∪tumor),centered
+short_ens,dot,diff,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box,major_blk,1,>=20mm,30,4,0.1333,0.0475,0.0858,0.0513,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box,major_blk,1,All,44,4,0.0909,0.0477,0.0432,0.1563,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box,major_blk,3,<20mm,14,2,0.1429,0.1446,-0.0018,0.6246,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box,major_blk,3,>=20mm,30,8,0.2667,0.1425,0.1242,0.0515,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box,major_blk,3,All,44,10,0.2273,0.1432,0.0841,0.0866,oracle box (pancreas∪tumor),block
+short_ens,dot,diff,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+short_ens,dot,diff,box20,any,1,>=20mm,35,4,0.1143,0.0607,0.0535,0.1589,oracle box +20 mm,centered
+short_ens,dot,diff,box20,any,1,All,50,4,0.08,0.0538,0.0262,0.2812,oracle box +20 mm,centered
+short_ens,dot,diff,box20,any,3,<20mm,15,3,0.2,0.1106,0.0894,0.225,oracle box +20 mm,centered
+short_ens,dot,diff,box20,any,3,>=20mm,35,14,0.4,0.1714,0.2286,0.0008,oracle box +20 mm,centered
+short_ens,dot,diff,box20,any,3,All,50,17,0.34,0.1531,0.1869,0.0006,oracle box +20 mm,centered
+short_ens,dot,diff,box20,any_blk,1,<20mm,15,1,0.0667,0.0421,0.0245,0.4788,oracle box +20 mm,block
+short_ens,dot,diff,box20,any_blk,1,>=20mm,35,7,0.2,0.0717,0.1283,0.0093,oracle box +20 mm,block
+short_ens,dot,diff,box20,any_blk,1,All,50,8,0.16,0.0628,0.0972,0.0105,oracle box +20 mm,block
+short_ens,dot,diff,box20,any_blk,3,<20mm,15,2,0.1333,0.1216,0.0118,0.5653,oracle box +20 mm,block
+short_ens,dot,diff,box20,any_blk,3,>=20mm,35,11,0.3143,0.1968,0.1175,0.0566,oracle box +20 mm,block
+short_ens,dot,diff,box20,any_blk,3,All,50,13,0.26,0.1742,0.0858,0.0723,oracle box +20 mm,block
+short_ens,dot,diff,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_ens,dot,diff,box20,major,1,>=20mm,29,1,0.0345,0.021,0.0135,0.4595,oracle box +20 mm,centered
+short_ens,dot,diff,box20,major,1,All,44,1,0.0227,0.0206,0.0021,0.6009,oracle box +20 mm,centered
+short_ens,dot,diff,box20,major,3,<20mm,15,1,0.0667,0.06,0.0067,0.6053,oracle box +20 mm,centered
+short_ens,dot,diff,box20,major,3,>=20mm,29,6,0.2069,0.0629,0.144,0.0082,oracle box +20 mm,centered
+short_ens,dot,diff,box20,major,3,All,44,7,0.1591,0.0619,0.0972,0.0174,oracle box +20 mm,centered
+short_ens,dot,diff,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+short_ens,dot,diff,box20,major_blk,1,>=20mm,30,3,0.1,0.0213,0.0787,0.0254,oracle box +20 mm,block
+short_ens,dot,diff,box20,major_blk,1,All,44,3,0.0682,0.0208,0.0474,0.0633,oracle box +20 mm,block
+short_ens,dot,diff,box20,major_blk,3,<20mm,14,0,0.0,0.0592,-0.0592,1.0,oracle box +20 mm,block
+short_ens,dot,diff,box20,major_blk,3,>=20mm,30,7,0.2333,0.064,0.1693,0.0023,oracle box +20 mm,block
+short_ens,dot,diff,box20,major_blk,3,All,44,7,0.1591,0.0624,0.0966,0.018,oracle box +20 mm,block
+short_ens,dot,diff,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+short_ens,dot,diff,whole,any,1,>=20mm,35,4,0.1143,0.0064,0.1079,0.0001,whole-volume,centered
+short_ens,dot,diff,whole,any,1,All,50,4,0.08,0.0056,0.0744,0.0002,whole-volume,centered
+short_ens,dot,diff,whole,any,3,<20mm,15,2,0.1333,0.0114,0.1219,0.0123,whole-volume,centered
+short_ens,dot,diff,whole,any,3,>=20mm,35,12,0.3429,0.0189,0.3239,0.0,whole-volume,centered
+short_ens,dot,diff,whole,any,3,All,50,14,0.28,0.0167,0.2633,0.0,whole-volume,centered
+short_ens,dot,diff,whole,any_blk,1,<20mm,15,1,0.0667,0.0044,0.0623,0.0634,whole-volume,block
+short_ens,dot,diff,whole,any_blk,1,>=20mm,35,7,0.2,0.0068,0.1932,0.0,whole-volume,block
+short_ens,dot,diff,whole,any_blk,1,All,50,8,0.16,0.0061,0.1539,0.0,whole-volume,block
+short_ens,dot,diff,whole,any_blk,3,<20mm,15,2,0.1333,0.013,0.1203,0.0156,whole-volume,block
+short_ens,dot,diff,whole,any_blk,3,>=20mm,35,10,0.2857,0.0203,0.2654,0.0,whole-volume,block
+short_ens,dot,diff,whole,any_blk,3,All,50,12,0.24,0.0181,0.2219,0.0,whole-volume,block
+short_ens,dot,diff,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_ens,dot,diff,whole,major,1,>=20mm,29,1,0.0345,0.002,0.0324,0.0575,whole-volume,centered
+short_ens,dot,diff,whole,major,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,centered
+short_ens,dot,diff,whole,major,3,<20mm,15,1,0.0667,0.0061,0.0605,0.088,whole-volume,centered
+short_ens,dot,diff,whole,major,3,>=20mm,29,6,0.2069,0.0061,0.2008,0.0,whole-volume,centered
+short_ens,dot,diff,whole,major,3,All,44,7,0.1591,0.0061,0.153,0.0,whole-volume,centered
+short_ens,dot,diff,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_ens,dot,diff,whole,major_blk,1,>=20mm,30,3,0.1,0.002,0.098,0.0,whole-volume,block
+short_ens,dot,diff,whole,major_blk,1,All,44,3,0.0682,0.002,0.0661,0.0001,whole-volume,block
+short_ens,dot,diff,whole,major_blk,3,<20mm,14,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_ens,dot,diff,whole,major_blk,3,>=20mm,30,6,0.2,0.0061,0.1939,0.0,whole-volume,block
+short_ens,dot,diff,whole,major_blk,3,All,44,6,0.1364,0.0061,0.1302,0.0,whole-volume,block
+short_ens,dot,raw,box,any,1,<20mm,15,0,0.0,0.0833,-0.0833,1.0,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,any,1,>=20mm,35,5,0.1429,0.1478,-0.0049,0.6135,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,any,1,All,50,5,0.1,0.1285,-0.0285,0.7979,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,any,3,<20mm,15,2,0.1333,0.2367,-0.1033,0.9081,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,any,3,>=20mm,35,18,0.5143,0.3714,0.1429,0.0422,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,any,3,All,50,20,0.4,0.331,0.069,0.1654,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,any_blk,1,<20mm,15,2,0.1333,0.0987,0.0346,0.4465,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box,any_blk,1,>=20mm,35,7,0.2,0.1492,0.0508,0.2532,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box,any_blk,1,All,50,9,0.18,0.134,0.046,0.2128,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box,any_blk,3,<20mm,15,2,0.1333,0.2718,-0.1385,0.9522,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box,any_blk,3,>=20mm,35,14,0.4,0.3736,0.0264,0.43,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box,any_blk,3,All,50,16,0.32,0.343,-0.023,0.7022,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,major,1,>=20mm,29,2,0.069,0.0507,0.0183,0.4368,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,major,1,All,44,2,0.0455,0.0485,-0.0031,0.638,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,major,3,<20mm,15,0,0.0,0.1333,-0.1333,1.0,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,major,3,>=20mm,29,10,0.3448,0.152,0.1928,0.0071,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,major,3,All,44,10,0.2273,0.1456,0.0816,0.0945,oracle box (pancreas∪tumor),centered
+short_ens,dot,raw,box,major_blk,1,<20mm,14,1,0.0714,0.0482,0.0232,0.5003,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box,major_blk,1,>=20mm,30,1,0.0333,0.0475,-0.0142,0.7692,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box,major_blk,1,All,44,2,0.0455,0.0477,-0.0023,0.6283,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box,major_blk,3,<20mm,14,2,0.1429,0.1446,-0.0018,0.6246,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box,major_blk,3,>=20mm,30,7,0.2333,0.1425,0.0909,0.1216,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box,major_blk,3,All,44,9,0.2045,0.1432,0.0614,0.1668,oracle box (pancreas∪tumor),block
+short_ens,dot,raw,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+short_ens,dot,raw,box20,any,1,>=20mm,35,3,0.0857,0.0607,0.025,0.3586,oracle box +20 mm,centered
+short_ens,dot,raw,box20,any,1,All,50,3,0.06,0.0538,0.0062,0.5106,oracle box +20 mm,centered
+short_ens,dot,raw,box20,any,3,<20mm,15,1,0.0667,0.1106,-0.0439,0.83,oracle box +20 mm,centered
+short_ens,dot,raw,box20,any,3,>=20mm,35,13,0.3714,0.1714,0.2,0.0028,oracle box +20 mm,centered
+short_ens,dot,raw,box20,any,3,All,50,14,0.28,0.1531,0.1269,0.0131,oracle box +20 mm,centered
+short_ens,dot,raw,box20,any_blk,1,<20mm,15,1,0.0667,0.0421,0.0245,0.4788,oracle box +20 mm,block
+short_ens,dot,raw,box20,any_blk,1,>=20mm,35,6,0.1714,0.0717,0.0997,0.0332,oracle box +20 mm,block
+short_ens,dot,raw,box20,any_blk,1,All,50,7,0.14,0.0628,0.0772,0.0328,oracle box +20 mm,block
+short_ens,dot,raw,box20,any_blk,3,<20mm,15,1,0.0667,0.1216,-0.0549,0.8644,oracle box +20 mm,block
+short_ens,dot,raw,box20,any_blk,3,>=20mm,35,11,0.3143,0.1968,0.1175,0.0566,oracle box +20 mm,block
+short_ens,dot,raw,box20,any_blk,3,All,50,12,0.24,0.1742,0.0658,0.1369,oracle box +20 mm,block
+short_ens,dot,raw,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_ens,dot,raw,box20,major,1,>=20mm,29,1,0.0345,0.021,0.0135,0.4595,oracle box +20 mm,centered
+short_ens,dot,raw,box20,major,1,All,44,1,0.0227,0.0206,0.0021,0.6009,oracle box +20 mm,centered
+short_ens,dot,raw,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+short_ens,dot,raw,box20,major,3,>=20mm,29,6,0.2069,0.0629,0.144,0.0082,oracle box +20 mm,centered
+short_ens,dot,raw,box20,major,3,All,44,6,0.1364,0.0619,0.0744,0.0523,oracle box +20 mm,centered
+short_ens,dot,raw,box20,major_blk,1,<20mm,14,1,0.0714,0.0197,0.0517,0.2434,oracle box +20 mm,block
+short_ens,dot,raw,box20,major_blk,1,>=20mm,30,1,0.0333,0.0213,0.012,0.4768,oracle box +20 mm,block
+short_ens,dot,raw,box20,major_blk,1,All,44,2,0.0455,0.0208,0.0246,0.233,oracle box +20 mm,block
+short_ens,dot,raw,box20,major_blk,3,<20mm,14,1,0.0714,0.0592,0.0123,0.5749,oracle box +20 mm,block
+short_ens,dot,raw,box20,major_blk,3,>=20mm,30,6,0.2,0.064,0.136,0.0104,oracle box +20 mm,block
+short_ens,dot,raw,box20,major_blk,3,All,44,7,0.1591,0.0624,0.0966,0.018,oracle box +20 mm,block
+short_ens,dot,raw,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+short_ens,dot,raw,whole,any,1,>=20mm,35,3,0.0857,0.0064,0.0794,0.0014,whole-volume,centered
+short_ens,dot,raw,whole,any,1,All,50,3,0.06,0.0056,0.0544,0.0028,whole-volume,centered
+short_ens,dot,raw,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+short_ens,dot,raw,whole,any,3,>=20mm,35,10,0.2857,0.0189,0.2668,0.0,whole-volume,centered
+short_ens,dot,raw,whole,any,3,All,50,11,0.22,0.0167,0.2033,0.0,whole-volume,centered
+short_ens,dot,raw,whole,any_blk,1,<20mm,15,0,0.0,0.0044,-0.0044,1.0,whole-volume,block
+short_ens,dot,raw,whole,any_blk,1,>=20mm,35,4,0.1143,0.0068,0.1075,0.0001,whole-volume,block
+short_ens,dot,raw,whole,any_blk,1,All,50,4,0.08,0.0061,0.0739,0.0002,whole-volume,block
+short_ens,dot,raw,whole,any_blk,3,<20mm,15,1,0.0667,0.013,0.0537,0.1787,whole-volume,block
+short_ens,dot,raw,whole,any_blk,3,>=20mm,35,9,0.2571,0.0203,0.2368,0.0,whole-volume,block
+short_ens,dot,raw,whole,any_blk,3,All,50,10,0.2,0.0181,0.1819,0.0,whole-volume,block
+short_ens,dot,raw,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_ens,dot,raw,whole,major,1,>=20mm,29,1,0.0345,0.002,0.0324,0.0575,whole-volume,centered
+short_ens,dot,raw,whole,major,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,centered
+short_ens,dot,raw,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_ens,dot,raw,whole,major,3,>=20mm,29,5,0.1724,0.0061,0.1663,0.0,whole-volume,centered
+short_ens,dot,raw,whole,major,3,All,44,5,0.1136,0.0061,0.1075,0.0,whole-volume,centered
+short_ens,dot,raw,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_ens,dot,raw,whole,major_blk,1,>=20mm,30,1,0.0333,0.002,0.0313,0.0594,whole-volume,block
+short_ens,dot,raw,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+short_ens,dot,raw,whole,major_blk,3,<20mm,14,1,0.0714,0.0061,0.0653,0.0824,whole-volume,block
+short_ens,dot,raw,whole,major_blk,3,>=20mm,30,6,0.2,0.0061,0.1939,0.0,whole-volume,block
+short_ens,dot,raw,whole,major_blk,3,All,44,7,0.1591,0.0061,0.153,0.0,whole-volume,block
+short_p0,cos,diff,box,any,1,<20mm,15,2,0.1333,0.0833,0.05,0.3597,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,any,1,>=20mm,35,7,0.2,0.1478,0.0522,0.2451,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,any,1,All,50,9,0.18,0.1285,0.0515,0.1774,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,any,3,<20mm,15,2,0.1333,0.2367,-0.1033,0.9081,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,any,3,>=20mm,35,15,0.4286,0.3714,0.0572,0.2776,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,any,3,All,50,17,0.34,0.331,0.009,0.5003,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,any_blk,1,<20mm,15,1,0.0667,0.0987,-0.032,0.7961,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box,any_blk,1,>=20mm,35,6,0.1714,0.1492,0.0223,0.4257,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box,any_blk,1,All,50,7,0.14,0.134,0.006,0.5163,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box,any_blk,3,<20mm,15,2,0.1333,0.2718,-0.1385,0.9522,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box,any_blk,3,>=20mm,35,12,0.3429,0.3736,-0.0307,0.7269,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box,any_blk,3,All,50,14,0.28,0.343,-0.063,0.8854,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box,major,1,<20mm,15,1,0.0667,0.0444,0.0222,0.4953,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,major,1,>=20mm,29,3,0.1034,0.0507,0.0528,0.1792,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,major,1,All,44,4,0.0909,0.0485,0.0424,0.1632,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,major,3,<20mm,15,1,0.0667,0.1333,-0.0667,0.8856,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,major,3,>=20mm,29,7,0.2414,0.152,0.0894,0.1365,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,major,3,All,44,8,0.1818,0.1456,0.0362,0.3048,oracle box (pancreas∪tumor),centered
+short_p0,cos,diff,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box,major_blk,1,>=20mm,30,1,0.0333,0.0475,-0.0142,0.7692,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box,major_blk,1,All,44,1,0.0227,0.0477,-0.025,0.8847,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box,major_blk,3,<20mm,14,0,0.0,0.1446,-0.1446,1.0,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box,major_blk,3,>=20mm,30,3,0.1,0.1425,-0.0425,0.8254,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box,major_blk,3,All,44,3,0.0682,0.1432,-0.075,0.963,oracle box (pancreas∪tumor),block
+short_p0,cos,diff,box20,any,1,<20mm,15,2,0.1333,0.0377,0.0956,0.1074,oracle box +20 mm,centered
+short_p0,cos,diff,box20,any,1,>=20mm,35,5,0.1429,0.0607,0.0821,0.0567,oracle box +20 mm,centered
+short_p0,cos,diff,box20,any,1,All,50,7,0.14,0.0538,0.0862,0.016,oracle box +20 mm,centered
+short_p0,cos,diff,box20,any,3,<20mm,15,2,0.1333,0.1106,0.0228,0.5074,oracle box +20 mm,centered
+short_p0,cos,diff,box20,any,3,>=20mm,35,10,0.2857,0.1714,0.1143,0.0585,oracle box +20 mm,centered
+short_p0,cos,diff,box20,any,3,All,50,12,0.24,0.1531,0.0869,0.0657,oracle box +20 mm,centered
+short_p0,cos,diff,box20,any_blk,1,<20mm,15,0,0.0,0.0421,-0.0421,1.0,oracle box +20 mm,block
+short_p0,cos,diff,box20,any_blk,1,>=20mm,35,4,0.1143,0.0717,0.0426,0.2375,oracle box +20 mm,block
+short_p0,cos,diff,box20,any_blk,1,All,50,4,0.08,0.0628,0.0172,0.3856,oracle box +20 mm,block
+short_p0,cos,diff,box20,any_blk,3,<20mm,15,1,0.0667,0.1216,-0.0549,0.8644,oracle box +20 mm,block
+short_p0,cos,diff,box20,any_blk,3,>=20mm,35,9,0.2571,0.1968,0.0604,0.2283,oracle box +20 mm,block
+short_p0,cos,diff,box20,any_blk,3,All,50,10,0.2,0.1742,0.0258,0.366,oracle box +20 mm,block
+short_p0,cos,diff,box20,major,1,<20mm,15,1,0.0667,0.02,0.0467,0.2615,oracle box +20 mm,centered
+short_p0,cos,diff,box20,major,1,>=20mm,29,1,0.0345,0.021,0.0135,0.4595,oracle box +20 mm,centered
+short_p0,cos,diff,box20,major,1,All,44,2,0.0455,0.0206,0.0248,0.2301,oracle box +20 mm,centered
+short_p0,cos,diff,box20,major,3,<20mm,15,1,0.0667,0.06,0.0067,0.6053,oracle box +20 mm,centered
+short_p0,cos,diff,box20,major,3,>=20mm,29,6,0.2069,0.0629,0.144,0.0082,oracle box +20 mm,centered
+short_p0,cos,diff,box20,major,3,All,44,7,0.1591,0.0619,0.0972,0.0174,oracle box +20 mm,centered
+short_p0,cos,diff,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+short_p0,cos,diff,box20,major_blk,1,>=20mm,30,1,0.0333,0.0213,0.012,0.4768,oracle box +20 mm,block
+short_p0,cos,diff,box20,major_blk,1,All,44,1,0.0227,0.0208,0.0019,0.6041,oracle box +20 mm,block
+short_p0,cos,diff,box20,major_blk,3,<20mm,14,0,0.0,0.0592,-0.0592,1.0,oracle box +20 mm,block
+short_p0,cos,diff,box20,major_blk,3,>=20mm,30,2,0.0667,0.064,0.0027,0.5815,oracle box +20 mm,block
+short_p0,cos,diff,box20,major_blk,3,All,44,2,0.0455,0.0624,-0.017,0.7709,oracle box +20 mm,block
+short_p0,cos,diff,whole,any,1,<20mm,15,1,0.0667,0.0038,0.0629,0.0557,whole-volume,centered
+short_p0,cos,diff,whole,any,1,>=20mm,35,4,0.1143,0.0064,0.1079,0.0001,whole-volume,centered
+short_p0,cos,diff,whole,any,1,All,50,5,0.1,0.0056,0.0944,0.0,whole-volume,centered
+short_p0,cos,diff,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+short_p0,cos,diff,whole,any,3,>=20mm,35,8,0.2286,0.0189,0.2096,0.0,whole-volume,centered
+short_p0,cos,diff,whole,any,3,All,50,9,0.18,0.0167,0.1633,0.0,whole-volume,centered
+short_p0,cos,diff,whole,any_blk,1,<20mm,15,0,0.0,0.0044,-0.0044,1.0,whole-volume,block
+short_p0,cos,diff,whole,any_blk,1,>=20mm,35,3,0.0857,0.0068,0.0789,0.0017,whole-volume,block
+short_p0,cos,diff,whole,any_blk,1,All,50,3,0.06,0.0061,0.0539,0.0035,whole-volume,block
+short_p0,cos,diff,whole,any_blk,3,<20mm,15,0,0.0,0.013,-0.013,1.0,whole-volume,block
+short_p0,cos,diff,whole,any_blk,3,>=20mm,35,6,0.1714,0.0203,0.1511,0.0001,whole-volume,block
+short_p0,cos,diff,whole,any_blk,3,All,50,6,0.12,0.0181,0.1019,0.0003,whole-volume,block
+short_p0,cos,diff,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p0,cos,diff,whole,major,1,>=20mm,29,1,0.0345,0.002,0.0324,0.0575,whole-volume,centered
+short_p0,cos,diff,whole,major,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,centered
+short_p0,cos,diff,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p0,cos,diff,whole,major,3,>=20mm,29,5,0.1724,0.0061,0.1663,0.0,whole-volume,centered
+short_p0,cos,diff,whole,major,3,All,44,5,0.1136,0.0061,0.1075,0.0,whole-volume,centered
+short_p0,cos,diff,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p0,cos,diff,whole,major_blk,1,>=20mm,30,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p0,cos,diff,whole,major_blk,1,All,44,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p0,cos,diff,whole,major_blk,3,<20mm,14,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_p0,cos,diff,whole,major_blk,3,>=20mm,30,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_p0,cos,diff,whole,major_blk,3,All,44,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_p0,cos,raw,box,any,1,<20mm,15,1,0.0667,0.0833,-0.0167,0.7323,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,any,1,>=20mm,35,6,0.1714,0.1478,0.0236,0.416,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,any,1,All,50,7,0.14,0.1285,0.0115,0.4673,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,any,3,<20mm,15,3,0.2,0.2367,-0.0367,0.7332,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,any,3,>=20mm,35,14,0.4,0.3714,0.0286,0.4182,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,any,3,All,50,17,0.34,0.331,0.009,0.5003,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,any_blk,1,<20mm,15,1,0.0667,0.0987,-0.032,0.7961,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box,any_blk,1,>=20mm,35,5,0.1429,0.1492,-0.0063,0.6226,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box,any_blk,1,All,50,6,0.12,0.134,-0.014,0.686,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box,any_blk,3,<20mm,15,2,0.1333,0.2718,-0.1385,0.9522,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box,any_blk,3,>=20mm,35,11,0.3143,0.3736,-0.0593,0.8414,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box,any_blk,3,All,50,13,0.26,0.343,-0.083,0.9388,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,major,1,>=20mm,29,4,0.1379,0.0507,0.0873,0.056,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,major,1,All,44,4,0.0909,0.0485,0.0424,0.1632,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,major,3,<20mm,15,1,0.0667,0.1333,-0.0667,0.8856,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,major,3,>=20mm,29,8,0.2759,0.152,0.1239,0.0592,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,major,3,All,44,9,0.2045,0.1456,0.0589,0.1792,oracle box (pancreas∪tumor),centered
+short_p0,cos,raw,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box,major_blk,1,>=20mm,30,0,0.0,0.0475,-0.0475,1.0,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box,major_blk,1,All,44,0,0.0,0.0477,-0.0477,1.0,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box,major_blk,3,<20mm,14,1,0.0714,0.1446,-0.0732,0.8902,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box,major_blk,3,>=20mm,30,2,0.0667,0.1425,-0.0758,0.9432,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box,major_blk,3,All,44,3,0.0682,0.1432,-0.075,0.963,oracle box (pancreas∪tumor),block
+short_p0,cos,raw,box20,any,1,<20mm,15,1,0.0667,0.0377,0.029,0.4388,oracle box +20 mm,centered
+short_p0,cos,raw,box20,any,1,>=20mm,35,2,0.0571,0.0607,-0.0036,0.6391,oracle box +20 mm,centered
+short_p0,cos,raw,box20,any,1,All,50,3,0.06,0.0538,0.0062,0.5106,oracle box +20 mm,centered
+short_p0,cos,raw,box20,any,3,<20mm,15,2,0.1333,0.1106,0.0228,0.5074,oracle box +20 mm,centered
+short_p0,cos,raw,box20,any,3,>=20mm,35,8,0.2286,0.1714,0.0572,0.2363,oracle box +20 mm,centered
+short_p0,cos,raw,box20,any,3,All,50,10,0.2,0.1531,0.0469,0.2224,oracle box +20 mm,centered
+short_p0,cos,raw,box20,any_blk,1,<20mm,15,0,0.0,0.0421,-0.0421,1.0,oracle box +20 mm,block
+short_p0,cos,raw,box20,any_blk,1,>=20mm,35,2,0.0571,0.0717,-0.0146,0.7325,oracle box +20 mm,block
+short_p0,cos,raw,box20,any_blk,1,All,50,2,0.04,0.0628,-0.0228,0.8361,oracle box +20 mm,block
+short_p0,cos,raw,box20,any_blk,3,<20mm,15,1,0.0667,0.1216,-0.0549,0.8644,oracle box +20 mm,block
+short_p0,cos,raw,box20,any_blk,3,>=20mm,35,9,0.2571,0.1968,0.0604,0.2283,oracle box +20 mm,block
+short_p0,cos,raw,box20,any_blk,3,All,50,10,0.2,0.1742,0.0258,0.366,oracle box +20 mm,block
+short_p0,cos,raw,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_p0,cos,raw,box20,major,1,>=20mm,29,0,0.0,0.021,-0.021,1.0,oracle box +20 mm,centered
+short_p0,cos,raw,box20,major,1,All,44,0,0.0,0.0206,-0.0206,1.0,oracle box +20 mm,centered
+short_p0,cos,raw,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+short_p0,cos,raw,box20,major,3,>=20mm,29,6,0.2069,0.0629,0.144,0.0082,oracle box +20 mm,centered
+short_p0,cos,raw,box20,major,3,All,44,6,0.1364,0.0619,0.0744,0.0523,oracle box +20 mm,centered
+short_p0,cos,raw,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+short_p0,cos,raw,box20,major_blk,1,>=20mm,30,0,0.0,0.0213,-0.0213,1.0,oracle box +20 mm,block
+short_p0,cos,raw,box20,major_blk,1,All,44,0,0.0,0.0208,-0.0208,1.0,oracle box +20 mm,block
+short_p0,cos,raw,box20,major_blk,3,<20mm,14,0,0.0,0.0592,-0.0592,1.0,oracle box +20 mm,block
+short_p0,cos,raw,box20,major_blk,3,>=20mm,30,1,0.0333,0.064,-0.0307,0.8637,oracle box +20 mm,block
+short_p0,cos,raw,box20,major_blk,3,All,44,1,0.0227,0.0624,-0.0397,0.9421,oracle box +20 mm,block
+short_p0,cos,raw,whole,any,1,<20mm,15,1,0.0667,0.0038,0.0629,0.0557,whole-volume,centered
+short_p0,cos,raw,whole,any,1,>=20mm,35,2,0.0571,0.0064,0.0508,0.0208,whole-volume,centered
+short_p0,cos,raw,whole,any,1,All,50,3,0.06,0.0056,0.0544,0.0028,whole-volume,centered
+short_p0,cos,raw,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+short_p0,cos,raw,whole,any,3,>=20mm,35,5,0.1429,0.0189,0.1239,0.0005,whole-volume,centered
+short_p0,cos,raw,whole,any,3,All,50,6,0.12,0.0167,0.1033,0.0002,whole-volume,centered
+short_p0,cos,raw,whole,any_blk,1,<20mm,15,0,0.0,0.0044,-0.0044,1.0,whole-volume,block
+short_p0,cos,raw,whole,any_blk,1,>=20mm,35,1,0.0286,0.0068,0.0217,0.2134,whole-volume,block
+short_p0,cos,raw,whole,any_blk,1,All,50,1,0.02,0.0061,0.0139,0.2632,whole-volume,block
+short_p0,cos,raw,whole,any_blk,3,<20mm,15,0,0.0,0.013,-0.013,1.0,whole-volume,block
+short_p0,cos,raw,whole,any_blk,3,>=20mm,35,6,0.1714,0.0203,0.1511,0.0001,whole-volume,block
+short_p0,cos,raw,whole,any_blk,3,All,50,6,0.12,0.0181,0.1019,0.0003,whole-volume,block
+short_p0,cos,raw,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p0,cos,raw,whole,major,1,>=20mm,29,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p0,cos,raw,whole,major,1,All,44,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p0,cos,raw,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p0,cos,raw,whole,major,3,>=20mm,29,4,0.1379,0.0061,0.1318,0.0,whole-volume,centered
+short_p0,cos,raw,whole,major,3,All,44,4,0.0909,0.0061,0.0848,0.0002,whole-volume,centered
+short_p0,cos,raw,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p0,cos,raw,whole,major_blk,1,>=20mm,30,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p0,cos,raw,whole,major_blk,1,All,44,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p0,cos,raw,whole,major_blk,3,<20mm,14,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_p0,cos,raw,whole,major_blk,3,>=20mm,30,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_p0,cos,raw,whole,major_blk,3,All,44,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_p0,dot,diff,box,any,1,<20mm,15,2,0.1333,0.0833,0.05,0.3597,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,any,1,>=20mm,35,9,0.2571,0.1478,0.1094,0.0553,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,any,1,All,50,11,0.22,0.1285,0.0915,0.0429,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,any,3,<20mm,15,2,0.1333,0.2367,-0.1033,0.9081,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,any,3,>=20mm,35,18,0.5143,0.3714,0.1429,0.0422,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,any,3,All,50,20,0.4,0.331,0.069,0.1654,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,any_blk,1,<20mm,15,1,0.0667,0.0987,-0.032,0.7961,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box,any_blk,1,>=20mm,35,8,0.2286,0.1492,0.0794,0.1305,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box,any_blk,1,All,50,9,0.18,0.134,0.046,0.2128,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box,any_blk,3,<20mm,15,1,0.0667,0.2718,-0.2051,0.9937,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box,any_blk,3,>=20mm,35,13,0.3714,0.3736,-0.0021,0.5838,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box,any_blk,3,All,50,14,0.28,0.343,-0.063,0.8854,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box,major,1,<20mm,15,1,0.0667,0.0444,0.0222,0.4953,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,major,1,>=20mm,29,4,0.1379,0.0507,0.0873,0.056,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,major,1,All,44,5,0.1136,0.0485,0.0651,0.0601,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,major,3,<20mm,15,1,0.0667,0.1333,-0.0667,0.8856,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,major,3,>=20mm,29,10,0.3448,0.152,0.1928,0.0071,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,major,3,All,44,11,0.25,0.1456,0.1044,0.0447,oracle box (pancreas∪tumor),centered
+short_p0,dot,diff,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box,major_blk,1,>=20mm,30,2,0.0667,0.0475,0.0192,0.4208,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box,major_blk,1,All,44,2,0.0455,0.0477,-0.0023,0.6283,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box,major_blk,3,<20mm,14,0,0.0,0.1446,-0.1446,1.0,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box,major_blk,3,>=20mm,30,5,0.1667,0.1425,0.0242,0.4288,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box,major_blk,3,All,44,5,0.1136,0.1432,-0.0295,0.7779,oracle box (pancreas∪tumor),block
+short_p0,dot,diff,box20,any,1,<20mm,15,2,0.1333,0.0377,0.0956,0.1074,oracle box +20 mm,centered
+short_p0,dot,diff,box20,any,1,>=20mm,35,6,0.1714,0.0607,0.1107,0.0166,oracle box +20 mm,centered
+short_p0,dot,diff,box20,any,1,All,50,8,0.16,0.0538,0.1062,0.0045,oracle box +20 mm,centered
+short_p0,dot,diff,box20,any,3,<20mm,15,2,0.1333,0.1106,0.0228,0.5074,oracle box +20 mm,centered
+short_p0,dot,diff,box20,any,3,>=20mm,35,13,0.3714,0.1714,0.2,0.0028,oracle box +20 mm,centered
+short_p0,dot,diff,box20,any,3,All,50,15,0.3,0.1531,0.1469,0.0051,oracle box +20 mm,centered
+short_p0,dot,diff,box20,any_blk,1,<20mm,15,0,0.0,0.0421,-0.0421,1.0,oracle box +20 mm,block
+short_p0,dot,diff,box20,any_blk,1,>=20mm,35,4,0.1143,0.0717,0.0426,0.2375,oracle box +20 mm,block
+short_p0,dot,diff,box20,any_blk,1,All,50,4,0.08,0.0628,0.0172,0.3856,oracle box +20 mm,block
+short_p0,dot,diff,box20,any_blk,3,<20mm,15,1,0.0667,0.1216,-0.0549,0.8644,oracle box +20 mm,block
+short_p0,dot,diff,box20,any_blk,3,>=20mm,35,9,0.2571,0.1968,0.0604,0.2283,oracle box +20 mm,block
+short_p0,dot,diff,box20,any_blk,3,All,50,10,0.2,0.1742,0.0258,0.366,oracle box +20 mm,block
+short_p0,dot,diff,box20,major,1,<20mm,15,1,0.0667,0.02,0.0467,0.2615,oracle box +20 mm,centered
+short_p0,dot,diff,box20,major,1,>=20mm,29,2,0.069,0.021,0.048,0.1231,oracle box +20 mm,centered
+short_p0,dot,diff,box20,major,1,All,44,3,0.0682,0.0206,0.0475,0.0622,oracle box +20 mm,centered
+short_p0,dot,diff,box20,major,3,<20mm,15,1,0.0667,0.06,0.0067,0.6053,oracle box +20 mm,centered
+short_p0,dot,diff,box20,major,3,>=20mm,29,8,0.2759,0.0629,0.2129,0.0003,oracle box +20 mm,centered
+short_p0,dot,diff,box20,major,3,All,44,9,0.2045,0.0619,0.1426,0.0013,oracle box +20 mm,centered
+short_p0,dot,diff,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+short_p0,dot,diff,box20,major_blk,1,>=20mm,30,1,0.0333,0.0213,0.012,0.4768,oracle box +20 mm,block
+short_p0,dot,diff,box20,major_blk,1,All,44,1,0.0227,0.0208,0.0019,0.6041,oracle box +20 mm,block
+short_p0,dot,diff,box20,major_blk,3,<20mm,14,0,0.0,0.0592,-0.0592,1.0,oracle box +20 mm,block
+short_p0,dot,diff,box20,major_blk,3,>=20mm,30,4,0.1333,0.064,0.0693,0.1214,oracle box +20 mm,block
+short_p0,dot,diff,box20,major_blk,3,All,44,4,0.0909,0.0624,0.0285,0.2942,oracle box +20 mm,block
+short_p0,dot,diff,whole,any,1,<20mm,15,2,0.1333,0.0038,0.1295,0.0015,whole-volume,centered
+short_p0,dot,diff,whole,any,1,>=20mm,35,6,0.1714,0.0064,0.1651,0.0,whole-volume,centered
+short_p0,dot,diff,whole,any,1,All,50,8,0.16,0.0056,0.1544,0.0,whole-volume,centered
+short_p0,dot,diff,whole,any,3,<20mm,15,2,0.1333,0.0114,0.1219,0.0123,whole-volume,centered
+short_p0,dot,diff,whole,any,3,>=20mm,35,11,0.3143,0.0189,0.2953,0.0,whole-volume,centered
+short_p0,dot,diff,whole,any,3,All,50,13,0.26,0.0167,0.2433,0.0,whole-volume,centered
+short_p0,dot,diff,whole,any_blk,1,<20mm,15,0,0.0,0.0044,-0.0044,1.0,whole-volume,block
+short_p0,dot,diff,whole,any_blk,1,>=20mm,35,4,0.1143,0.0068,0.1075,0.0001,whole-volume,block
+short_p0,dot,diff,whole,any_blk,1,All,50,4,0.08,0.0061,0.0739,0.0002,whole-volume,block
+short_p0,dot,diff,whole,any_blk,3,<20mm,15,0,0.0,0.013,-0.013,1.0,whole-volume,block
+short_p0,dot,diff,whole,any_blk,3,>=20mm,35,7,0.2,0.0203,0.1797,0.0,whole-volume,block
+short_p0,dot,diff,whole,any_blk,3,All,50,7,0.14,0.0181,0.1219,0.0,whole-volume,block
+short_p0,dot,diff,whole,major,1,<20mm,15,1,0.0667,0.002,0.0646,0.0302,whole-volume,centered
+short_p0,dot,diff,whole,major,1,>=20mm,29,2,0.069,0.002,0.0669,0.0016,whole-volume,centered
+short_p0,dot,diff,whole,major,1,All,44,3,0.0682,0.002,0.0661,0.0001,whole-volume,centered
+short_p0,dot,diff,whole,major,3,<20mm,15,1,0.0667,0.0061,0.0605,0.088,whole-volume,centered
+short_p0,dot,diff,whole,major,3,>=20mm,29,7,0.2414,0.0061,0.2353,0.0,whole-volume,centered
+short_p0,dot,diff,whole,major,3,All,44,8,0.1818,0.0061,0.1757,0.0,whole-volume,centered
+short_p0,dot,diff,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p0,dot,diff,whole,major_blk,1,>=20mm,30,1,0.0333,0.002,0.0313,0.0594,whole-volume,block
+short_p0,dot,diff,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+short_p0,dot,diff,whole,major_blk,3,<20mm,14,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_p0,dot,diff,whole,major_blk,3,>=20mm,30,3,0.1,0.0061,0.0939,0.0008,whole-volume,block
+short_p0,dot,diff,whole,major_blk,3,All,44,3,0.0682,0.0061,0.0621,0.0025,whole-volume,block
+short_p0,dot,raw,box,any,1,<20mm,15,1,0.0667,0.0833,-0.0167,0.7323,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,any,1,>=20mm,35,7,0.2,0.1478,0.0522,0.2451,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,any,1,All,50,8,0.16,0.1285,0.0315,0.3046,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,any,3,<20mm,15,4,0.2667,0.2367,0.03,0.4918,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,any,3,>=20mm,35,19,0.5429,0.3714,0.1715,0.0178,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,any,3,All,50,23,0.46,0.331,0.129,0.0271,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,any_blk,1,<20mm,15,1,0.0667,0.0987,-0.032,0.7961,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box,any_blk,1,>=20mm,35,6,0.1714,0.1492,0.0223,0.4257,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box,any_blk,1,All,50,7,0.14,0.134,0.006,0.5163,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box,any_blk,3,<20mm,15,2,0.1333,0.2718,-0.1385,0.9522,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box,any_blk,3,>=20mm,35,12,0.3429,0.3736,-0.0307,0.7269,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box,any_blk,3,All,50,14,0.28,0.343,-0.063,0.8854,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,major,1,>=20mm,29,3,0.1034,0.0507,0.0528,0.1792,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,major,1,All,44,3,0.0682,0.0485,0.0196,0.3611,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,major,3,<20mm,15,1,0.0667,0.1333,-0.0667,0.8856,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,major,3,>=20mm,29,11,0.3793,0.152,0.2273,0.002,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,major,3,All,44,12,0.2727,0.1456,0.1271,0.019,oracle box (pancreas∪tumor),centered
+short_p0,dot,raw,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box,major_blk,1,>=20mm,30,1,0.0333,0.0475,-0.0142,0.7692,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box,major_blk,1,All,44,1,0.0227,0.0477,-0.025,0.8847,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box,major_blk,3,<20mm,14,0,0.0,0.1446,-0.1446,1.0,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box,major_blk,3,>=20mm,30,5,0.1667,0.1425,0.0242,0.4288,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box,major_blk,3,All,44,5,0.1136,0.1432,-0.0295,0.7779,oracle box (pancreas∪tumor),block
+short_p0,dot,raw,box20,any,1,<20mm,15,1,0.0667,0.0377,0.029,0.4388,oracle box +20 mm,centered
+short_p0,dot,raw,box20,any,1,>=20mm,35,5,0.1429,0.0607,0.0821,0.0567,oracle box +20 mm,centered
+short_p0,dot,raw,box20,any,1,All,50,6,0.12,0.0538,0.0662,0.0491,oracle box +20 mm,centered
+short_p0,dot,raw,box20,any,3,<20mm,15,2,0.1333,0.1106,0.0228,0.5074,oracle box +20 mm,centered
+short_p0,dot,raw,box20,any,3,>=20mm,35,16,0.4571,0.1714,0.2858,0.0,oracle box +20 mm,centered
+short_p0,dot,raw,box20,any,3,All,50,18,0.36,0.1531,0.2069,0.0002,oracle box +20 mm,centered
+short_p0,dot,raw,box20,any_blk,1,<20mm,15,1,0.0667,0.0421,0.0245,0.4788,oracle box +20 mm,block
+short_p0,dot,raw,box20,any_blk,1,>=20mm,35,3,0.0857,0.0717,0.014,0.4658,oracle box +20 mm,block
+short_p0,dot,raw,box20,any_blk,1,All,50,4,0.08,0.0628,0.0172,0.3856,oracle box +20 mm,block
+short_p0,dot,raw,box20,any_blk,3,<20mm,15,1,0.0667,0.1216,-0.0549,0.8644,oracle box +20 mm,block
+short_p0,dot,raw,box20,any_blk,3,>=20mm,35,7,0.2,0.1968,0.0032,0.5548,oracle box +20 mm,block
+short_p0,dot,raw,box20,any_blk,3,All,50,8,0.16,0.1742,-0.0142,0.673,oracle box +20 mm,block
+short_p0,dot,raw,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_p0,dot,raw,box20,major,1,>=20mm,29,1,0.0345,0.021,0.0135,0.4595,oracle box +20 mm,centered
+short_p0,dot,raw,box20,major,1,All,44,1,0.0227,0.0206,0.0021,0.6009,oracle box +20 mm,centered
+short_p0,dot,raw,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+short_p0,dot,raw,box20,major,3,>=20mm,29,9,0.3103,0.0629,0.2474,0.0,oracle box +20 mm,centered
+short_p0,dot,raw,box20,major,3,All,44,9,0.2045,0.0619,0.1426,0.0013,oracle box +20 mm,centered
+short_p0,dot,raw,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+short_p0,dot,raw,box20,major_blk,1,>=20mm,30,1,0.0333,0.0213,0.012,0.4768,oracle box +20 mm,block
+short_p0,dot,raw,box20,major_blk,1,All,44,1,0.0227,0.0208,0.0019,0.6041,oracle box +20 mm,block
+short_p0,dot,raw,box20,major_blk,3,<20mm,14,0,0.0,0.0592,-0.0592,1.0,oracle box +20 mm,block
+short_p0,dot,raw,box20,major_blk,3,>=20mm,30,3,0.1,0.064,0.036,0.3005,oracle box +20 mm,block
+short_p0,dot,raw,box20,major_blk,3,All,44,3,0.0682,0.0624,0.0057,0.5245,oracle box +20 mm,block
+short_p0,dot,raw,whole,any,1,<20mm,15,1,0.0667,0.0038,0.0629,0.0557,whole-volume,centered
+short_p0,dot,raw,whole,any,1,>=20mm,35,4,0.1143,0.0064,0.1079,0.0001,whole-volume,centered
+short_p0,dot,raw,whole,any,1,All,50,5,0.1,0.0056,0.0944,0.0,whole-volume,centered
+short_p0,dot,raw,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+short_p0,dot,raw,whole,any,3,>=20mm,35,13,0.3714,0.0189,0.3525,0.0,whole-volume,centered
+short_p0,dot,raw,whole,any,3,All,50,14,0.28,0.0167,0.2633,0.0,whole-volume,centered
+short_p0,dot,raw,whole,any_blk,1,<20mm,15,0,0.0,0.0044,-0.0044,1.0,whole-volume,block
+short_p0,dot,raw,whole,any_blk,1,>=20mm,35,3,0.0857,0.0068,0.0789,0.0017,whole-volume,block
+short_p0,dot,raw,whole,any_blk,1,All,50,3,0.06,0.0061,0.0539,0.0035,whole-volume,block
+short_p0,dot,raw,whole,any_blk,3,<20mm,15,1,0.0667,0.013,0.0537,0.1787,whole-volume,block
+short_p0,dot,raw,whole,any_blk,3,>=20mm,35,6,0.1714,0.0203,0.1511,0.0001,whole-volume,block
+short_p0,dot,raw,whole,any_blk,3,All,50,7,0.14,0.0181,0.1219,0.0,whole-volume,block
+short_p0,dot,raw,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p0,dot,raw,whole,major,1,>=20mm,29,1,0.0345,0.002,0.0324,0.0575,whole-volume,centered
+short_p0,dot,raw,whole,major,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,centered
+short_p0,dot,raw,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p0,dot,raw,whole,major,3,>=20mm,29,8,0.2759,0.0061,0.2697,0.0,whole-volume,centered
+short_p0,dot,raw,whole,major,3,All,44,8,0.1818,0.0061,0.1757,0.0,whole-volume,centered
+short_p0,dot,raw,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p0,dot,raw,whole,major_blk,1,>=20mm,30,1,0.0333,0.002,0.0313,0.0594,whole-volume,block
+short_p0,dot,raw,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+short_p0,dot,raw,whole,major_blk,3,<20mm,14,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_p0,dot,raw,whole,major_blk,3,>=20mm,30,3,0.1,0.0061,0.0939,0.0008,whole-volume,block
+short_p0,dot,raw,whole,major_blk,3,All,44,3,0.0682,0.0061,0.0621,0.0025,whole-volume,block
+short_p1,cos,diff,box,any,1,<20mm,15,0,0.0,0.0833,-0.0833,1.0,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,any,1,>=20mm,35,4,0.1143,0.1478,-0.0335,0.7934,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,any,1,All,50,4,0.08,0.1285,-0.0485,0.9086,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,any,3,<20mm,15,0,0.0,0.2367,-0.2367,1.0,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,any,3,>=20mm,35,12,0.3429,0.3714,-0.0285,0.7161,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,any,3,All,50,12,0.24,0.331,-0.091,0.955,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,any_blk,1,<20mm,15,3,0.2,0.0987,0.1013,0.1758,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box,any_blk,1,>=20mm,35,6,0.1714,0.1492,0.0223,0.4257,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box,any_blk,1,All,50,9,0.18,0.134,0.046,0.2128,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box,any_blk,3,<20mm,15,4,0.2667,0.2718,-0.0051,0.6233,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box,any_blk,3,>=20mm,35,18,0.5143,0.3736,0.1407,0.0443,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box,any_blk,3,All,50,22,0.44,0.343,0.097,0.0788,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,major,1,>=20mm,29,2,0.069,0.0507,0.0183,0.4368,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,major,1,All,44,2,0.0455,0.0485,-0.0031,0.638,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,major,3,<20mm,15,0,0.0,0.1333,-0.1333,1.0,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,major,3,>=20mm,29,5,0.1724,0.152,0.0204,0.4577,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,major,3,All,44,5,0.1136,0.1456,-0.032,0.7918,oracle box (pancreas∪tumor),centered
+short_p1,cos,diff,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box,major_blk,1,>=20mm,30,1,0.0333,0.0475,-0.0142,0.7692,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box,major_blk,1,All,44,1,0.0227,0.0477,-0.025,0.8847,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box,major_blk,3,<20mm,14,1,0.0714,0.1446,-0.0732,0.8902,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box,major_blk,3,>=20mm,30,6,0.2,0.1425,0.0575,0.2467,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box,major_blk,3,All,44,7,0.1591,0.1432,0.0159,0.4455,oracle box (pancreas∪tumor),block
+short_p1,cos,diff,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+short_p1,cos,diff,box20,any,1,>=20mm,35,4,0.1143,0.0607,0.0535,0.1589,oracle box +20 mm,centered
+short_p1,cos,diff,box20,any,1,All,50,4,0.08,0.0538,0.0262,0.2812,oracle box +20 mm,centered
+short_p1,cos,diff,box20,any,3,<20mm,15,0,0.0,0.1106,-0.1106,1.0,oracle box +20 mm,centered
+short_p1,cos,diff,box20,any,3,>=20mm,35,8,0.2286,0.1714,0.0572,0.2363,oracle box +20 mm,centered
+short_p1,cos,diff,box20,any,3,All,50,8,0.16,0.1531,0.0069,0.5083,oracle box +20 mm,centered
+short_p1,cos,diff,box20,any_blk,1,<20mm,15,1,0.0667,0.0421,0.0245,0.4788,oracle box +20 mm,block
+short_p1,cos,diff,box20,any_blk,1,>=20mm,35,3,0.0857,0.0717,0.014,0.4658,oracle box +20 mm,block
+short_p1,cos,diff,box20,any_blk,1,All,50,4,0.08,0.0628,0.0172,0.3856,oracle box +20 mm,block
+short_p1,cos,diff,box20,any_blk,3,<20mm,15,2,0.1333,0.1216,0.0118,0.5653,oracle box +20 mm,block
+short_p1,cos,diff,box20,any_blk,3,>=20mm,35,14,0.4,0.1968,0.2032,0.0027,oracle box +20 mm,block
+short_p1,cos,diff,box20,any_blk,3,All,50,16,0.32,0.1742,0.1458,0.0059,oracle box +20 mm,block
+short_p1,cos,diff,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_p1,cos,diff,box20,major,1,>=20mm,29,2,0.069,0.021,0.048,0.1231,oracle box +20 mm,centered
+short_p1,cos,diff,box20,major,1,All,44,2,0.0455,0.0206,0.0248,0.2301,oracle box +20 mm,centered
+short_p1,cos,diff,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+short_p1,cos,diff,box20,major,3,>=20mm,29,3,0.1034,0.0629,0.0405,0.2741,oracle box +20 mm,centered
+short_p1,cos,diff,box20,major,3,All,44,3,0.0682,0.0619,0.0063,0.5185,oracle box +20 mm,centered
+short_p1,cos,diff,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+short_p1,cos,diff,box20,major_blk,1,>=20mm,30,1,0.0333,0.0213,0.012,0.4768,oracle box +20 mm,block
+short_p1,cos,diff,box20,major_blk,1,All,44,1,0.0227,0.0208,0.0019,0.6041,oracle box +20 mm,block
+short_p1,cos,diff,box20,major_blk,3,<20mm,14,0,0.0,0.0592,-0.0592,1.0,oracle box +20 mm,block
+short_p1,cos,diff,box20,major_blk,3,>=20mm,30,5,0.1667,0.064,0.1027,0.0392,oracle box +20 mm,block
+short_p1,cos,diff,box20,major_blk,3,All,44,5,0.1136,0.0624,0.0512,0.1372,oracle box +20 mm,block
+short_p1,cos,diff,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+short_p1,cos,diff,whole,any,1,>=20mm,35,3,0.0857,0.0064,0.0794,0.0014,whole-volume,centered
+short_p1,cos,diff,whole,any,1,All,50,3,0.06,0.0056,0.0544,0.0028,whole-volume,centered
+short_p1,cos,diff,whole,any,3,<20mm,15,0,0.0,0.0114,-0.0114,1.0,whole-volume,centered
+short_p1,cos,diff,whole,any,3,>=20mm,35,6,0.1714,0.0189,0.1525,0.0,whole-volume,centered
+short_p1,cos,diff,whole,any,3,All,50,6,0.12,0.0167,0.1033,0.0002,whole-volume,centered
+short_p1,cos,diff,whole,any_blk,1,<20mm,15,1,0.0667,0.0044,0.0623,0.0634,whole-volume,block
+short_p1,cos,diff,whole,any_blk,1,>=20mm,35,3,0.0857,0.0068,0.0789,0.0017,whole-volume,block
+short_p1,cos,diff,whole,any_blk,1,All,50,4,0.08,0.0061,0.0739,0.0002,whole-volume,block
+short_p1,cos,diff,whole,any_blk,3,<20mm,15,1,0.0667,0.013,0.0537,0.1787,whole-volume,block
+short_p1,cos,diff,whole,any_blk,3,>=20mm,35,10,0.2857,0.0203,0.2654,0.0,whole-volume,block
+short_p1,cos,diff,whole,any_blk,3,All,50,11,0.22,0.0181,0.2019,0.0,whole-volume,block
+short_p1,cos,diff,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p1,cos,diff,whole,major,1,>=20mm,29,1,0.0345,0.002,0.0324,0.0575,whole-volume,centered
+short_p1,cos,diff,whole,major,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,centered
+short_p1,cos,diff,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p1,cos,diff,whole,major,3,>=20mm,29,3,0.1034,0.0061,0.0973,0.0007,whole-volume,centered
+short_p1,cos,diff,whole,major,3,All,44,3,0.0682,0.0061,0.0621,0.0025,whole-volume,centered
+short_p1,cos,diff,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p1,cos,diff,whole,major_blk,1,>=20mm,30,1,0.0333,0.002,0.0313,0.0594,whole-volume,block
+short_p1,cos,diff,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+short_p1,cos,diff,whole,major_blk,3,<20mm,14,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_p1,cos,diff,whole,major_blk,3,>=20mm,30,3,0.1,0.0061,0.0939,0.0008,whole-volume,block
+short_p1,cos,diff,whole,major_blk,3,All,44,3,0.0682,0.0061,0.0621,0.0025,whole-volume,block
+short_p1,cos,raw,box,any,1,<20mm,15,1,0.0667,0.0833,-0.0167,0.7323,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,any,1,>=20mm,35,4,0.1143,0.1478,-0.0335,0.7934,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,any,1,All,50,5,0.1,0.1285,-0.0285,0.7979,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,any,3,<20mm,15,3,0.2,0.2367,-0.0367,0.7332,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,any,3,>=20mm,35,11,0.3143,0.3714,-0.0571,0.8334,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,any,3,All,50,14,0.28,0.331,-0.051,0.8423,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,any_blk,1,<20mm,15,3,0.2,0.0987,0.1013,0.1758,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box,any_blk,1,>=20mm,35,7,0.2,0.1492,0.0508,0.2532,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box,any_blk,1,All,50,10,0.2,0.134,0.066,0.1158,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box,any_blk,3,<20mm,15,5,0.3333,0.2718,0.0615,0.3839,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box,any_blk,3,>=20mm,35,16,0.4571,0.3736,0.0836,0.1727,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box,any_blk,3,All,50,21,0.42,0.343,0.077,0.1368,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,major,1,>=20mm,29,2,0.069,0.0507,0.0183,0.4368,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,major,1,All,44,2,0.0455,0.0485,-0.0031,0.638,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,major,3,<20mm,15,0,0.0,0.1333,-0.1333,1.0,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,major,3,>=20mm,29,5,0.1724,0.152,0.0204,0.4577,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,major,3,All,44,5,0.1136,0.1456,-0.032,0.7918,oracle box (pancreas∪tumor),centered
+short_p1,cos,raw,box,major_blk,1,<20mm,14,1,0.0714,0.0482,0.0232,0.5003,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box,major_blk,1,>=20mm,30,0,0.0,0.0475,-0.0475,1.0,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box,major_blk,1,All,44,1,0.0227,0.0477,-0.025,0.8847,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box,major_blk,3,<20mm,14,4,0.2857,0.1446,0.1411,0.1305,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box,major_blk,3,>=20mm,30,7,0.2333,0.1425,0.0909,0.1216,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box,major_blk,3,All,44,11,0.25,0.1432,0.1068,0.0403,oracle box (pancreas∪tumor),block
+short_p1,cos,raw,box20,any,1,<20mm,15,1,0.0667,0.0377,0.029,0.4388,oracle box +20 mm,centered
+short_p1,cos,raw,box20,any,1,>=20mm,35,2,0.0571,0.0607,-0.0036,0.6391,oracle box +20 mm,centered
+short_p1,cos,raw,box20,any,1,All,50,3,0.06,0.0538,0.0062,0.5106,oracle box +20 mm,centered
+short_p1,cos,raw,box20,any,3,<20mm,15,2,0.1333,0.1106,0.0228,0.5074,oracle box +20 mm,centered
+short_p1,cos,raw,box20,any,3,>=20mm,35,6,0.1714,0.1714,0.0,0.574,oracle box +20 mm,centered
+short_p1,cos,raw,box20,any,3,All,50,8,0.16,0.1531,0.0069,0.5083,oracle box +20 mm,centered
+short_p1,cos,raw,box20,any_blk,1,<20mm,15,2,0.1333,0.0421,0.0912,0.1283,oracle box +20 mm,block
+short_p1,cos,raw,box20,any_blk,1,>=20mm,35,4,0.1143,0.0717,0.0426,0.2375,oracle box +20 mm,block
+short_p1,cos,raw,box20,any_blk,1,All,50,6,0.12,0.0628,0.0572,0.0879,oracle box +20 mm,block
+short_p1,cos,raw,box20,any_blk,3,<20mm,15,3,0.2,0.1216,0.0784,0.2693,oracle box +20 mm,block
+short_p1,cos,raw,box20,any_blk,3,>=20mm,35,11,0.3143,0.1968,0.1175,0.0566,oracle box +20 mm,block
+short_p1,cos,raw,box20,any_blk,3,All,50,14,0.28,0.1742,0.1058,0.0346,oracle box +20 mm,block
+short_p1,cos,raw,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_p1,cos,raw,box20,major,1,>=20mm,29,1,0.0345,0.021,0.0135,0.4595,oracle box +20 mm,centered
+short_p1,cos,raw,box20,major,1,All,44,1,0.0227,0.0206,0.0021,0.6009,oracle box +20 mm,centered
+short_p1,cos,raw,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+short_p1,cos,raw,box20,major,3,>=20mm,29,2,0.069,0.0629,0.006,0.5531,oracle box +20 mm,centered
+short_p1,cos,raw,box20,major,3,All,44,2,0.0455,0.0619,-0.0165,0.7663,oracle box +20 mm,centered
+short_p1,cos,raw,box20,major_blk,1,<20mm,14,1,0.0714,0.0197,0.0517,0.2434,oracle box +20 mm,block
+short_p1,cos,raw,box20,major_blk,1,>=20mm,30,0,0.0,0.0213,-0.0213,1.0,oracle box +20 mm,block
+short_p1,cos,raw,box20,major_blk,1,All,44,1,0.0227,0.0208,0.0019,0.6041,oracle box +20 mm,block
+short_p1,cos,raw,box20,major_blk,3,<20mm,14,2,0.1429,0.0592,0.0837,0.1991,oracle box +20 mm,block
+short_p1,cos,raw,box20,major_blk,3,>=20mm,30,2,0.0667,0.064,0.0027,0.5815,oracle box +20 mm,block
+short_p1,cos,raw,box20,major_blk,3,All,44,4,0.0909,0.0624,0.0285,0.2942,oracle box +20 mm,block
+short_p1,cos,raw,whole,any,1,<20mm,15,1,0.0667,0.0038,0.0629,0.0557,whole-volume,centered
+short_p1,cos,raw,whole,any,1,>=20mm,35,1,0.0286,0.0064,0.0222,0.2002,whole-volume,centered
+short_p1,cos,raw,whole,any,1,All,50,2,0.04,0.0056,0.0344,0.0319,whole-volume,centered
+short_p1,cos,raw,whole,any,3,<20mm,15,2,0.1333,0.0114,0.1219,0.0123,whole-volume,centered
+short_p1,cos,raw,whole,any,3,>=20mm,35,4,0.1143,0.0189,0.0953,0.0041,whole-volume,centered
+short_p1,cos,raw,whole,any,3,All,50,6,0.12,0.0167,0.1033,0.0002,whole-volume,centered
+short_p1,cos,raw,whole,any_blk,1,<20mm,15,1,0.0667,0.0044,0.0623,0.0634,whole-volume,block
+short_p1,cos,raw,whole,any_blk,1,>=20mm,35,2,0.0571,0.0068,0.0503,0.0236,whole-volume,block
+short_p1,cos,raw,whole,any_blk,1,All,50,3,0.06,0.0061,0.0539,0.0035,whole-volume,block
+short_p1,cos,raw,whole,any_blk,3,<20mm,15,2,0.1333,0.013,0.1203,0.0156,whole-volume,block
+short_p1,cos,raw,whole,any_blk,3,>=20mm,35,5,0.1429,0.0203,0.1226,0.0006,whole-volume,block
+short_p1,cos,raw,whole,any_blk,3,All,50,7,0.14,0.0181,0.1219,0.0,whole-volume,block
+short_p1,cos,raw,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p1,cos,raw,whole,major,1,>=20mm,29,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p1,cos,raw,whole,major,1,All,44,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p1,cos,raw,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p1,cos,raw,whole,major,3,>=20mm,29,1,0.0345,0.0061,0.0284,0.1631,whole-volume,centered
+short_p1,cos,raw,whole,major,3,All,44,1,0.0227,0.0061,0.0166,0.2368,whole-volume,centered
+short_p1,cos,raw,whole,major_blk,1,<20mm,14,1,0.0714,0.002,0.0694,0.0282,whole-volume,block
+short_p1,cos,raw,whole,major_blk,1,>=20mm,30,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p1,cos,raw,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+short_p1,cos,raw,whole,major_blk,3,<20mm,14,1,0.0714,0.0061,0.0653,0.0824,whole-volume,block
+short_p1,cos,raw,whole,major_blk,3,>=20mm,30,2,0.0667,0.0061,0.0605,0.0146,whole-volume,block
+short_p1,cos,raw,whole,major_blk,3,All,44,3,0.0682,0.0061,0.0621,0.0025,whole-volume,block
+short_p1,dot,diff,box,any,1,<20mm,15,0,0.0,0.0833,-0.0833,1.0,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,any,1,>=20mm,35,5,0.1429,0.1478,-0.0049,0.6135,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,any,1,All,50,5,0.1,0.1285,-0.0285,0.7979,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,any,3,<20mm,15,2,0.1333,0.2367,-0.1033,0.9081,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,any,3,>=20mm,35,17,0.4857,0.3714,0.1143,0.0887,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,any,3,All,50,19,0.38,0.331,0.049,0.2576,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,any_blk,1,<20mm,15,3,0.2,0.0987,0.1013,0.1758,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box,any_blk,1,>=20mm,35,10,0.2857,0.1492,0.1365,0.0226,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box,any_blk,1,All,50,13,0.26,0.134,0.126,0.0097,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box,any_blk,3,<20mm,15,5,0.3333,0.2718,0.0615,0.3839,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box,any_blk,3,>=20mm,35,16,0.4571,0.3736,0.0836,0.1727,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box,any_blk,3,All,50,21,0.42,0.343,0.077,0.1368,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,major,1,>=20mm,29,3,0.1034,0.0507,0.0528,0.1792,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,major,1,All,44,3,0.0682,0.0485,0.0196,0.3611,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,major,3,<20mm,15,1,0.0667,0.1333,-0.0667,0.8856,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,major,3,>=20mm,29,7,0.2414,0.152,0.0894,0.1365,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,major,3,All,44,8,0.1818,0.1456,0.0362,0.3048,oracle box (pancreas∪tumor),centered
+short_p1,dot,diff,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box,major_blk,1,>=20mm,30,2,0.0667,0.0475,0.0192,0.4208,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box,major_blk,1,All,44,2,0.0455,0.0477,-0.0023,0.6283,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box,major_blk,3,<20mm,14,2,0.1429,0.1446,-0.0018,0.6246,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box,major_blk,3,>=20mm,30,7,0.2333,0.1425,0.0909,0.1216,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box,major_blk,3,All,44,9,0.2045,0.1432,0.0614,0.1668,oracle box (pancreas∪tumor),block
+short_p1,dot,diff,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+short_p1,dot,diff,box20,any,1,>=20mm,35,3,0.0857,0.0607,0.025,0.3586,oracle box +20 mm,centered
+short_p1,dot,diff,box20,any,1,All,50,3,0.06,0.0538,0.0062,0.5106,oracle box +20 mm,centered
+short_p1,dot,diff,box20,any,3,<20mm,15,1,0.0667,0.1106,-0.0439,0.83,oracle box +20 mm,centered
+short_p1,dot,diff,box20,any,3,>=20mm,35,12,0.3429,0.1714,0.1715,0.0087,oracle box +20 mm,centered
+short_p1,dot,diff,box20,any,3,All,50,13,0.26,0.1531,0.1069,0.0308,oracle box +20 mm,centered
+short_p1,dot,diff,box20,any_blk,1,<20mm,15,1,0.0667,0.0421,0.0245,0.4788,oracle box +20 mm,block
+short_p1,dot,diff,box20,any_blk,1,>=20mm,35,7,0.2,0.0717,0.1283,0.0093,oracle box +20 mm,block
+short_p1,dot,diff,box20,any_blk,1,All,50,8,0.16,0.0628,0.0972,0.0105,oracle box +20 mm,block
+short_p1,dot,diff,box20,any_blk,3,<20mm,15,3,0.2,0.1216,0.0784,0.2693,oracle box +20 mm,block
+short_p1,dot,diff,box20,any_blk,3,>=20mm,35,11,0.3143,0.1968,0.1175,0.0566,oracle box +20 mm,block
+short_p1,dot,diff,box20,any_blk,3,All,50,14,0.28,0.1742,0.1058,0.0346,oracle box +20 mm,block
+short_p1,dot,diff,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_p1,dot,diff,box20,major,1,>=20mm,29,1,0.0345,0.021,0.0135,0.4595,oracle box +20 mm,centered
+short_p1,dot,diff,box20,major,1,All,44,1,0.0227,0.0206,0.0021,0.6009,oracle box +20 mm,centered
+short_p1,dot,diff,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+short_p1,dot,diff,box20,major,3,>=20mm,29,5,0.1724,0.0629,0.1095,0.0325,oracle box +20 mm,centered
+short_p1,dot,diff,box20,major,3,All,44,5,0.1136,0.0619,0.0517,0.134,oracle box +20 mm,centered
+short_p1,dot,diff,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+short_p1,dot,diff,box20,major_blk,1,>=20mm,30,2,0.0667,0.0213,0.0453,0.1337,oracle box +20 mm,block
+short_p1,dot,diff,box20,major_blk,1,All,44,2,0.0455,0.0208,0.0246,0.233,oracle box +20 mm,block
+short_p1,dot,diff,box20,major_blk,3,<20mm,14,0,0.0,0.0592,-0.0592,1.0,oracle box +20 mm,block
+short_p1,dot,diff,box20,major_blk,3,>=20mm,30,6,0.2,0.064,0.136,0.0104,oracle box +20 mm,block
+short_p1,dot,diff,box20,major_blk,3,All,44,6,0.1364,0.0624,0.0739,0.0539,oracle box +20 mm,block
+short_p1,dot,diff,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+short_p1,dot,diff,whole,any,1,>=20mm,35,2,0.0571,0.0064,0.0508,0.0208,whole-volume,centered
+short_p1,dot,diff,whole,any,1,All,50,2,0.04,0.0056,0.0344,0.0319,whole-volume,centered
+short_p1,dot,diff,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+short_p1,dot,diff,whole,any,3,>=20mm,35,10,0.2857,0.0189,0.2668,0.0,whole-volume,centered
+short_p1,dot,diff,whole,any,3,All,50,11,0.22,0.0167,0.2033,0.0,whole-volume,centered
+short_p1,dot,diff,whole,any_blk,1,<20mm,15,1,0.0667,0.0044,0.0623,0.0634,whole-volume,block
+short_p1,dot,diff,whole,any_blk,1,>=20mm,35,6,0.1714,0.0068,0.1646,0.0,whole-volume,block
+short_p1,dot,diff,whole,any_blk,1,All,50,7,0.14,0.0061,0.1339,0.0,whole-volume,block
+short_p1,dot,diff,whole,any_blk,3,<20mm,15,2,0.1333,0.013,0.1203,0.0156,whole-volume,block
+short_p1,dot,diff,whole,any_blk,3,>=20mm,35,10,0.2857,0.0203,0.2654,0.0,whole-volume,block
+short_p1,dot,diff,whole,any_blk,3,All,50,12,0.24,0.0181,0.2219,0.0,whole-volume,block
+short_p1,dot,diff,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p1,dot,diff,whole,major,1,>=20mm,29,1,0.0345,0.002,0.0324,0.0575,whole-volume,centered
+short_p1,dot,diff,whole,major,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,centered
+short_p1,dot,diff,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p1,dot,diff,whole,major,3,>=20mm,29,4,0.1379,0.0061,0.1318,0.0,whole-volume,centered
+short_p1,dot,diff,whole,major,3,All,44,4,0.0909,0.0061,0.0848,0.0002,whole-volume,centered
+short_p1,dot,diff,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p1,dot,diff,whole,major_blk,1,>=20mm,30,1,0.0333,0.002,0.0313,0.0594,whole-volume,block
+short_p1,dot,diff,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+short_p1,dot,diff,whole,major_blk,3,<20mm,14,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_p1,dot,diff,whole,major_blk,3,>=20mm,30,6,0.2,0.0061,0.1939,0.0,whole-volume,block
+short_p1,dot,diff,whole,major_blk,3,All,44,6,0.1364,0.0061,0.1302,0.0,whole-volume,block
+short_p1,dot,raw,box,any,1,<20mm,15,0,0.0,0.0833,-0.0833,1.0,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,any,1,>=20mm,35,8,0.2286,0.1478,0.0808,0.1251,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,any,1,All,50,8,0.16,0.1285,0.0315,0.3046,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,any,3,<20mm,15,2,0.1333,0.2367,-0.1033,0.9081,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,any,3,>=20mm,35,17,0.4857,0.3714,0.1143,0.0887,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,any,3,All,50,19,0.38,0.331,0.049,0.2576,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,any_blk,1,<20mm,15,2,0.1333,0.0987,0.0346,0.4465,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box,any_blk,1,>=20mm,35,6,0.1714,0.1492,0.0223,0.4257,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box,any_blk,1,All,50,8,0.16,0.134,0.026,0.35,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box,any_blk,3,<20mm,15,2,0.1333,0.2718,-0.1385,0.9522,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box,any_blk,3,>=20mm,35,16,0.4571,0.3736,0.0836,0.1727,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box,any_blk,3,All,50,18,0.36,0.343,0.017,0.4494,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,major,1,>=20mm,29,3,0.1034,0.0507,0.0528,0.1792,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,major,1,All,44,3,0.0682,0.0485,0.0196,0.3611,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,major,3,<20mm,15,0,0.0,0.1333,-0.1333,1.0,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,major,3,>=20mm,29,10,0.3448,0.152,0.1928,0.0071,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,major,3,All,44,10,0.2273,0.1456,0.0816,0.0945,oracle box (pancreas∪tumor),centered
+short_p1,dot,raw,box,major_blk,1,<20mm,14,1,0.0714,0.0482,0.0232,0.5003,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box,major_blk,1,>=20mm,30,1,0.0333,0.0475,-0.0142,0.7692,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box,major_blk,1,All,44,2,0.0455,0.0477,-0.0023,0.6283,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box,major_blk,3,<20mm,14,2,0.1429,0.1446,-0.0018,0.6246,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box,major_blk,3,>=20mm,30,9,0.3,0.1425,0.1575,0.0188,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box,major_blk,3,All,44,11,0.25,0.1432,0.1068,0.0403,oracle box (pancreas∪tumor),block
+short_p1,dot,raw,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+short_p1,dot,raw,box20,any,1,>=20mm,35,4,0.1143,0.0607,0.0535,0.1589,oracle box +20 mm,centered
+short_p1,dot,raw,box20,any,1,All,50,4,0.08,0.0538,0.0262,0.2812,oracle box +20 mm,centered
+short_p1,dot,raw,box20,any,3,<20mm,15,1,0.0667,0.1106,-0.0439,0.83,oracle box +20 mm,centered
+short_p1,dot,raw,box20,any,3,>=20mm,35,12,0.3429,0.1714,0.1715,0.0087,oracle box +20 mm,centered
+short_p1,dot,raw,box20,any,3,All,50,13,0.26,0.1531,0.1069,0.0308,oracle box +20 mm,centered
+short_p1,dot,raw,box20,any_blk,1,<20mm,15,1,0.0667,0.0421,0.0245,0.4788,oracle box +20 mm,block
+short_p1,dot,raw,box20,any_blk,1,>=20mm,35,5,0.1429,0.0717,0.0712,0.098,oracle box +20 mm,block
+short_p1,dot,raw,box20,any_blk,1,All,50,6,0.12,0.0628,0.0572,0.0879,oracle box +20 mm,block
+short_p1,dot,raw,box20,any_blk,3,<20mm,15,1,0.0667,0.1216,-0.0549,0.8644,oracle box +20 mm,block
+short_p1,dot,raw,box20,any_blk,3,>=20mm,35,12,0.3429,0.1968,0.1461,0.0232,oracle box +20 mm,block
+short_p1,dot,raw,box20,any_blk,3,All,50,13,0.26,0.1742,0.0858,0.0723,oracle box +20 mm,block
+short_p1,dot,raw,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_p1,dot,raw,box20,major,1,>=20mm,29,1,0.0345,0.021,0.0135,0.4595,oracle box +20 mm,centered
+short_p1,dot,raw,box20,major,1,All,44,1,0.0227,0.0206,0.0021,0.6009,oracle box +20 mm,centered
+short_p1,dot,raw,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+short_p1,dot,raw,box20,major,3,>=20mm,29,6,0.2069,0.0629,0.144,0.0082,oracle box +20 mm,centered
+short_p1,dot,raw,box20,major,3,All,44,6,0.1364,0.0619,0.0744,0.0523,oracle box +20 mm,centered
+short_p1,dot,raw,box20,major_blk,1,<20mm,14,1,0.0714,0.0197,0.0517,0.2434,oracle box +20 mm,block
+short_p1,dot,raw,box20,major_blk,1,>=20mm,30,1,0.0333,0.0213,0.012,0.4768,oracle box +20 mm,block
+short_p1,dot,raw,box20,major_blk,1,All,44,2,0.0455,0.0208,0.0246,0.233,oracle box +20 mm,block
+short_p1,dot,raw,box20,major_blk,3,<20mm,14,1,0.0714,0.0592,0.0123,0.5749,oracle box +20 mm,block
+short_p1,dot,raw,box20,major_blk,3,>=20mm,30,5,0.1667,0.064,0.1027,0.0392,oracle box +20 mm,block
+short_p1,dot,raw,box20,major_blk,3,All,44,6,0.1364,0.0624,0.0739,0.0539,oracle box +20 mm,block
+short_p1,dot,raw,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+short_p1,dot,raw,whole,any,1,>=20mm,35,4,0.1143,0.0064,0.1079,0.0001,whole-volume,centered
+short_p1,dot,raw,whole,any,1,All,50,4,0.08,0.0056,0.0744,0.0002,whole-volume,centered
+short_p1,dot,raw,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+short_p1,dot,raw,whole,any,3,>=20mm,35,9,0.2571,0.0189,0.2382,0.0,whole-volume,centered
+short_p1,dot,raw,whole,any,3,All,50,10,0.2,0.0167,0.1833,0.0,whole-volume,centered
+short_p1,dot,raw,whole,any_blk,1,<20mm,15,1,0.0667,0.0044,0.0623,0.0634,whole-volume,block
+short_p1,dot,raw,whole,any_blk,1,>=20mm,35,3,0.0857,0.0068,0.0789,0.0017,whole-volume,block
+short_p1,dot,raw,whole,any_blk,1,All,50,4,0.08,0.0061,0.0739,0.0002,whole-volume,block
+short_p1,dot,raw,whole,any_blk,3,<20mm,15,1,0.0667,0.013,0.0537,0.1787,whole-volume,block
+short_p1,dot,raw,whole,any_blk,3,>=20mm,35,9,0.2571,0.0203,0.2368,0.0,whole-volume,block
+short_p1,dot,raw,whole,any_blk,3,All,50,10,0.2,0.0181,0.1819,0.0,whole-volume,block
+short_p1,dot,raw,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p1,dot,raw,whole,major,1,>=20mm,29,1,0.0345,0.002,0.0324,0.0575,whole-volume,centered
+short_p1,dot,raw,whole,major,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,centered
+short_p1,dot,raw,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p1,dot,raw,whole,major,3,>=20mm,29,6,0.2069,0.0061,0.2008,0.0,whole-volume,centered
+short_p1,dot,raw,whole,major,3,All,44,6,0.1364,0.0061,0.1302,0.0,whole-volume,centered
+short_p1,dot,raw,whole,major_blk,1,<20mm,14,1,0.0714,0.002,0.0694,0.0282,whole-volume,block
+short_p1,dot,raw,whole,major_blk,1,>=20mm,30,1,0.0333,0.002,0.0313,0.0594,whole-volume,block
+short_p1,dot,raw,whole,major_blk,1,All,44,2,0.0455,0.002,0.0434,0.0037,whole-volume,block
+short_p1,dot,raw,whole,major_blk,3,<20mm,14,1,0.0714,0.0061,0.0653,0.0824,whole-volume,block
+short_p1,dot,raw,whole,major_blk,3,>=20mm,30,5,0.1667,0.0061,0.1605,0.0,whole-volume,block
+short_p1,dot,raw,whole,major_blk,3,All,44,6,0.1364,0.0061,0.1302,0.0,whole-volume,block
+short_p2,cos,diff,box,any,1,<20mm,15,0,0.0,0.0833,-0.0833,1.0,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,any,1,>=20mm,35,1,0.0286,0.1478,-0.1192,0.9972,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,any,1,All,50,1,0.02,0.1285,-0.1085,0.9993,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,any,3,<20mm,15,1,0.0667,0.2367,-0.17,0.9847,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,any,3,>=20mm,35,8,0.2286,0.3714,-0.1428,0.986,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,any,3,All,50,9,0.18,0.331,-0.151,0.9973,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,any_blk,1,<20mm,15,3,0.2,0.0987,0.1013,0.1758,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box,any_blk,1,>=20mm,35,5,0.1429,0.1492,-0.0063,0.6226,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box,any_blk,1,All,50,8,0.16,0.134,0.026,0.35,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box,any_blk,3,<20mm,15,6,0.4,0.2718,0.1282,0.1894,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box,any_blk,3,>=20mm,35,16,0.4571,0.3736,0.0836,0.1727,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box,any_blk,3,All,50,22,0.44,0.343,0.097,0.0788,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,major,1,>=20mm,29,0,0.0,0.0507,-0.0507,1.0,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,major,1,All,44,0,0.0,0.0485,-0.0485,1.0,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,major,3,<20mm,15,0,0.0,0.1333,-0.1333,1.0,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,major,3,>=20mm,29,2,0.069,0.152,-0.083,0.9509,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,major,3,All,44,2,0.0455,0.1456,-0.1002,0.9923,oracle box (pancreas∪tumor),centered
+short_p2,cos,diff,box,major_blk,1,<20mm,14,1,0.0714,0.0482,0.0232,0.5003,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box,major_blk,1,>=20mm,30,2,0.0667,0.0475,0.0192,0.4208,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box,major_blk,1,All,44,3,0.0682,0.0477,0.0205,0.351,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box,major_blk,3,<20mm,14,5,0.3571,0.1446,0.2125,0.0391,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box,major_blk,3,>=20mm,30,5,0.1667,0.1425,0.0242,0.4288,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box,major_blk,3,All,44,10,0.2273,0.1432,0.0841,0.0866,oracle box (pancreas∪tumor),block
+short_p2,cos,diff,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+short_p2,cos,diff,box20,any,1,>=20mm,35,1,0.0286,0.0607,-0.0322,0.8912,oracle box +20 mm,centered
+short_p2,cos,diff,box20,any,1,All,50,1,0.02,0.0538,-0.0338,0.9389,oracle box +20 mm,centered
+short_p2,cos,diff,box20,any,3,<20mm,15,1,0.0667,0.1106,-0.0439,0.83,oracle box +20 mm,centered
+short_p2,cos,diff,box20,any,3,>=20mm,35,5,0.1429,0.1714,-0.0285,0.7482,oracle box +20 mm,centered
+short_p2,cos,diff,box20,any,3,All,50,6,0.12,0.1531,-0.0331,0.8058,oracle box +20 mm,centered
+short_p2,cos,diff,box20,any_blk,1,<20mm,15,2,0.1333,0.0421,0.0912,0.1283,oracle box +20 mm,block
+short_p2,cos,diff,box20,any_blk,1,>=20mm,35,3,0.0857,0.0717,0.014,0.4658,oracle box +20 mm,block
+short_p2,cos,diff,box20,any_blk,1,All,50,5,0.1,0.0628,0.0372,0.2005,oracle box +20 mm,block
+short_p2,cos,diff,box20,any_blk,3,<20mm,15,3,0.2,0.1216,0.0784,0.2693,oracle box +20 mm,block
+short_p2,cos,diff,box20,any_blk,3,>=20mm,35,14,0.4,0.1968,0.2032,0.0027,oracle box +20 mm,block
+short_p2,cos,diff,box20,any_blk,3,All,50,17,0.34,0.1742,0.1658,0.0021,oracle box +20 mm,block
+short_p2,cos,diff,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_p2,cos,diff,box20,major,1,>=20mm,29,0,0.0,0.021,-0.021,1.0,oracle box +20 mm,centered
+short_p2,cos,diff,box20,major,1,All,44,0,0.0,0.0206,-0.0206,1.0,oracle box +20 mm,centered
+short_p2,cos,diff,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+short_p2,cos,diff,box20,major,3,>=20mm,29,1,0.0345,0.0629,-0.0284,0.849,oracle box +20 mm,centered
+short_p2,cos,diff,box20,major,3,All,44,1,0.0227,0.0619,-0.0392,0.9404,oracle box +20 mm,centered
+short_p2,cos,diff,box20,major_blk,1,<20mm,14,1,0.0714,0.0197,0.0517,0.2434,oracle box +20 mm,block
+short_p2,cos,diff,box20,major_blk,1,>=20mm,30,2,0.0667,0.0213,0.0453,0.1337,oracle box +20 mm,block
+short_p2,cos,diff,box20,major_blk,1,All,44,3,0.0682,0.0208,0.0474,0.0633,oracle box +20 mm,block
+short_p2,cos,diff,box20,major_blk,3,<20mm,14,3,0.2143,0.0592,0.1551,0.0457,oracle box +20 mm,block
+short_p2,cos,diff,box20,major_blk,3,>=20mm,30,4,0.1333,0.064,0.0693,0.1214,oracle box +20 mm,block
+short_p2,cos,diff,box20,major_blk,3,All,44,7,0.1591,0.0624,0.0966,0.018,oracle box +20 mm,block
+short_p2,cos,diff,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+short_p2,cos,diff,whole,any,1,>=20mm,35,1,0.0286,0.0064,0.0222,0.2002,whole-volume,centered
+short_p2,cos,diff,whole,any,1,All,50,1,0.02,0.0056,0.0144,0.2447,whole-volume,centered
+short_p2,cos,diff,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+short_p2,cos,diff,whole,any,3,>=20mm,35,2,0.0571,0.0189,0.0382,0.1416,whole-volume,centered
+short_p2,cos,diff,whole,any,3,All,50,3,0.06,0.0167,0.0433,0.0505,whole-volume,centered
+short_p2,cos,diff,whole,any_blk,1,<20mm,15,2,0.1333,0.0044,0.129,0.0019,whole-volume,block
+short_p2,cos,diff,whole,any_blk,1,>=20mm,35,2,0.0571,0.0068,0.0503,0.0236,whole-volume,block
+short_p2,cos,diff,whole,any_blk,1,All,50,4,0.08,0.0061,0.0739,0.0002,whole-volume,block
+short_p2,cos,diff,whole,any_blk,3,<20mm,15,3,0.2,0.013,0.187,0.0008,whole-volume,block
+short_p2,cos,diff,whole,any_blk,3,>=20mm,35,7,0.2,0.0203,0.1797,0.0,whole-volume,block
+short_p2,cos,diff,whole,any_blk,3,All,50,10,0.2,0.0181,0.1819,0.0,whole-volume,block
+short_p2,cos,diff,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p2,cos,diff,whole,major,1,>=20mm,29,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p2,cos,diff,whole,major,1,All,44,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p2,cos,diff,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p2,cos,diff,whole,major,3,>=20mm,29,1,0.0345,0.0061,0.0284,0.1631,whole-volume,centered
+short_p2,cos,diff,whole,major,3,All,44,1,0.0227,0.0061,0.0166,0.2368,whole-volume,centered
+short_p2,cos,diff,whole,major_blk,1,<20mm,14,1,0.0714,0.002,0.0694,0.0282,whole-volume,block
+short_p2,cos,diff,whole,major_blk,1,>=20mm,30,1,0.0333,0.002,0.0313,0.0594,whole-volume,block
+short_p2,cos,diff,whole,major_blk,1,All,44,2,0.0455,0.002,0.0434,0.0037,whole-volume,block
+short_p2,cos,diff,whole,major_blk,3,<20mm,14,3,0.2143,0.0061,0.2082,0.0001,whole-volume,block
+short_p2,cos,diff,whole,major_blk,3,>=20mm,30,2,0.0667,0.0061,0.0605,0.0146,whole-volume,block
+short_p2,cos,diff,whole,major_blk,3,All,44,5,0.1136,0.0061,0.1075,0.0,whole-volume,block
+short_p2,cos,raw,box,any,1,<20mm,15,1,0.0667,0.0833,-0.0167,0.7323,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,any,1,>=20mm,35,3,0.0857,0.1478,-0.0621,0.9176,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,any,1,All,50,4,0.08,0.1285,-0.0485,0.9086,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,any,3,<20mm,15,2,0.1333,0.2367,-0.1033,0.9081,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,any,3,>=20mm,35,10,0.2857,0.3714,-0.0857,0.9147,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,any,3,All,50,12,0.24,0.331,-0.091,0.955,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,any_blk,1,<20mm,15,3,0.2,0.0987,0.1013,0.1758,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box,any_blk,1,>=20mm,35,8,0.2286,0.1492,0.0794,0.1305,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box,any_blk,1,All,50,11,0.22,0.134,0.086,0.0565,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box,any_blk,3,<20mm,15,4,0.2667,0.2718,-0.0051,0.6233,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box,any_blk,3,>=20mm,35,15,0.4286,0.3736,0.055,0.2873,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box,any_blk,3,All,50,19,0.38,0.343,0.037,0.3257,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,major,1,>=20mm,29,0,0.0,0.0507,-0.0507,1.0,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,major,1,All,44,0,0.0,0.0485,-0.0485,1.0,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,major,3,<20mm,15,0,0.0,0.1333,-0.1333,1.0,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,major,3,>=20mm,29,2,0.069,0.152,-0.083,0.9509,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,major,3,All,44,2,0.0455,0.1456,-0.1002,0.9923,oracle box (pancreas∪tumor),centered
+short_p2,cos,raw,box,major_blk,1,<20mm,14,1,0.0714,0.0482,0.0232,0.5003,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box,major_blk,1,>=20mm,30,3,0.1,0.0475,0.0525,0.1683,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box,major_blk,1,All,44,4,0.0909,0.0477,0.0432,0.1563,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box,major_blk,3,<20mm,14,3,0.2143,0.1446,0.0696,0.3297,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box,major_blk,3,>=20mm,30,6,0.2,0.1425,0.0575,0.2467,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box,major_blk,3,All,44,9,0.2045,0.1432,0.0614,0.1668,oracle box (pancreas∪tumor),block
+short_p2,cos,raw,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+short_p2,cos,raw,box20,any,1,>=20mm,35,2,0.0571,0.0607,-0.0036,0.6391,oracle box +20 mm,centered
+short_p2,cos,raw,box20,any,1,All,50,2,0.04,0.0538,-0.0138,0.7614,oracle box +20 mm,centered
+short_p2,cos,raw,box20,any,3,<20mm,15,1,0.0667,0.1106,-0.0439,0.83,oracle box +20 mm,centered
+short_p2,cos,raw,box20,any,3,>=20mm,35,7,0.2,0.1714,0.0286,0.3919,oracle box +20 mm,centered
+short_p2,cos,raw,box20,any,3,All,50,8,0.16,0.1531,0.0069,0.5083,oracle box +20 mm,centered
+short_p2,cos,raw,box20,any_blk,1,<20mm,15,2,0.1333,0.0421,0.0912,0.1283,oracle box +20 mm,block
+short_p2,cos,raw,box20,any_blk,1,>=20mm,35,5,0.1429,0.0717,0.0712,0.098,oracle box +20 mm,block
+short_p2,cos,raw,box20,any_blk,1,All,50,7,0.14,0.0628,0.0772,0.0328,oracle box +20 mm,block
+short_p2,cos,raw,box20,any_blk,3,<20mm,15,3,0.2,0.1216,0.0784,0.2693,oracle box +20 mm,block
+short_p2,cos,raw,box20,any_blk,3,>=20mm,35,5,0.1429,0.1968,-0.0539,0.861,oracle box +20 mm,block
+short_p2,cos,raw,box20,any_blk,3,All,50,8,0.16,0.1742,-0.0142,0.673,oracle box +20 mm,block
+short_p2,cos,raw,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_p2,cos,raw,box20,major,1,>=20mm,29,0,0.0,0.021,-0.021,1.0,oracle box +20 mm,centered
+short_p2,cos,raw,box20,major,1,All,44,0,0.0,0.0206,-0.0206,1.0,oracle box +20 mm,centered
+short_p2,cos,raw,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+short_p2,cos,raw,box20,major,3,>=20mm,29,1,0.0345,0.0629,-0.0284,0.849,oracle box +20 mm,centered
+short_p2,cos,raw,box20,major,3,All,44,1,0.0227,0.0619,-0.0392,0.9404,oracle box +20 mm,centered
+short_p2,cos,raw,box20,major_blk,1,<20mm,14,1,0.0714,0.0197,0.0517,0.2434,oracle box +20 mm,block
+short_p2,cos,raw,box20,major_blk,1,>=20mm,30,1,0.0333,0.0213,0.012,0.4768,oracle box +20 mm,block
+short_p2,cos,raw,box20,major_blk,1,All,44,2,0.0455,0.0208,0.0246,0.233,oracle box +20 mm,block
+short_p2,cos,raw,box20,major_blk,3,<20mm,14,2,0.1429,0.0592,0.0837,0.1991,oracle box +20 mm,block
+short_p2,cos,raw,box20,major_blk,3,>=20mm,30,2,0.0667,0.064,0.0027,0.5815,oracle box +20 mm,block
+short_p2,cos,raw,box20,major_blk,3,All,44,4,0.0909,0.0624,0.0285,0.2942,oracle box +20 mm,block
+short_p2,cos,raw,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+short_p2,cos,raw,whole,any,1,>=20mm,35,0,0.0,0.0064,-0.0064,1.0,whole-volume,centered
+short_p2,cos,raw,whole,any,1,All,50,0,0.0,0.0056,-0.0056,1.0,whole-volume,centered
+short_p2,cos,raw,whole,any,3,<20mm,15,0,0.0,0.0114,-0.0114,1.0,whole-volume,centered
+short_p2,cos,raw,whole,any,3,>=20mm,35,0,0.0,0.0189,-0.0189,1.0,whole-volume,centered
+short_p2,cos,raw,whole,any,3,All,50,0,0.0,0.0167,-0.0167,1.0,whole-volume,centered
+short_p2,cos,raw,whole,any_blk,1,<20mm,15,1,0.0667,0.0044,0.0623,0.0634,whole-volume,block
+short_p2,cos,raw,whole,any_blk,1,>=20mm,35,2,0.0571,0.0068,0.0503,0.0236,whole-volume,block
+short_p2,cos,raw,whole,any_blk,1,All,50,3,0.06,0.0061,0.0539,0.0035,whole-volume,block
+short_p2,cos,raw,whole,any_blk,3,<20mm,15,1,0.0667,0.013,0.0537,0.1787,whole-volume,block
+short_p2,cos,raw,whole,any_blk,3,>=20mm,35,3,0.0857,0.0203,0.0654,0.033,whole-volume,block
+short_p2,cos,raw,whole,any_blk,3,All,50,4,0.08,0.0181,0.0619,0.0123,whole-volume,block
+short_p2,cos,raw,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p2,cos,raw,whole,major,1,>=20mm,29,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p2,cos,raw,whole,major,1,All,44,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p2,cos,raw,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p2,cos,raw,whole,major,3,>=20mm,29,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p2,cos,raw,whole,major,3,All,44,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p2,cos,raw,whole,major_blk,1,<20mm,14,1,0.0714,0.002,0.0694,0.0282,whole-volume,block
+short_p2,cos,raw,whole,major_blk,1,>=20mm,30,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p2,cos,raw,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+short_p2,cos,raw,whole,major_blk,3,<20mm,14,1,0.0714,0.0061,0.0653,0.0824,whole-volume,block
+short_p2,cos,raw,whole,major_blk,3,>=20mm,30,0,0.0,0.0061,-0.0061,1.0,whole-volume,block
+short_p2,cos,raw,whole,major_blk,3,All,44,1,0.0227,0.0061,0.0166,0.2368,whole-volume,block
+short_p2,dot,diff,box,any,1,<20mm,15,0,0.0,0.0833,-0.0833,1.0,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,any,1,>=20mm,35,4,0.1143,0.1478,-0.0335,0.7934,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,any,1,All,50,4,0.08,0.1285,-0.0485,0.9086,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,any,3,<20mm,15,1,0.0667,0.2367,-0.17,0.9847,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,any,3,>=20mm,35,14,0.4,0.3714,0.0286,0.4182,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,any,3,All,50,15,0.3,0.331,-0.031,0.7471,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,any_blk,1,<20mm,15,2,0.1333,0.0987,0.0346,0.4465,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box,any_blk,1,>=20mm,35,11,0.3143,0.1492,0.1651,0.0076,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box,any_blk,1,All,50,13,0.26,0.134,0.126,0.0097,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box,any_blk,3,<20mm,15,7,0.4667,0.2718,0.1949,0.0738,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box,any_blk,3,>=20mm,35,16,0.4571,0.3736,0.0836,0.1727,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box,any_blk,3,All,50,23,0.46,0.343,0.117,0.0418,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,major,1,>=20mm,29,1,0.0345,0.0507,-0.0162,0.7804,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,major,1,All,44,1,0.0227,0.0485,-0.0258,0.8892,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,major,3,<20mm,15,1,0.0667,0.1333,-0.0667,0.8856,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,major,3,>=20mm,29,4,0.1379,0.152,-0.0141,0.6665,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,major,3,All,44,5,0.1136,0.1456,-0.032,0.7918,oracle box (pancreas∪tumor),centered
+short_p2,dot,diff,box,major_blk,1,<20mm,14,0,0.0,0.0482,-0.0482,1.0,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box,major_blk,1,>=20mm,30,2,0.0667,0.0475,0.0192,0.4208,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box,major_blk,1,All,44,2,0.0455,0.0477,-0.0023,0.6283,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box,major_blk,3,<20mm,14,4,0.2857,0.1446,0.1411,0.1305,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box,major_blk,3,>=20mm,30,6,0.2,0.1425,0.0575,0.2467,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box,major_blk,3,All,44,10,0.2273,0.1432,0.0841,0.0866,oracle box (pancreas∪tumor),block
+short_p2,dot,diff,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+short_p2,dot,diff,box20,any,1,>=20mm,35,4,0.1143,0.0607,0.0535,0.1589,oracle box +20 mm,centered
+short_p2,dot,diff,box20,any,1,All,50,4,0.08,0.0538,0.0262,0.2812,oracle box +20 mm,centered
+short_p2,dot,diff,box20,any,3,<20mm,15,1,0.0667,0.1106,-0.0439,0.83,oracle box +20 mm,centered
+short_p2,dot,diff,box20,any,3,>=20mm,35,8,0.2286,0.1714,0.0572,0.2363,oracle box +20 mm,centered
+short_p2,dot,diff,box20,any,3,All,50,9,0.18,0.1531,0.0269,0.3529,oracle box +20 mm,centered
+short_p2,dot,diff,box20,any_blk,1,<20mm,15,2,0.1333,0.0421,0.0912,0.1283,oracle box +20 mm,block
+short_p2,dot,diff,box20,any_blk,1,>=20mm,35,7,0.2,0.0717,0.1283,0.0093,oracle box +20 mm,block
+short_p2,dot,diff,box20,any_blk,1,All,50,9,0.18,0.0628,0.1172,0.0029,oracle box +20 mm,block
+short_p2,dot,diff,box20,any_blk,3,<20mm,15,5,0.3333,0.1216,0.2118,0.0246,oracle box +20 mm,block
+short_p2,dot,diff,box20,any_blk,3,>=20mm,35,13,0.3714,0.1968,0.1747,0.0084,oracle box +20 mm,block
+short_p2,dot,diff,box20,any_blk,3,All,50,18,0.36,0.1742,0.1858,0.0007,oracle box +20 mm,block
+short_p2,dot,diff,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_p2,dot,diff,box20,major,1,>=20mm,29,1,0.0345,0.021,0.0135,0.4595,oracle box +20 mm,centered
+short_p2,dot,diff,box20,major,1,All,44,1,0.0227,0.0206,0.0021,0.6009,oracle box +20 mm,centered
+short_p2,dot,diff,box20,major,3,<20mm,15,1,0.0667,0.06,0.0067,0.6053,oracle box +20 mm,centered
+short_p2,dot,diff,box20,major,3,>=20mm,29,1,0.0345,0.0629,-0.0284,0.849,oracle box +20 mm,centered
+short_p2,dot,diff,box20,major,3,All,44,2,0.0455,0.0619,-0.0165,0.7663,oracle box +20 mm,centered
+short_p2,dot,diff,box20,major_blk,1,<20mm,14,0,0.0,0.0197,-0.0197,1.0,oracle box +20 mm,block
+short_p2,dot,diff,box20,major_blk,1,>=20mm,30,1,0.0333,0.0213,0.012,0.4768,oracle box +20 mm,block
+short_p2,dot,diff,box20,major_blk,1,All,44,1,0.0227,0.0208,0.0019,0.6041,oracle box +20 mm,block
+short_p2,dot,diff,box20,major_blk,3,<20mm,14,2,0.1429,0.0592,0.0837,0.1991,oracle box +20 mm,block
+short_p2,dot,diff,box20,major_blk,3,>=20mm,30,4,0.1333,0.064,0.0693,0.1214,oracle box +20 mm,block
+short_p2,dot,diff,box20,major_blk,3,All,44,6,0.1364,0.0624,0.0739,0.0539,oracle box +20 mm,block
+short_p2,dot,diff,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+short_p2,dot,diff,whole,any,1,>=20mm,35,3,0.0857,0.0064,0.0794,0.0014,whole-volume,centered
+short_p2,dot,diff,whole,any,1,All,50,3,0.06,0.0056,0.0544,0.0028,whole-volume,centered
+short_p2,dot,diff,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+short_p2,dot,diff,whole,any,3,>=20mm,35,5,0.1429,0.0189,0.1239,0.0005,whole-volume,centered
+short_p2,dot,diff,whole,any,3,All,50,6,0.12,0.0167,0.1033,0.0002,whole-volume,centered
+short_p2,dot,diff,whole,any_blk,1,<20mm,15,2,0.1333,0.0044,0.129,0.0019,whole-volume,block
+short_p2,dot,diff,whole,any_blk,1,>=20mm,35,7,0.2,0.0068,0.1932,0.0,whole-volume,block
+short_p2,dot,diff,whole,any_blk,1,All,50,9,0.18,0.0061,0.1739,0.0,whole-volume,block
+short_p2,dot,diff,whole,any_blk,3,<20mm,15,5,0.3333,0.013,0.3203,0.0,whole-volume,block
+short_p2,dot,diff,whole,any_blk,3,>=20mm,35,9,0.2571,0.0203,0.2368,0.0,whole-volume,block
+short_p2,dot,diff,whole,any_blk,3,All,50,14,0.28,0.0181,0.2619,0.0,whole-volume,block
+short_p2,dot,diff,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p2,dot,diff,whole,major,1,>=20mm,29,1,0.0345,0.002,0.0324,0.0575,whole-volume,centered
+short_p2,dot,diff,whole,major,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,centered
+short_p2,dot,diff,whole,major,3,<20mm,15,1,0.0667,0.0061,0.0605,0.088,whole-volume,centered
+short_p2,dot,diff,whole,major,3,>=20mm,29,1,0.0345,0.0061,0.0284,0.1631,whole-volume,centered
+short_p2,dot,diff,whole,major,3,All,44,2,0.0455,0.0061,0.0393,0.0299,whole-volume,centered
+short_p2,dot,diff,whole,major_blk,1,<20mm,14,0,0.0,0.002,-0.002,1.0,whole-volume,block
+short_p2,dot,diff,whole,major_blk,1,>=20mm,30,1,0.0333,0.002,0.0313,0.0594,whole-volume,block
+short_p2,dot,diff,whole,major_blk,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,block
+short_p2,dot,diff,whole,major_blk,3,<20mm,14,2,0.1429,0.0061,0.1367,0.0032,whole-volume,block
+short_p2,dot,diff,whole,major_blk,3,>=20mm,30,3,0.1,0.0061,0.0939,0.0008,whole-volume,block
+short_p2,dot,diff,whole,major_blk,3,All,44,5,0.1136,0.0061,0.1075,0.0,whole-volume,block
+short_p2,dot,raw,box,any,1,<20mm,15,0,0.0,0.0833,-0.0833,1.0,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,any,1,>=20mm,35,7,0.2,0.1478,0.0522,0.2451,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,any,1,All,50,7,0.14,0.1285,0.0115,0.4673,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,any,3,<20mm,15,1,0.0667,0.2367,-0.17,0.9847,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,any,3,>=20mm,35,20,0.5714,0.3714,0.2,0.0066,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,any,3,All,50,21,0.42,0.331,0.089,0.0982,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,any_blk,1,<20mm,15,2,0.1333,0.0987,0.0346,0.4465,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box,any_blk,1,>=20mm,35,10,0.2857,0.1492,0.1365,0.0226,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box,any_blk,1,All,50,12,0.24,0.134,0.106,0.0247,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box,any_blk,3,<20mm,15,3,0.2,0.2718,-0.0718,0.8316,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box,any_blk,3,>=20mm,35,17,0.4857,0.3736,0.1122,0.0927,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box,any_blk,3,All,50,20,0.4,0.343,0.057,0.2194,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box,major,1,<20mm,15,0,0.0,0.0444,-0.0444,1.0,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,major,1,>=20mm,29,3,0.1034,0.0507,0.0528,0.1792,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,major,1,All,44,3,0.0682,0.0485,0.0196,0.3611,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,major,3,<20mm,15,0,0.0,0.1333,-0.1333,1.0,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,major,3,>=20mm,29,11,0.3793,0.152,0.2273,0.002,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,major,3,All,44,11,0.25,0.1456,0.1044,0.0447,oracle box (pancreas∪tumor),centered
+short_p2,dot,raw,box,major_blk,1,<20mm,14,1,0.0714,0.0482,0.0232,0.5003,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box,major_blk,1,>=20mm,30,5,0.1667,0.0475,0.1192,0.0123,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box,major_blk,1,All,44,6,0.1364,0.0477,0.0886,0.0171,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box,major_blk,3,<20mm,14,3,0.2143,0.1446,0.0696,0.3297,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box,major_blk,3,>=20mm,30,8,0.2667,0.1425,0.1242,0.0515,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box,major_blk,3,All,44,11,0.25,0.1432,0.1068,0.0403,oracle box (pancreas∪tumor),block
+short_p2,dot,raw,box20,any,1,<20mm,15,0,0.0,0.0377,-0.0377,1.0,oracle box +20 mm,centered
+short_p2,dot,raw,box20,any,1,>=20mm,35,5,0.1429,0.0607,0.0821,0.0567,oracle box +20 mm,centered
+short_p2,dot,raw,box20,any,1,All,50,5,0.1,0.0538,0.0462,0.1283,oracle box +20 mm,centered
+short_p2,dot,raw,box20,any,3,<20mm,15,1,0.0667,0.1106,-0.0439,0.83,oracle box +20 mm,centered
+short_p2,dot,raw,box20,any,3,>=20mm,35,15,0.4286,0.1714,0.2572,0.0002,oracle box +20 mm,centered
+short_p2,dot,raw,box20,any,3,All,50,16,0.32,0.1531,0.1669,0.0018,oracle box +20 mm,centered
+short_p2,dot,raw,box20,any_blk,1,<20mm,15,1,0.0667,0.0421,0.0245,0.4788,oracle box +20 mm,block
+short_p2,dot,raw,box20,any_blk,1,>=20mm,35,7,0.2,0.0717,0.1283,0.0093,oracle box +20 mm,block
+short_p2,dot,raw,box20,any_blk,1,All,50,8,0.16,0.0628,0.0972,0.0105,oracle box +20 mm,block
+short_p2,dot,raw,box20,any_blk,3,<20mm,15,3,0.2,0.1216,0.0784,0.2693,oracle box +20 mm,block
+short_p2,dot,raw,box20,any_blk,3,>=20mm,35,13,0.3714,0.1968,0.1747,0.0084,oracle box +20 mm,block
+short_p2,dot,raw,box20,any_blk,3,All,50,16,0.32,0.1742,0.1458,0.0059,oracle box +20 mm,block
+short_p2,dot,raw,box20,major,1,<20mm,15,0,0.0,0.02,-0.02,1.0,oracle box +20 mm,centered
+short_p2,dot,raw,box20,major,1,>=20mm,29,2,0.069,0.021,0.048,0.1231,oracle box +20 mm,centered
+short_p2,dot,raw,box20,major,1,All,44,2,0.0455,0.0206,0.0248,0.2301,oracle box +20 mm,centered
+short_p2,dot,raw,box20,major,3,<20mm,15,0,0.0,0.06,-0.06,1.0,oracle box +20 mm,centered
+short_p2,dot,raw,box20,major,3,>=20mm,29,8,0.2759,0.0629,0.2129,0.0003,oracle box +20 mm,centered
+short_p2,dot,raw,box20,major,3,All,44,8,0.1818,0.0619,0.1199,0.005,oracle box +20 mm,centered
+short_p2,dot,raw,box20,major_blk,1,<20mm,14,1,0.0714,0.0197,0.0517,0.2434,oracle box +20 mm,block
+short_p2,dot,raw,box20,major_blk,1,>=20mm,30,4,0.1333,0.0213,0.112,0.0036,oracle box +20 mm,block
+short_p2,dot,raw,box20,major_blk,1,All,44,5,0.1136,0.0208,0.0928,0.0021,oracle box +20 mm,block
+short_p2,dot,raw,box20,major_blk,3,<20mm,14,2,0.1429,0.0592,0.0837,0.1991,oracle box +20 mm,block
+short_p2,dot,raw,box20,major_blk,3,>=20mm,30,6,0.2,0.064,0.136,0.0104,oracle box +20 mm,block
+short_p2,dot,raw,box20,major_blk,3,All,44,8,0.1818,0.0624,0.1194,0.0052,oracle box +20 mm,block
+short_p2,dot,raw,whole,any,1,<20mm,15,0,0.0,0.0038,-0.0038,1.0,whole-volume,centered
+short_p2,dot,raw,whole,any,1,>=20mm,35,2,0.0571,0.0064,0.0508,0.0208,whole-volume,centered
+short_p2,dot,raw,whole,any,1,All,50,2,0.04,0.0056,0.0344,0.0319,whole-volume,centered
+short_p2,dot,raw,whole,any,3,<20mm,15,1,0.0667,0.0114,0.0553,0.1581,whole-volume,centered
+short_p2,dot,raw,whole,any,3,>=20mm,35,8,0.2286,0.0189,0.2096,0.0,whole-volume,centered
+short_p2,dot,raw,whole,any,3,All,50,9,0.18,0.0167,0.1633,0.0,whole-volume,centered
+short_p2,dot,raw,whole,any_blk,1,<20mm,15,1,0.0667,0.0044,0.0623,0.0634,whole-volume,block
+short_p2,dot,raw,whole,any_blk,1,>=20mm,35,4,0.1143,0.0068,0.1075,0.0001,whole-volume,block
+short_p2,dot,raw,whole,any_blk,1,All,50,5,0.1,0.0061,0.0939,0.0,whole-volume,block
+short_p2,dot,raw,whole,any_blk,3,<20mm,15,1,0.0667,0.013,0.0537,0.1787,whole-volume,block
+short_p2,dot,raw,whole,any_blk,3,>=20mm,35,10,0.2857,0.0203,0.2654,0.0,whole-volume,block
+short_p2,dot,raw,whole,any_blk,3,All,50,11,0.22,0.0181,0.2019,0.0,whole-volume,block
+short_p2,dot,raw,whole,major,1,<20mm,15,0,0.0,0.002,-0.002,1.0,whole-volume,centered
+short_p2,dot,raw,whole,major,1,>=20mm,29,1,0.0345,0.002,0.0324,0.0575,whole-volume,centered
+short_p2,dot,raw,whole,major,1,All,44,1,0.0227,0.002,0.0207,0.086,whole-volume,centered
+short_p2,dot,raw,whole,major,3,<20mm,15,0,0.0,0.0061,-0.0061,1.0,whole-volume,centered
+short_p2,dot,raw,whole,major,3,>=20mm,29,5,0.1724,0.0061,0.1663,0.0,whole-volume,centered
+short_p2,dot,raw,whole,major,3,All,44,5,0.1136,0.0061,0.1075,0.0,whole-volume,centered
+short_p2,dot,raw,whole,major_blk,1,<20mm,14,1,0.0714,0.002,0.0694,0.0282,whole-volume,block
+short_p2,dot,raw,whole,major_blk,1,>=20mm,30,2,0.0667,0.002,0.0646,0.0017,whole-volume,block
+short_p2,dot,raw,whole,major_blk,1,All,44,3,0.0682,0.002,0.0661,0.0001,whole-volume,block
+short_p2,dot,raw,whole,major_blk,3,<20mm,14,1,0.0714,0.0061,0.0653,0.0824,whole-volume,block
+short_p2,dot,raw,whole,major_blk,3,>=20mm,30,4,0.1333,0.0061,0.1272,0.0,whole-volume,block
+short_p2,dot,raw,whole,major_blk,3,All,44,5,0.1136,0.0061,0.1075,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,any,1,<20mm,15,4,0.2667,0.0038,0.2629,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,any,1,>=20mm,35,27,0.7714,0.0064,0.7651,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,any,1,All,50,31,0.62,0.0056,0.6144,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,any,3,<20mm,15,13,0.8667,0.0114,0.8553,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,any,3,>=20mm,35,35,1.0,0.0189,0.9811,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,any,3,All,50,48,0.96,0.0167,0.9433,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,major,1,<20mm,15,3,0.2,0.002,0.198,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,major,1,>=20mm,29,16,0.5517,0.002,0.5497,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,major,1,All,44,19,0.4318,0.002,0.4298,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,major,3,<20mm,15,9,0.6,0.0061,0.5939,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,major,3,>=20mm,29,27,0.931,0.0061,0.9249,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,major,3,All,44,36,0.8182,0.0061,0.8121,0.0,whole-volume,centered
+pancreas_prior(oracle),-,-,whole,any_blk,1,<20mm,15,8,0.5333,0.0044,0.529,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,any_blk,1,>=20mm,35,23,0.6571,0.0068,0.6503,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,any_blk,1,All,50,31,0.62,0.0061,0.6139,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,any_blk,3,<20mm,15,13,0.8667,0.013,0.8537,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,any_blk,3,>=20mm,35,33,0.9429,0.0203,0.9226,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,any_blk,3,All,50,46,0.92,0.0181,0.9019,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,major_blk,1,<20mm,14,5,0.3571,0.002,0.3551,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,major_blk,1,>=20mm,30,11,0.3667,0.002,0.3646,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,major_blk,1,All,44,16,0.3636,0.002,0.3616,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,major_blk,3,<20mm,14,10,0.7143,0.0061,0.7082,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,major_blk,3,>=20mm,30,25,0.8333,0.0061,0.8272,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,whole,major_blk,3,All,44,35,0.7955,0.0061,0.7893,0.0,whole-volume,block
+pancreas_prior(oracle),-,-,box,any,1,<20mm,15,4,0.2667,0.0833,0.1833,0.0298,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,any,1,>=20mm,35,27,0.7714,0.1478,0.6236,0.0,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,any,1,All,50,31,0.62,0.1285,0.4915,0.0,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,any,3,<20mm,15,13,0.8667,0.2367,0.63,0.0,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,any,3,>=20mm,35,35,1.0,0.3714,0.6286,0.0,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,any,3,All,50,48,0.96,0.331,0.629,0.0,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,major,1,<20mm,15,3,0.2,0.0444,0.1556,0.0263,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,major,1,>=20mm,29,16,0.5517,0.0507,0.5011,0.0,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,major,1,All,44,19,0.4318,0.0485,0.3833,0.0,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,major,3,<20mm,15,9,0.6,0.1333,0.4667,0.0,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,major,3,>=20mm,29,27,0.931,0.152,0.779,0.0,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,major,3,All,44,36,0.8182,0.1456,0.6725,0.0,oracle box (pancreas∪tumor),centered
+pancreas_prior(oracle),-,-,box,any_blk,1,<20mm,15,8,0.5333,0.0987,0.4346,0.0,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box,any_blk,1,>=20mm,35,23,0.6571,0.1492,0.508,0.0,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box,any_blk,1,All,50,31,0.62,0.134,0.486,0.0,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box,any_blk,3,<20mm,15,13,0.8667,0.2718,0.5949,0.0,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box,any_blk,3,>=20mm,35,33,0.9429,0.3736,0.5693,0.0,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box,any_blk,3,All,50,46,0.92,0.343,0.577,0.0,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box,major_blk,1,<20mm,14,5,0.3571,0.0482,0.3089,0.0003,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box,major_blk,1,>=20mm,30,11,0.3667,0.0475,0.3192,0.0,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box,major_blk,1,All,44,16,0.3636,0.0477,0.3159,0.0,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box,major_blk,3,<20mm,14,10,0.7143,0.1446,0.5696,0.0,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box,major_blk,3,>=20mm,30,25,0.8333,0.1425,0.6909,0.0,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box,major_blk,3,All,44,35,0.7955,0.1432,0.6523,0.0,oracle box (pancreas∪tumor),block
+pancreas_prior(oracle),-,-,box20,any,1,<20mm,15,4,0.2667,0.0377,0.229,0.0019,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,any,1,>=20mm,35,27,0.7714,0.0607,0.7107,0.0,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,any,1,All,50,31,0.62,0.0538,0.5662,0.0,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,any,3,<20mm,15,13,0.8667,0.1106,0.7561,0.0,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,any,3,>=20mm,35,35,1.0,0.1714,0.8286,0.0,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,any,3,All,50,48,0.96,0.1531,0.8069,0.0,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,major,1,<20mm,15,3,0.2,0.02,0.18,0.003,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,major,1,>=20mm,29,16,0.5517,0.021,0.5308,0.0,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,major,1,All,44,19,0.4318,0.0206,0.4112,0.0,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,major,3,<20mm,15,9,0.6,0.06,0.54,0.0,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,major,3,>=20mm,29,27,0.931,0.0629,0.8681,0.0,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,major,3,All,44,36,0.8182,0.0619,0.7563,0.0,oracle box +20 mm,centered
+pancreas_prior(oracle),-,-,box20,any_blk,1,<20mm,15,8,0.5333,0.0421,0.4912,0.0,oracle box +20 mm,block
+pancreas_prior(oracle),-,-,box20,any_blk,1,>=20mm,35,23,0.6571,0.0717,0.5854,0.0,oracle box +20 mm,block
+pancreas_prior(oracle),-,-,box20,any_blk,1,All,50,31,0.62,0.0628,0.5572,0.0,oracle box +20 mm,block
+pancreas_prior(oracle),-,-,box20,any_blk,3,<20mm,15,13,0.8667,0.1216,0.7451,0.0,oracle box +20 mm,block
+pancreas_prior(oracle),-,-,box20,any_blk,3,>=20mm,35,33,0.9429,0.1968,0.7461,0.0,oracle box +20 mm,block
+pancreas_prior(oracle),-,-,box20,any_blk,3,All,50,46,0.92,0.1742,0.7458,0.0,oracle box +20 mm,block
+pancreas_prior(oracle),-,-,box20,major_blk,1,<20mm,14,5,0.3571,0.0197,0.3374,0.0,oracle box +20 mm,block
+pancreas_prior(oracle),-,-,box20,major_blk,1,>=20mm,30,11,0.3667,0.0213,0.3453,0.0,oracle box +20 mm,block
+pancreas_prior(oracle),-,-,box20,major_blk,1,All,44,16,0.3636,0.0208,0.3428,0.0,oracle box +20 mm,block
+pancreas_prior(oracle),-,-,box20,major_blk,3,<20mm,14,10,0.7143,0.0592,0.6551,0.0,oracle box +20 mm,block
+pancreas_prior(oracle),-,-,box20,major_blk,3,>=20mm,30,25,0.8333,0.064,0.7693,0.0,oracle box +20 mm,block
+pancreas_prior(oracle),-,-,box20,major_blk,3,All,44,35,0.7955,0.0624,0.733,0.0,oracle box +20 mm,block

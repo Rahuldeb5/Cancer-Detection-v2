@@ -158,3 +158,8 @@ Dropped files are in `<set>/_dropped/`. Files from before the edit (labels, orga
 - **TotalSeg check** (`qc_ts_pancreas_healthy200.csv`). The only flag is the known `00005135` (fatty pancreas, kept). Median AbdomenAtlas–TotalSeg Dice is 0.88.
   - Five new scans have Dice below 0.5 or very little pancreas. In all five, the AbdomenAtlas pancreas lies inside the TotalSeg pancreas. Either the AbdomenAtlas mask is partial (`00001960`, `00004019`, `00002915`), or the scan shows little pancreas (`00002142`, `00003844`).
   - None is misplaced like `00003864`. All five were kept as review rows (`healthy200_lowdice_check.txt`, from `scripts/compare_organ_flips.py`).
+
+## 9. Scoring on the fixed sets (Dec 22)
+
+- `pancreas_lesion_all` (318) is a hard-linked pool of `pancreas_lesion` (109) and `pancreas_lesion_supp` (209), built with `scripts/assemble_healthy200.py --list/--name/--from`. Lesion scores are reported on it, and per set.
+- 103, 303, 503, 603 and 703 were predicted and scored on all four sets (`src/nnunet/run_test_fixed_seed0.sh`). Results: the pancreas results table in `CONTEXT.md`; CSVs in `outputs/iid_test_fixed_seed0/`; logs in `logs/deep/test_fixed/`.
