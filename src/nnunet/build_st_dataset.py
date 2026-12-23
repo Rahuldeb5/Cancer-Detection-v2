@@ -65,6 +65,7 @@ def main():
     ap.add_argument("--oversample_ids", type=Path, help="file of pool study IDs to repeat (one per line)")
     ap.add_argument("--oversample", type=int, default=1, help="each listed study appears this many times")
     ap.add_argument("--oversample_note", default="", help="how the oversample list was chosen (goes in README)")
+    ap.add_argument("--filter_note", default="", help="if the pseudo-masks were filtered with reports: how (goes in README)")
     ap.add_argument("-j", type=int, default=4)
     args = ap.parse_args()
 
@@ -141,6 +142,10 @@ def main():
 """ if over_ids else "")
     report_md = ("**Report information was used only to choose the oversampled studies (above).**" if over_ids else
                  "**No radiology report information was used** (no filtering, selection or weighting by reports).")
+    filter_md = "no size / confidence filtering,\n  all {} CTs kept (incl. those with an empty mask).".format(len(pseudo_ids))
+    if args.filter_note:
+        report_md = "**Report information was used to filter the pseudo-masks.**"
+        filter_md = "then filtered with the reports:\n  " + args.filter_note
     (dst / "README.md").write_text(f"""# {args.name}
 
 Self-training student dataset (built {date.today()} by src/nnunet/build_st_dataset.py).
@@ -160,8 +165,7 @@ so that (n_real x repeat) / (n_real x repeat + n_pseudo) matches.
 - Images: real CTs -> `ct_canonical/`; pseudo CTs -> `{os.path.relpath(args.pool, args.root)}/` -> `merlin_canonical/` (RAS canonical, int16 HU in [-1000, 1000]).
 - Real labels: copied byte for byte from `nnUNet_raw/{args.teacher}/labelsTr` (ground truth).
 - Pseudo labels: copied byte for byte from `{os.path.relpath(args.pseudo, args.root)}/<study>{args.pseudo_suffix}.nii.gz`:
-  {pseudo_desc}, no size / confidence filtering,
-  all {len(pseudo_ids)} CTs kept (incl. those with an empty mask).
+  {pseudo_desc}, {filter_md}
 - {report_md}
 - Labels: {json.dumps(tj["labels"])}, identical to {args.teacher}.
 - Checked: every label has the same shape and affine (atol 1e-3) as its CT; label values in {sorted(allowed)}.

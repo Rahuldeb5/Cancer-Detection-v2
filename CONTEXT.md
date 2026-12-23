@@ -67,6 +67,10 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 | 5xx | student of 3xx | **503** (teacher 303), **the active model** |
 | 6xx | student of 3xx on `pancreas_all/` (1,146 Merlin) | 603 (teacher 303), Dec 21. **Not used further** |
 | 7xx | as 6xx, solid-lesion scans repeated (report-chosen) | 703 (teacher 303), Dec 21. **Not used further** |
+| 8xx | as 5xx, lesions wiped on Merlin C/D scans ("503-neg-only") | 803 (teacher 303), Dec 23. Fails the task 2 gate |
+| 9xx | as 8xx, and A/B lesions filtered by report location + size ("503-neg+pos") | 903 (teacher 303), Dec 23. Passes the task 2 gate, narrowly |
+
+**Keep dataset IDs at three digits.** nnU-Net finds datasets by folder prefix (ID 111 would also match `Dataset1113_…`), and its name-to-ID function reads only three digits. Free: last digits 4–9 of every type.
 
 **Pancreas test results, seed 0, fixed test sets (Dec 21–22)** (lesion = `pancreas_lesion_all`, 318 = 109 original + 209 supplement; healthy = `pancreas_healthy200`). Same scorers as before (`score_test.py`, `score_organ.py`); TTA on, `checkpoint_final.pth`.
 
@@ -77,6 +81,8 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 | 503 | 0.241 | **0.234** | 0.236 / 0.233 | **199/318 (63%)** | 0.51 | 61.5% | 0.47 | 0.768 / 0.810 |
 | 603 | 0.228 | 0.223 | 0.220 / 0.225 | 192/318 (60%) | 0.42 | 67.5% | 0.35 | 0.771 / 0.810 |
 | 703 | 0.200 | 0.233 | 0.232 / 0.234 | 185/318 (58%) | 0.44 | 68.5% | 0.39 | 0.771 / 0.811 |
+| 803 (Dec 23) | 0.216 | 0.230 | — | 197/318 (62%) | 0.41 | 70.5% | 0.39 | not scored |
+| 903 (Dec 23) | 0.185 | 0.215 | — | 181/318 (57%) | 0.29 | 82.0% | 0.20 | not scored |
 
 - **Paired vs 503 (bootstrap, fixed sets):** 603 Dice −0.011 [−0.020, −0.002] p = 0.02; 703 Dice −0.001 [−0.011, +0.009] p = 0.85. Healthy no-false-alarm rate: 603 +6.0 points (p = 0.07), 703 +7.0 points [+1.0, +13.0] (p = 0.03). FP per healthy scan: 603 −0.11 (p = 0.007), 703 −0.08 (p = 0.05). 303 vs 503: Dice −0.039 (p < 0.001), healthy +23 points (p < 0.001).
 - **Reading:** 703 ties 503 on Dice and trades about 14 fewer detected lesion scans for about 14 more clean healthy scans; 603 is slightly worse than 503 on Dice. Organ Dice is the same for 303/503/603/703. On the 209 supplement, 103 beats 303 on Dice (0.198 vs 0.187, n.s.), unlike on the original 109.
@@ -98,7 +104,7 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 - **503 vs its teacher 303 (paired, old test sets):** detection +16 points (p < 0.001), but healthy scans with no false alarm −22 points (p < 0.001). The Dice gain is not significant (+0.023, 95% CI −0.001 to +0.049).
 - **603 and 703 on val (Dec 21):** val lesion scans detected 503 9/16, 603 8/16, 703 8/16; healthy val scans with no false alarm 4/4, 2/4, 3/4. Per-scan Dice differences are not significant (paired Wilcoxon on the 16: 503 vs 603 p = 0.59, 503 vs 703 p = 0.26, 603 vs 703 p = 0.16). Val cannot tell them apart.
 - **Val and test rank the models differently.** With 16 lesion scans, val is too small to choose between models.
-- **Test has now been scored twice** (pre-fix sets, then the fixed sets on Dec 22), and 503 was kept over 603/703 after seeing those scores. Don't tune on it. Fix choices on val or a new held-out set first.
+- **Test has now been scored three times** (pre-fix sets, the fixed sets on Dec 22, then 803/903 on Dec 23), and 503 was kept over 603/703 after seeing those scores. Don't tune on it. Fix choices on val or a new held-out set first.
 - **Kidney and liver (val only, n = 16 lesion scans each):** Dice 101 = 0.453, 201 = 0.614; 102 = 0.531, 202 = 0.519.
 - **Organ Dice:** 303, 503, 603 and 703 are the same (about 0.77 on lesion scans, 0.80–0.81 on healthy scans).
 
@@ -258,6 +264,16 @@ def load_case(ct_path, mask_paths):
   - Where things are (deep, `nnUNetv2/`): `nnUNet_raw/Dataset{603,703}_…/` (with `real_ids.txt`, `pseudo_ids.txt`, 603's `old_ids.txt`/`new_ids.txt`, 703's `oversample_ids.txt`), `nnUNet_preprocessed/…`, `nnUNet_results/…/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_all/`, `exports/`, val predictions in `predictions/iid_train_val/seed0/pancreas/Dataset{603,703}_…__nnUNetTrainer_250epochs/`. Log: `logs/run_603_703.log`. Repo copies: `logs/deep/pipeline/` (run, val and dataset READMEs) and `logs/deep/nnunet_training/Dataset{603,703}_…/`.
   - Test (Dec 22, fixed sets): Dice 0.223 (603) and 0.233 (703) vs 0.234 for 503; see the pancreas results table.
   - The add-on changes the mix of scans (lesion scans only, mostly solid), so compare every method on the same pool. A new student on `pancreas_all/` is not directly comparable with 503.
+- **Report-filtered students 803 and 903 (task 2, built Dec 22, scored Dec 23):** 503's recipe and 303's plans; only the Merlin pseudo-masks differ.
+  - **`Dataset803_Seed0PancreasOrganSTNeg`**: 50 real × 5 + 997 Merlin (20.0% real). All lesion voxels removed on the 398 C/D scans (117 had some); A/B as in 503. GPU 0.
+  - **`Dataset903_Seed0PancreasOrganSTNegPos`**: 50 real × **3** + 576 Merlin (20.7% real) = the 398 wiped C/D + 178 A/B scans with a report-matched component. 281 empty and 140 mismatched A/B scans are left out. GPU 1.
+  - **Match rule (fixed before training):** any voxel within 20 mm of the reported sub-segment, and axial diameter within ±50% (max of ±5 mm and ±50% below 20 mm). One missing field: check the other. Both missing: leave out.
+  - Removed lesion voxels become 1 inside the TotalSeg pancreas, else 0. Label 1 elsewhere is 303's own pancreas, not TotalSeg's.
+  - **803 links to 503's preprocessed files, 903 to 503's and 803's: don't delete those folders.**
+  - **Result:** 903 passes the gate, 803 fails on specificity. 903 recovers 303's specificity (82.0% vs 84.5% clean, p = 0.47) but keeps only about half of 503's detection gain (+6.6 of +12.3 points; 5.7 below 503, p < 0.001).
+  - **Read 903's pass with care:** FP/healthy is exactly at the 0.20 limit (40/200), and at matched FP it is not significantly better than 503 (+6.0, p = 0.08) or 303 (+3.5, p = 0.20). One seed. 903 is not better than 803 at matched FP (−0.3).
+  - 503's P(lesion) saturates at 1.0: its highest threshold gives 0.125 FP/healthy, so exact matching at 0.16 is impossible. The report has interpolated rows as well.
+  - Scripts: `src/nnunet/{filter_pseudo_masks,check_803_903,eval_report_filtered}.py`, `run_803_903_seed0.sh`. Outputs: `outputs/exp503_report_filtered/`.
 - **Scans where the teacher found nothing:** `103` is empty on 228. Of these, **123 are report-positive** (A or B), so they are misses, and 105 have no reported lesion (76 clean normal, 29 hard negative). Keep all of them in the self-training baseline (it must not use reports), but don't describe them as negatives.
 - **Teacher for our report-guided method: `303`** (decided Dec 19). Its baseline is therefore 503, which starts from the same teacher output. Beating only 403 would show little.
 

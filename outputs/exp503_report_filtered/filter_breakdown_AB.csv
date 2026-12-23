@@ -1,0 +1,5 @@
+reported size,abstained_empty,abstained_mismatch,kept_pos,all
+<20 mm,204,67,56,327
+>=20 mm,44,67,92,203
+none given,33,6,30,69
+all,281,140,178,599

@@ -293,3 +293,78 @@ deep paths are under `/home/admin/ssd/Cancer-Detection-v2/nnUNetv2/`.
 | logs (repo) | `logs/deep/test_fixed/` |
 
 The `timing*.csv` files of this test run were deleted on both machines (not needed).
+
+## Task 2: report-filtered students 503-neg-only (803) and 503-neg+pos (903) (2026-12-22)
+
+**Status: done (scored 2026-12-23). 903 passes the gate, narrowly; 803 fails on specificity.** 503 is still the active model until someone decides otherwise.
+
+**Question:** does filtering 303's Merlin pseudo-masks with the reports recover 303's specificity while keeping 503's sensitivity?
+
+### Results (seed 0, 318 lesion + 200 healthy scans, image only)
+
+| | 303 | 503 | 803 (neg-only) | 903 (neg+pos) |
+|---|---|---|---|---|
+| Healthy clean rate | 84.5% | 61.5% | 70.5% | 82.0% |
+| FP / healthy scan | 0.160 | 0.465 | 0.385 | 0.200 |
+| Lesion scans detected | 50.3% | 62.6% | 61.9% | 56.9% |
+| Lesion-level sensitivity | 44.3% | 56.5% | 55.7% | 50.7% |
+| Mean Dice | 0.196 | 0.234 | 0.230 | 0.215 |
+| 10-20 mm: detected / Dice (n=95) | 30.5% / 0.108 | 44.2% / 0.155 | 44.2% / 0.152 | 37.9% / 0.149 |
+| Detected at 303's FP/healthy | 50.3% | 47.8% | 54.1% | 53.8% |
+| Same, interpolated (not in the gate) | 50.3% | 50.0% | 54.1% | 53.8% |
+
+| gate | 803 | 903 |
+|---|---|---|
+| Clean >= 80% and FP/healthy <= 0.20 | **fail** | pass (exactly 0.200) |
+| Detection above 303, p < 0.05 | pass (+11.6 points, p < 0.001) | pass (+6.6, p = 0.002) |
+| Above 503 at matched FP (point estimate) | pass (+6.3, p = 0.27) | pass (+6.0, p = 0.083) |
+| **Overall** | **FAIL** | **PASS** |
+
+903 does not beat 803: -0.3 points at matched FP (p = 0.85), and fewer 10-20 mm lesions detected at the default threshold (-6.3 points, CI [-12.2, -1.0]).
+
+All CIs, sizes and pairs, and how to read them: `outputs/exp503_report_filtered/iid_test_comparison.md`. Main cautions: 903's FP is on the limit, no matched-FP difference is significant, there is one training seed, and the test set had already been used to choose 503.
+
+The interpolated row was added on 2026-12-23 after a trial on 303/503 only, before any 803/903 score was seen, because 503's probabilities saturate at 1.0. The gate rule was not changed. 303 and 503 reproduce their saved scores exactly.
+
+### Setup (differences from 503)
+
+| | 503 | 803 (neg-only) | 903 (neg+pos) |
+|---|---|---|---|
+| Real scans | 50 x5 | 50 x5 | 50 **x3** (keeps the real share at ~20%) |
+| Merlin C/D (398) | 303's mask | lesions wiped (117 scans had some) | same as 803 |
+| Merlin A/B (599) | 303's mask | 303's mask | 178 kept, 421 left out |
+| Case IDs (real share) | 1,247 (20.0%) | 1,247 (20.0%) | 726 (20.7%) |
+| Merlin scans with a lesion label | 435 | 318 | 178 |
+
+- `fold_all`, not Fold 0 as in the task text: 503 was trained on `fold_all`.
+- Removed lesion voxels become 1 inside the TotalSegmentator pancreas and 0 elsewhere (approved 2026-12-22; the task text said 0).
+- The match rule is in CONTEXT.md. It was fixed before training.
+
+### A/B scans in the filter
+
+| reported size | empty in 303 | rejected | kept | all |
+|---|---|---|---|---|
+| <20 mm | 204 | 67 | 56 | 327 |
+| >=20 mm | 44 | 67 | 92 | 203 |
+| none given | 33 | 6 | 30 | 69 |
+| all | 281 | 140 | 178 | 599 |
+
+- Rejected because of size 72, location 62, no single component matching both 3, no size or location in the report 3.
+- In group A, all 141 scans that Task 1 matched on 303's own mask are kept, plus 2 through the +-5 mm floor.
+- In the kept scans, 283 components became 197. The report describes mainly the largest lesion, so some removed components in multi-lesion scans may be real.
+
+### Checks passed before training
+
+Plans identical to 503's; same 50 real scans and labels; only lesion voxels changed; C/D scans have no lesion and a non-empty pancreas; re-preprocessed CTs identical to 503's; no scan ID shared with the 518 test or 60 val scans. Merlin was never checked for duplicates against AbdomenAtlas.
+
+### Where things are
+
+| what | path |
+|---|---|
+| filtered masks, manifest (deep) | `nnUNetv2/merlin_predictions/pancreas/Dataset303_report_filtered/` |
+| run log (deep) | `nnUNetv2/logs/run_803_903.log`, `train_{803,903}_driver.log`; tmux `t803` |
+| weights (only on deep) | `nnUNetv2/nnUNet_results/Dataset{803,903}_*/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_all/checkpoint_final.pth`; zips in `exports/` |
+| test predictions (deep) | `nnUNetv2/predictions/iid_test_fixed/seed0/<set>/Dataset{803,903}_*/`; per-scan scores in `.../seed0/exp503_report_filtered/` |
+| repo outputs | `outputs/exp503_report_filtered/`; logs in `logs/deep/pipeline/` and `logs/deep/nnunet_training/` |
+
+If it is interrupted, run `src/nnunet/run_803_903_seed0.sh train` again: it resumes. It trains, predicts val, then predicts the test sets. Scoring is separate: `src/nnunet/eval_report_filtered.py score`, then `compare`.

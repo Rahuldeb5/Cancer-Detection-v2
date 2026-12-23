@@ -15,6 +15,7 @@ Run everything from the repo root, after `source src/nnunet/env.sh` (it detects 
 
 - `run_503_seed0.sh` runs steps 5-7 for the best pancreas model. It is hard-coded to seed 0 pancreas: copy and edit it for another seed or organ.
 - `run_603_703_seed0.sh` builds and trains 603 (503's recipe on `merlin_pool/pancreas_all`, real ×6) and 703 (603 + 239 report-chosen solid scans ×2, real ×7) in parallel on GPU 0 and 1, then predicts val only. `run_303_addon.sh` made the 303 outputs it uses.
+- `filter_pseudo_masks.py` filters 303's Merlin pseudo-masks with the reports. `run_803_903_seed0.sh prep`, then `train`, builds, checks (`check_803_903.py`), trains and predicts 803 and 903. `eval_report_filtered.py score`, then `compare`, makes the paired 303/503/803/903 comparison.
 - `train_no_final_val.py`, `compact_export.py`, `lowmem_resample.py` and `memguard.py` are used by the scripts above.
 
 ## Changes from `scripts/`
@@ -31,4 +32,5 @@ Run everything from the repo root, after `source src/nnunet/env.sh` (it detects 
 - `run_totalseg.py`: an existing mask with unexpected labels stops the run instead of being deleted.
 - `prepare_merlin.py`: removes links to scans that were excluded later.
 - `build_st_dataset.py`: `--oversample_ids/--oversample` repeat chosen Merlin scans (`<study>_r{j}`); `--oversample_note` (required with them) says how they were chosen, in the README.
-- `score_val.py`: describes 6xx and 7xx models.
+- `build_st_dataset.py`: `--filter_note` states in the README how the pseudo-masks were filtered.
+- `score_val.py`: describes 6xx to 9xx models.
