@@ -1,6 +1,6 @@
 # CONTEXT.md — Report-Guided Pancreatic Lesion Segmentation
 
-Read this before writing any data-loading, training or evaluation code. Facts were checked against the repo and the `deep` server on 2026-12-19; the Merlin scan facts, the 303 add-on outputs and 603/703 on 2026-12-20 and 21.
+Read this before writing any data-loading, training or evaluation code. Facts were checked against the repo and the `deep` server on 2026-12-19; the Merlin scan facts, the 303 add-on outputs and 603/703 on 2026-12-20 and 21; 803/903 on 2026-12-23.
 
 - `[OPEN]` = a decision or task still to do. `[UNVERIFIED]` = not supported by anything in the repo or on deep.
 - Task history: `notes/project_summary/tasks.csv`. Raw logs: `logs/README.md`. Training code: `src/README.md`.
@@ -37,7 +37,7 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 
 ---
 
-## Current State (Dec 22, 2026)
+## Current State (Dec 23, 2026)
 
 > **Active pancreas model: `503`** (decided Dec 22). Continue with `Dataset503_Seed0PancreasOrganST`. **Ignore 603 and 703**: don't build on them, compare against them or include them in new runs. Their files are kept.
 >
@@ -54,7 +54,9 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 | val predictions and scores | `predictions/iid_train_val/seed0/pancreas/` |
 | result tables (PC repo) | `figures/test_503_detailed_results.png`, `figures/test_comparison_103_303_503_603_703.png` (made by `scripts/make_test_tables.py`) |
 
-603 and 703 sit in the same folders under `Dataset603_Seed0PancreasOrganSTAll` and `Dataset703_Seed0PancreasOrganSTSolid`.
+**Rebuilding 303 → 503 → 803/903 from scratch** (order, scripts, times, hard-coded values, traps): `docs/handoff_log.md`, Task 2, "How to rebuild the whole chain".
+
+803 and 903 sit in the same folders under `Dataset803_Seed0PancreasOrganSTNeg` and `Dataset903_Seed0PancreasOrganSTNegPos` (weights only on deep; scores in `outputs/exp503_report_filtered/`). 603 and 703 sit there too, under `Dataset603_Seed0PancreasOrganSTAll` and `Dataset703_Seed0PancreasOrganSTSolid`.
 
 **Dataset IDs:** `Dataset{type}{seed}{organ}`, with organ 1 = kidney, 2 = liver, 3 = pancreas. Everything so far is $N$ = 50 per organ.
 
@@ -220,10 +222,10 @@ def load_case(ct_path, mask_paths):
 - **Run grid:** "Seeds" = the 3 seeded subset draws per $N$; no extra training seeds on top. Pancreas first: 3 $N$ × 3 draws = 9 weak models. Kidney and liver later. `[OPEN: the N = 10 and N = 25 subsets don't exist yet]`
 - **Schedule:** nnU-Net cost is fixed by iterations (epochs × 250 batches), not dataset size. One schedule for every $N$ and every student: **`nnUNetTrainer_250epochs`**. Varying epochs with $N$ would add a second variable to the main masks-vs-performance curve.
 - **100 vs 250 epochs:** run once on `103` (Nov 28–29, both on the PC). Val Dice 0.163 vs 0.258, lesion scans detected 8/16 vs 9/16, false positives per scan 3.20 vs 0.50. 250 was kept. `[OPEN: the planned criteria, candidate recall and sensitivity by size bin, were not computed]` `[UNVERIFIED: the ~0.017 retrain-noise figure]`
-- **Splits:** One preprocessing/plan shared by all subsets of an organ (per-subset planning makes patch size and spacing a hidden variable). Train on all $N$ cases (`fold_all`, or a custom `splits_final.json` with one entry per (N, draw)); never 5-fold or fold 0 (at $N$ = 10 that drops 2 of 10 masks). Always use `checkpoint_final`.
+- **Splits:** One preprocessing/plan shared by all subsets of an organ (per-subset planning makes patch size and spacing a hidden variable). **Not what was done so far:** each 1xx/3xx model was planned on its own 50 scans, and the plans differ between draws (seed 0 pancreas: patch 64×160×192 at 0.798 mm; Dataset113: 80×128×192 at 0.817 mm). Students always use their teacher's plans. `[OPEN: share seed 0's plans across draws, or plan each draw itself and report it]` Train on all $N$ cases (`fold_all`, or a custom `splits_final.json` with one entry per (N, draw)); never 5-fold or fold 0 (at $N$ = 10 that drops 2 of 10 masks). Always use `checkpoint_final`.
 - **`fold_all` pseudo-Dice is measured on training cases.** Never report it.
 - **Hardware pairing:** Every method compared on a given draw (weak model, every student, R-Super fine-tune) must run on the same GPU type.
-- **The rule is currently broken for 103.** 101, 102 and 103 were trained on the PC's RTX 5070; 201–203, 303, 403 and 503 on the 2080 Tis. So 503 vs 303 is paired, but nothing vs 103 is. `[OPEN: retrain 103 on a 2080 Ti before any paper comparison]`
+- **The rule is currently broken for 103.** 101, 102 and 103 were trained on the PC's RTX 5070; 201–203, 303, 403, 503, 803 and 903 on the 2080 Tis. So 503 vs 303 is paired, but nothing vs 103 is. `[OPEN: retrain 103 on a 2080 Ti before any paper comparison]`
 - **Intensity normalisation differs too.** nnU-Net takes its statistics from labelled voxels, so 1xx/4xx (lesion only: mean 56.6, std 42.7) and 2xx/3xx/5xx (organ + lesion: mean 66.6, std 50.0) scale the CT differently. The rest of the 3d_fullres plan is identical (103 vs 303). `[OPEN: share one set of statistics, or report it]`
 - **Organ label setup:** `203` is region-based, `303` is a flat 3-label map. They score about the same on test (Dice 0.201 vs 0.210, same false-alarm rate). `[OPEN: region-based was the recommendation, but the only organ-aware student (503) uses the flat version, and build_st_dataset.py rejects region-based teachers]` Organ as input channel vs as label is the later GLeVE control, not a seed-0 experiment.
 - **Multi-class (liver + kidney + pancreas in one model):** Not adopted. Test: one multi-class model on the same draw/card/schedule as the pancreas-only $N$ = 50 model; switch only if pancreas candidate recall and sensitivity by size bin stay within retrain noise. If adopted: $N$ is per organ (drawn per organ); every scan annotated for all three tumor types, or ignore label used; ignore label for organs a Merlin report doesn't mention. `[OPEN]`
@@ -250,7 +252,7 @@ def load_case(ct_path, mask_paths):
 - **Pseudo-mask rules per method:** Self-training = the teacher's own argmax mask (0.5 for 2-class), unfiltered, no report use (not even to drop scans). Ours = low-threshold candidates (303 margin > −6.907); the report selects, sizes, or abstains; normal-pancreas reports give all-background negatives; ignore label for organs the report does not address.
 - **Student recipe (identical for every pseudo-mask method):** Trained **from scratch** (random init), stock `nnUNetTrainer_250epochs`, default lr 1e-2, on the $N$ real masks plus pseudo-masks, using the teacher's plans (moved with `nnUNetv2_move_plans_between_datasets`, never re-fingerprinted on Merlin). Not a fine-tune of the weak model: fine-tuning on its own labels starts near zero loss and reinforces its errors, and makes the comparison with the weak model muddy.
 - **Real-mask weighting:** Each real case repeated 5× as extra case IDs (symlinks), so real cases are ~20% of samples (250 of 1,247 for seed-0 pancreas). Fixed before results, same ratio for every student, reported in the paper. At $N$ = 10 or 25 the repeat count must rise to keep 20% (about 25× and 10× with the 997-scan pool). Optional ablation: ratio 1 vs 5.
-- **Completed students:** `Dataset403_Seed0PancreasST` (teacher 103) and `Dataset503_Seed0PancreasOrganST` (teacher 303), both 50 real × 5 + 997 pseudo on the identical pool. Real-case repeats are set per student to keep about 20% (6× for 603, 7× for 703).
+- **Completed students:** `Dataset403_Seed0PancreasST` (teacher 103) and `Dataset503_Seed0PancreasOrganST` (teacher 303), both 50 real × 5 + 997 pseudo on the identical pool. Real-case repeats are set per student to keep about 20% (6× for 603, 7× for 703, 5× for 803, 3× for 903).
 - **[Not used further since Dec 22; kept for reference] Redoing 503 with `pancreas_all/` (done Dec 21 as 603 and 703, `src/nnunet/run_603_703_seed0.sh`; trained Dec 20 20:35 to Dec 21 06:24, about 120 s per epoch with both running, CPU-bound):**
   - ~~303 must first predict the 149 new scans~~ Done Dec 20 (`__seg_addon/`, linked with the 997 in `__seg_all/`). Re-predicting 4 old scans (2 with lesions) on the same GPU gave identical lesion masks; margins differ by at most 0.64, and only far below the candidate threshold. `__seg/` was left untouched (file-listing md5 checked before and after).
   - 303 finds a lesion in 130 of the 149 (87%): A 59/71, B 57/64, E 14/14. Median lesion 5.9 cm³. Empty pancreas in 1 (AC4243402). The 19 with no lesion are listed in `logs/deep/pipeline/merlin_303_addon_pseudo_stats.csv` (lesion_cm3 = 0); keep them in self-training like the other misses.

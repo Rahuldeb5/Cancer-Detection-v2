@@ -353,6 +353,46 @@ The interpolated row was added on 2026-12-23 after a trial on 303/503 only, befo
 - In group A, all 141 scans that Task 1 matched on 303's own mask are kept, plus 2 through the +-5 mm floor.
 - In the kept scans, 283 components became 197. The report describes mainly the largest lesion, so some removed components in multi-lesion scans may be real.
 
+### How to rebuild the whole chain (303 -> 503 -> 803, 903)
+
+This is what was run for seed 0, in order. Run everything on `deep` from the repo root, in tmux, after `source src/nnunet/env.sh`. Use the scripts in `src/`: the older copies in `scripts/nnunet/` differ. `S` = seed digit, `N` = `nnUNetv2`. "Seed" means the 50-scan draw (`data/iid_train_labeled_seed{S}.csv`), not a training random seed.
+
+| # | step | script | output | time (seed 0) |
+|---|---|---|---|---|
+| 1 | lesion-only dataset, on the PC (it has the CTs) | `prepare_nnunet_raw.py --seed S --organs pancreas --workers 1` | `ct_canonical/`, `nnUNet_raw/Dataset1S3_*` | |
+| 2 | copy both to deep | rsync; image links are relative | | |
+| 3 | TotalSegmentator pancreas of the 50 CTs | `.venv_totalseg/bin/python src/totalseg/run_totalseg.py --input_dir N/ct_canonical --output_dir N/organ_masks/totalseg_2.18.0 --ids ...`, with `TOTALSEG_HOME_DIR=$PWD/totalseg_home` | `organ_masks/totalseg_2.18.0/masks/` | |
+| 4 | organ + lesion labels (2S3, dataset only) | `src/totalseg/build_organ_datasets.py --root N --masks <step 3 masks> --seed S --organs pancreas` | `Dataset2S3_*Organ` | |
+| 5 | flat 3-class version (3S3) | `src/totalseg/derive_multiclass_dataset.py --root N --seed S --organs pancreas` | `Dataset3S3_*OrganMC` | |
+| 6 | plan, preprocess, train 303, predict val | as in `scripts/nnunet/run_303_seed0.sh` (`nnUNetv2_plan_and_preprocess -d 303 -c 3d_fullres -np 1`, then `train_on_gpu.sh 303 1`) | 303 weights | 10 min + 5.5 h |
+| 7 | 303 predicts the 997 Merlin scans | `run_503_seed0.sh` step 1 (`predict_compact.py --lesion_channel 2 --save_seg --save_logit`) | `merlin_predictions/pancreas/Dataset303_*__seg/` | 9.5 h on 2 GPUs |
+| 8 | build, preprocess, train 503 | `run_503_seed0.sh` steps 2-6 | 503 weights | 1.8 h + 6.4 h |
+| 9 | filter the pseudo-masks | `filter_pseudo_masks.py --root N --out N/merlin_predictions/pancreas/Dataset303_report_filtered` | `neg/`, `negpos/`, `pool_negpos/`, manifest | minutes |
+| 10 | build, preprocess, check 803 and 903 | `run_803_903_seed0.sh prep` | both datasets | 40 min |
+| 11 | train both, predict val and test | `run_803_903_seed0.sh train` | weights, predictions | 10 h + 6.6 h |
+| 12 | 303 and 503 on the current test sets | `run_test_fixed_seed0.sh` (predicts, then `score_test.py`, `score_organ.py`) | `predictions/iid_test_fixed/` | about 3.3 h per model |
+| 13 | paired comparison | `eval_report_filtered.py score --root N --out <dir> -j 8`, then `compare --out <dir>` | `iid_test_comparison.{csv,md}` | 5 min per model, then 1 s |
+
+Shared by every draw, so not repeated: the 997 Merlin CTs (`merlin_pool/pancreas`), their TotalSegmentator masks (`organ_masks/totalseg_2.18.0_merlin_pancreas/masks`), the parsed reports (`data/merlin_pancreas_scan_fields.csv`), val and both test sets.
+
+**Fixed in the scripts for seed 0.** Everything from step 6 on needs its own copy or arguments for another draw:
+- Dataset names, IDs, `seed0` folders and log names in all `run_*_seed0.sh`, `filter_pseudo_masks.py` (503 raw folder, 303 predictions), `check_803_903.py` (`D`, `S503`, `T303`, the filter folder) and `eval_report_filtered.py` (`MODELS`, `NAMES`, `PAIRS`, `"303"` / `"503"` / `"803"` / `"903"` in `compare`, the `seed0` prediction paths and the report title).
+- **The real-scan repeats of the 903 dataset (x3) depend on how many scans the filter keeps.** Repeats = Merlin scans / 200, rounded, gives about 20% real (997 -> 5, 576 -> 3). It is set in two places: `run_803_903_seed0.sh` (`--repeat 3` and `REP=3`) and `check_803_903.py` (`rep`).
+- `check_803_903.py` fails if 303 left an empty pancreas on a C/D scan. With seed 0 there was none; another teacher may differ.
+- `scripts/nnunet/run_303_seed0.sh` calls the old `scripts/` copies, waits for unrelated predictions, and checks 303's plans against a preprocessed 203. Without 203, skip that check: 203 is only needed as a raw dataset.
+- `run_503_seed0.sh` steps 6-8 use the old test sets (`pancreas_lesion`, `pancreas_healthy110_s0`). Use `pancreas_lesion_all` and `pancreas_healthy200` instead. `run_test_fixed_seed0.sh` step 1 only links old seed-0 predictions.
+- `eval_report_filtered.py` compares against `score_test.py` only where a `per_case__*.csv` exists; without one it skips that check silently. 803 and 903 were not run through `score_test.py` or `score_organ.py`, so they have no organ Dice.
+
+**Same for every draw, don't re-tune:** the match rule, the gate and the matched-FP rule (docstrings of `filter_pseudo_masks.py` and `eval_report_filtered.py`).
+
+**Known traps:**
+- `deep` has the CTs (`ct_canonical/`) and TotalSegmentator masks of the seed-0 draw and the val CTs only. CTs for other draws must be copied from the PC (steps 1-2) and segmented (step 3).
+- Each student uses its own teacher's plans. The 303 plans were made from its own 50 scans, and **plans differ between draws**: patch 64x160x192 at 0.798 mm for seed 0, 80x128x192 at 0.817 mm for Dataset113. This conflicts with the "one shared plan" rule in CONTEXT.md; see the open point there.
+- Train all models that are compared on the 2080 Tis (GPU 0, 1).
+- Preprocessed files are links: 503 -> 303, 803 -> 303 and 503, 903 -> 303, 503 and 803. Keep all of them. Disk: about 66 GB for 503, 8 GB for 803, 4 GB for 903; 2.6 TB is free.
+- `logs/train_*_driver.log` is buffered and looks stuck. Follow `nnUNet_results/.../fold_all/training_log*.txt`.
+- Never edit a driver script while it runs.
+
 ### Checks passed before training
 
 Plans identical to 503's; same 50 real scans and labels; only lesion voxels changed; C/D scans have no lesion and a non-empty pancreas; re-preprocessed CTs identical to 503's; no scan ID shared with the 518 test or 60 val scans. Merlin was never checked for duplicates against AbdomenAtlas.
@@ -362,9 +402,9 @@ Plans identical to 503's; same 50 real scans and labels; only lesion voxels chan
 | what | path |
 |---|---|
 | filtered masks, manifest (deep) | `nnUNetv2/merlin_predictions/pancreas/Dataset303_report_filtered/` |
-| run log (deep) | `nnUNetv2/logs/run_803_903.log`, `train_{803,903}_driver.log`; tmux `t803` |
+| run log (deep) | `nnUNetv2/logs/run_803_903.log`, `train_{803,903}_driver.log`, `score_803_903.log` |
 | weights (only on deep) | `nnUNetv2/nnUNet_results/Dataset{803,903}_*/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_all/checkpoint_final.pth`; zips in `exports/` |
 | test predictions (deep) | `nnUNetv2/predictions/iid_test_fixed/seed0/<set>/Dataset{803,903}_*/`; per-scan scores in `.../seed0/exp503_report_filtered/` |
 | repo outputs | `outputs/exp503_report_filtered/`; logs in `logs/deep/pipeline/` and `logs/deep/nnunet_training/` |
 
-If it is interrupted, run `src/nnunet/run_803_903_seed0.sh train` again: it resumes. It trains, predicts val, then predicts the test sets. Scoring is separate: `src/nnunet/eval_report_filtered.py score`, then `compare`.
+If it is interrupted, run `src/nnunet/run_803_903_seed0.sh train` again: it resumes. It trains, predicts val, then predicts the test sets (finished 2026-12-23 12:07). Scoring is separate: `src/nnunet/eval_report_filtered.py score`, then `compare`.
