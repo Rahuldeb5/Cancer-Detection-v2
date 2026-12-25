@@ -1,6 +1,6 @@
 # CONTEXT.md — Report-Guided Pancreatic Lesion Segmentation
 
-Read this before writing any data-loading, training or evaluation code. Facts were checked against the repo and the `deep` server on 2026-12-19; the Merlin scan facts, the 303 add-on outputs and 603/703 on 2026-12-20 and 21; 803/903 on 2026-12-23.
+Read this before writing any data-loading, training or evaluation code. Facts were checked against the repo and the `deep` server on 2026-12-19; the Merlin scan facts, the 303 add-on outputs and 603/703 on 2026-12-20 and 21; 803/903 on 2026-12-23; seed 1 (313, 513) on 2026-12-25.
 
 - `[OPEN]` = a decision or task still to do. `[UNVERIFIED]` = not supported by anything in the repo or on deep.
 - Task history: `notes/project_summary/tasks.csv`. Raw logs: `logs/README.md`. Training code: `src/README.md`.
@@ -37,7 +37,7 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 
 ---
 
-## Current State (Dec 23, 2026)
+## Current State (Dec 25, 2026)
 
 > **Active pancreas model: `503`** (decided Dec 22). Continue with `Dataset503_Seed0PancreasOrganST`. **Ignore 603 and 703**: don't build on them, compare against them or include them in new runs. Their files are kept.
 >
@@ -58,15 +58,17 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 
 803 and 903 sit in the same folders under `Dataset803_Seed0PancreasOrganSTNeg` and `Dataset903_Seed0PancreasOrganSTNegPos` (weights only on deep; scores in `outputs/exp503_report_filtered/`). 603 and 703 sit there too, under `Dataset603_Seed0PancreasOrganSTAll` and `Dataset703_Seed0PancreasOrganSTSolid`.
 
+**Seed 1 rerun (started Dec 23; 313 and 513 done, 813 and 913 in progress):** the same chain on the seed 1 draw (50 other scans), as 313, 513, 813 and 913. Results: "Pancreas test results, seed 1" below. Method, files and open points: `docs/handoff_log.md`, Task 3.
+
 **Dataset IDs:** `Dataset{type}{seed}{organ}`, with organ 1 = kidney, 2 = liver, 3 = pancreas. Everything so far is $N$ = 50 per organ.
 
 | type | model | trained |
 |---|---|---|
 | 1xx | lesion only, 2-class softmax | 101, 102, 103, 111. 112 and 113 stopped near epoch 40 |
 | 2xx | organ + lesion, **region-based** (nested) | 201, 202, 203 |
-| 3xx | organ + lesion, **flat 3-class softmax** | 303 |
+| 3xx | organ + lesion, **flat 3-class softmax** | 303, 313 |
 | 4xx | student of 1xx | 403 (teacher 103) |
-| 5xx | student of 3xx | **503** (teacher 303), **the active model** |
+| 5xx | student of 3xx | **503** (teacher 303), **the active model**; 513 (teacher 313) |
 | 6xx | student of 3xx on `pancreas_all/` (1,146 Merlin) | 603 (teacher 303), Dec 21. **Not used further** |
 | 7xx | as 6xx, solid-lesion scans repeated (report-chosen) | 703 (teacher 303), Dec 21. **Not used further** |
 | 8xx | as 5xx, lesions wiped on Merlin C/D scans ("503-neg-only") | 803 (teacher 303), Dec 23. Fails the task 2 gate |
@@ -83,13 +85,26 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 | 503 | 0.241 | **0.234** | 0.236 / 0.233 | **199/318 (63%)** | 0.51 | 61.5% | 0.47 | 0.768 / 0.810 |
 | 603 | 0.228 | 0.223 | 0.220 / 0.225 | 192/318 (60%) | 0.42 | 67.5% | 0.35 | 0.771 / 0.810 |
 | 703 | 0.200 | 0.233 | 0.232 / 0.234 | 185/318 (58%) | 0.44 | 68.5% | 0.39 | 0.771 / 0.811 |
-| 803 (Dec 23) | 0.216 | 0.230 | — | 197/318 (62%) | 0.41 | 70.5% | 0.39 | not scored |
-| 903 (Dec 23) | 0.185 | 0.215 | — | 181/318 (57%) | 0.29 | 82.0% | 0.20 | not scored |
+| 803 (Dec 23) | 0.216 | 0.230 | — | 197/318 (62%) | 0.41 | 70.5% | 0.39 | 0.766 / 0.810 |
+| 903 (Dec 23) | 0.185 | 0.215 | — | 181/318 (57%) | 0.29 | 82.0% | 0.20 | 0.772 / 0.811 |
 
 - **Paired vs 503 (bootstrap, fixed sets):** 603 Dice −0.011 [−0.020, −0.002] p = 0.02; 703 Dice −0.001 [−0.011, +0.009] p = 0.85. Healthy no-false-alarm rate: 603 +6.0 points (p = 0.07), 703 +7.0 points [+1.0, +13.0] (p = 0.03). FP per healthy scan: 603 −0.11 (p = 0.007), 703 −0.08 (p = 0.05). 303 vs 503: Dice −0.039 (p < 0.001), healthy +23 points (p < 0.001).
 - **Reading:** 703 ties 503 on Dice and trades about 14 fewer detected lesion scans for about 14 more clean healthy scans; 603 is slightly worse than 503 on Dice. Organ Dice is the same for 303/503/603/703. On the 209 supplement, 103 beats 303 on Dice (0.198 vs 0.187, n.s.), unlike on the original 109.
 - Where: deep `nnUNetv2/predictions/iid_test_fixed/seed0/<set>/{results.csv (vs 103), results_vs503.csv, per_case__*.csv}` and `organ_dice/<set>/`; repo copies in `outputs/iid_test_fixed_seed0/`; logs in `logs/deep/test_fixed/` (driver `src/nnunet/run_test_fixed_seed0.sh`). 103/303/503 predictions on the 109 old lesion and 109 old healthy scans were reused by hard link (unchanged scans); everything else was predicted fresh on deep GPUs 0+1.
 - 203 and 403 were not re-run; their test numbers below are on the old sets only. The `input` column of `results.csv` shows "?" for 603/703 (no description in `score_test.py`), cosmetic.
+
+- **803 and 903 organ Dice (scored Dec 23):** in `outputs/iid_test_fixed_seed0/organ_dice_803_903/`. Against 303, only 903 on healthy scans differs (+0.008, p = 0.005).
+
+**Pancreas test results, seed 1** (same test sets and scorers; 313 and 513 scored Dec 24 and 25):
+
+| model | val Dice | test Dice (318) | Dice 109 / 209 | lesion scans detected | FP lesions per lesion scan | healthy scans with no false alarm (200) | FP lesions per healthy scan | organ Dice lesion / healthy |
+|---|---|---|---|---|---|---|---|---|
+| 313 | 0.239 | 0.161 | 0.133 / 0.175 | 170/318 (53%) | 0.28 | 83.5% | 0.20 | 0.775 / 0.802 |
+| 513 | 0.237 | 0.195 | 0.171 / 0.208 | 198/318 (62%) | 0.39 | 61.5% | 0.49 | 0.774 / 0.812 |
+
+- **The self-training effect repeats.** 513 vs 313: Dice +0.035 [+0.021, +0.048], detection +28 scans (p < 0.001), healthy no-false-alarm −22 points (p < 0.001). Seed 0 (503 vs 303): +0.039, +39 scans, −23 points.
+- **Seed 1 outlines lesions less well.** 513 vs 503: Dice −0.039 [−0.064, −0.014]; detection (198 vs 199) and clean healthy scans (123 vs 123) are the same. 313 vs 303: Dice −0.035 [−0.062, −0.008], but rank test p = 0.07.
+- Where: `outputs/iid_test_fixed_seed1/`, `figures/test_{313,513}_detailed_results.png`, `figures/test_comparison_313_513.png`; deep `predictions/iid_test_fixed/seed1/`.
 
 **Earlier results on the pre-fix sets** (val = 16 lesion + 4 healthy; test = 110 lesion + 110 healthy, before the Dec 20 fixes; superseded by the table above):
 
@@ -112,7 +127,7 @@ Read this before writing any data-loading, training or evaluation code. Facts we
 
 **Not done:**
 - our report-guided method, the R-Super baseline, and $N$ = 10 and 25
-- seed 1 liver and pancreas, and all of seed 2
+- seed 1 813 and 913 (in progress), seed 1 liver, and all of seed 2
 - kidney and liver test evaluation and self-training
 
 ---

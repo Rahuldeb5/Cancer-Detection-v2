@@ -29,7 +29,11 @@ INPUTS = {"1": "CT -> lesion (2-class softmax)",
           "4": "CT -> lesion (2-class softmax); real x5 + teacher pseudo-labels",
           "2": "CT -> organ+lesion; region-based sigmoid (TotalSegmentator organ label)",
           "3": "CT -> organ+lesion; 3-class softmax (TotalSegmentator organ label)",
-          "5": "CT -> organ+lesion; 3-class softmax; real x5 + 303 pseudo-labels (organ+lesion)"}
+          "5": "CT -> organ+lesion; 3-class softmax; real x5 + teacher (3x3) pseudo-labels (organ+lesion)",
+          "6": "CT -> organ+lesion; 3-class softmax; real x6 + teacher (3x3) pseudo-labels on pancreas_all (1,146)",
+          "7": "CT -> organ+lesion; 3-class softmax; real x7 + teacher (3x3) pseudo-labels on pancreas_all, 239 solid x2 (report-chosen)",
+          "8": "CT -> organ+lesion; 3-class softmax; real x5 + teacher (3x3) pseudo-labels, lesions wiped on scans without a reported lesion",
+          "9": "CT -> organ+lesion; 3-class softmax; real repeated to ~20% + teacher (3x3) pseudo-labels, only report-matched lesions kept"}
 B = 10000
 
 
@@ -99,6 +103,7 @@ def main():
     ap.add_argument("--set_dir", type=Path, required=True)
     ap.add_argument("--pred_dir", type=Path, required=True)
     ap.add_argument("--reference", default="Dataset103", help="model folder prefix for the paired comparison")
+    ap.add_argument("--reference2", help="also write results_vs<ID>.csv against this model (e.g. Dataset513)")
     ap.add_argument("--min-lesion-cm3", type=float, default=0.1)
     args = ap.parse_args()
     rows = list(csv.DictReader(open(args.set_dir / "test.csv")))
@@ -121,21 +126,25 @@ def main():
         per[mdir.name] = pc
         print(f"scored {mdir.name}", flush=True)
 
-    ref_name = next((m for m in per if m.startswith(args.reference)), None)
-    ref = {r["BDMAP ID"]: r for r in per[ref_name]} if ref_name else None
-    out = []
-    for m, pc in per.items():
-        rng = np.random.default_rng(0)
-        s = summarise(pc, meta, None if m == ref_name else ref, rng)
-        out.append({"model": m, "input": INPUTS.get(m[len("Dataset")], "?"), **s})
-        print(m, s, flush=True)
-    if out:
-        keys = list(dict.fromkeys(k for o in out for k in o))
-        with open(args.pred_dir / "results.csv", "w", newline="") as fh:
-            w = csv.DictWriter(fh, fieldnames=keys, restval="")
-            w.writeheader()
-            w.writerows(out)
-        print(f"wrote {args.pred_dir / 'results.csv'} (reference: {ref_name})")
+    refs = [(args.reference, "results.csv")]
+    if args.reference2:
+        refs.append((args.reference2, f"results_vs{args.reference2[len('Dataset'):]}.csv"))
+    for reference, name in refs:
+        ref_name = next((m for m in per if m.startswith(reference)), None)
+        ref = {r["BDMAP ID"]: r for r in per[ref_name]} if ref_name else None
+        out = []
+        for m, pc in per.items():
+            rng = np.random.default_rng(0)
+            s = summarise(pc, meta, None if m == ref_name else ref, rng)
+            out.append({"model": m, "input": INPUTS.get(m[len("Dataset")], "?"), **s})
+            print(m, s, flush=True)
+        if out:
+            keys = list(dict.fromkeys(k for o in out for k in o))
+            with open(args.pred_dir / name, "w", newline="") as fh:
+                w = csv.DictWriter(fh, fieldnames=keys, restval="")
+                w.writeheader()
+                w.writerows(out)
+            print(f"wrote {args.pred_dir / name} (reference: {ref_name})")
 
 
 if __name__ == "__main__":

@@ -11,6 +11,8 @@ Match rule (Task 1's, src/audit; fixed 2026-12-22 before training, never tuned o
   A report with only one of the two fields is checked on that field; with neither, the scan is left out.
 Removed lesion voxels become 1 inside the TotalSegmentator pancreas and 0 elsewhere. All other voxels stay untouched.
 
+With --seed 1 the same is done with 313 (teacher), 513, 813 and 913; manifest columns are named after them.
+
 Output: <out>/neg/<id>_seg.nii.gz (997), <out>/negpos/<id>_seg.nii.gz (kept scans; unchanged masks are links to 303's files),
         <out>/pool_negpos/<id>_0000.nii.gz (links), <out>/changed_{neg,negpos}.txt, <out>/merlin_filter_manifest.csv
 """
@@ -29,6 +31,13 @@ from scipy.spatial import cKDTree
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "audit"))
 from audit_tables import SEG, segs  # noqa: E402
 from candidate_features import DILATE_MM, MIN_PANCREAS_CM3, axial_diameter, organ_points, subsegments  # noqa: E402
+
+
+SEED = 0  # labelled draw, set by --seed before the workers are forked
+
+
+def mid(kind):  # model ID of this draw: mid(3) = 303 (seed 0) or 313 (seed 1)
+    return f"{kind}{SEED}3"
 
 
 def size_tol(size):
@@ -56,7 +65,8 @@ def one(job):
     n = int(les.sum())
     r = dict(study_id=sid, pool_group=group, report_size_mm=size, report_location=loc, status="", reason="",
              components_before=0, components_after=0, lesion_vox_before=n, lesion_vox_after=0,
-             removed_vox_to_pancreas=0, removed_vox_to_background=0, pancreas_vox_303=int((a == 1).sum()),
+             removed_vox_to_pancreas=0, removed_vox_to_background=0,
+             **{f"pancreas_vox_{mid(3)}": int((a == 1).sum())},
              voxel_cm3=float(np.prod(sp)) / 1000, changed_neg=0, changed_negpos=0)
     pos = group[0] in "AB"
     cc = np.zeros(0)
@@ -139,9 +149,13 @@ def main():
     ap.add_argument("--fields", type=Path, default=Path("data/merlin_pancreas_scan_fields.csv"))
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("-j", type=int, default=6)
+    ap.add_argument("--seed", type=int, default=0)
     a = ap.parse_args()
-    raw = a.root / "nnUNet_raw/Dataset503_Seed0PancreasOrganST"
-    src = a.root / "merlin_predictions/pancreas/Dataset303_Seed0PancreasOrganMC__nnUNetTrainer_250epochs__seg"
+    global SEED
+    SEED = a.seed
+    t3, i8, i9 = f"pancreas_vox_{mid(3)}", f"in_{mid(8)}", f"in_{mid(9)}"
+    raw = a.root / f"nnUNet_raw/Dataset{mid(5)}_Seed{SEED}PancreasOrganST"
+    src = a.root / f"merlin_predictions/pancreas/Dataset{mid(3)}_Seed{SEED}PancreasOrganMC__nnUNetTrainer_250epochs__seg"
     ts = a.root / "organ_masks/totalseg_2.18.0_merlin_pancreas/masks"
     ids = (raw / "pseudo_ids.txt").read_text().split()
     f = pd.read_csv(a.fields).set_index("study_id").loc[ids]
@@ -153,12 +167,12 @@ def main():
              src / f"{i}_seg.nii.gz", ts / f"{i}.nii.gz", a.out) for i in ids]
     with ProcessPoolExecutor(a.j) as ex:
         m = pd.DataFrame(list(ex.map(one, jobs, chunksize=4)))
-    m["in_803"], m["in_903"] = 1, m.status.isin(["kept_pos", "kept_neg_wiped"]).astype(int)
+    m[i8], m[i9] = 1, m.status.isin(["kept_pos", "kept_neg_wiped"]).astype(int)
     for c in ("before", "after"):
         m[f"lesion_cm3_{c}"] = (m[f"lesion_vox_{c}"] * m.voxel_cm3).round(4)
     m.to_csv(a.out / "merlin_filter_manifest.csv", index=False)
     pool = a.root / "merlin_pool/pancreas"
-    for i in m.study_id[m.in_903 == 1]:
+    for i in m.study_id[m[i9] == 1]:
         link(pool / f"{i}_0000.nii.gz", a.out / "pool_negpos" / f"{i}_0000.nii.gz")
     for k in ("neg", "negpos"):
         (a.out / f"changed_{k}.txt").write_text("\n".join(m.study_id[m[f"changed_{k}"] == 1]) + "\n")
@@ -174,8 +188,8 @@ def main():
           f"{k.lesion_cm3_before.sum():.0f} -> {k.lesion_cm3_after.sum():.0f} cm3, {k.changed_negpos.sum()} masks changed")
     print(f"C/D: {neg.changed_neg.sum()} masks wiped, {neg.lesion_cm3_before.sum():.0f} cm3; voxels to pancreas "
           f"{neg.removed_vox_to_pancreas.sum()}, to background {neg.removed_vox_to_background.sum()}; "
-          f"empty pancreas label: {neg.study_id[neg.pancreas_vox_303 == 0].tolist()}")
-    print(f"803: {m.in_803.sum()} Merlin scans; 903: {m.in_903.sum()}")
+          f"empty pancreas label: {neg.study_id[neg[t3] == 0].tolist()}")
+    print(f"{mid(8)}: {m[i8].sum()} Merlin scans; {mid(9)}: {m[i9].sum()}")
 
 
 if __name__ == "__main__":

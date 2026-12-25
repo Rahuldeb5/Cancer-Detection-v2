@@ -381,7 +381,7 @@ Shared by every draw, so not repeated: the 997 Merlin CTs (`merlin_pool/pancreas
 - `check_803_903.py` fails if 303 left an empty pancreas on a C/D scan. With seed 0 there was none; another teacher may differ.
 - `scripts/nnunet/run_303_seed0.sh` calls the old `scripts/` copies, waits for unrelated predictions, and checks 303's plans against a preprocessed 203. Without 203, skip that check: 203 is only needed as a raw dataset.
 - `run_503_seed0.sh` steps 6-8 use the old test sets (`pancreas_lesion`, `pancreas_healthy110_s0`). Use `pancreas_lesion_all` and `pancreas_healthy200` instead. `run_test_fixed_seed0.sh` step 1 only links old seed-0 predictions.
-- `eval_report_filtered.py` compares against `score_test.py` only where a `per_case__*.csv` exists; without one it skips that check silently. 803 and 903 were not run through `score_test.py` or `score_organ.py`, so they have no organ Dice.
+- `eval_report_filtered.py` compares against `score_test.py` only where a `per_case__*.csv` exists; without one it skips that check silently. 803 and 903 were not run through `score_test.py` or `score_organ.py`, so they had no organ Dice until 2026-12-23 (`outputs/iid_test_fixed_seed0/organ_dice_803_903/`).
 
 **Same for every draw, don't re-tune:** the match rule, the gate and the matched-FP rule (docstrings of `filter_pseudo_masks.py` and `eval_report_filtered.py`).
 
@@ -408,3 +408,40 @@ Plans identical to 503's; same 50 real scans and labels; only lesion voxels chan
 | repo outputs | `outputs/exp503_report_filtered/`; logs in `logs/deep/pipeline/` and `logs/deep/nnunet_training/` |
 
 If it is interrupted, run `src/nnunet/run_803_903_seed0.sh train` again: it resumes. It trains, predicts val, then predicts the test sets (finished 2026-12-23 12:07). Scoring is separate: `src/nnunet/eval_report_filtered.py score`, then `compare`.
+
+## Task 3: the pancreas chain on seed 1 (313, 513, 813, 913) (2026-12-23, in progress)
+
+The seed 0 chain 303 -> 503 -> 803/903, repeated with the 50 scans of the seed 1 draw. They share no scan with seed 0, val or the test sets. **Status 2026-12-25: 313 and 513 trained and tested; 813 and 913 not trained yet.**
+
+### Results so far (318 lesion + 200 healthy scans)
+
+| | 303 | 503 | 313 | 513 |
+|---|---|---|---|---|
+| test Dice | 0.196 | 0.234 | 0.161 | 0.195 |
+| lesion scans detected | 160 | 199 | 170 | 198 |
+| healthy scans with no false alarm | 84.5% | 61.5% | 83.5% | 61.5% |
+| false lesions per healthy scan | 0.16 | 0.47 | 0.20 | 0.49 |
+
+513 improves on 313 as 503 did on 303: more lesions found and better Dice, but many more false alarms. Paired tests are in CONTEXT.md.
+
+### Differences from seed 0
+
+- **Plans:** 313 and its students use 303's plans (patch 64x160x192), not plans made from the seed 1 scans, so that the draws differ only in their scans. This includes seed 0's CT intensity statistics.
+- **`AC421542f` (group D) `[DECISION NEEDED]`:** 313 finds no pancreas on it, and `check_803_903.py` stops on that. 303 marked 0.19 cm3; TotalSegmentator finds 4.5 cm3. Keep it as is (closest to seed 0) or leave it out of 813 and 913.
+- **TotalSegmentator on Merlin is not fully shared between draws.** The masks only covered scans where 303 predicted a lesion. 313 predicts one on 31 other scans; those masks, and `AC421542f`, were added on 2026-12-24 (`organ_masks/run_seed1_totalseg_merlin.sh` on deep). A new teacher needs the same check before `filter_pseudo_masks.py`.
+- 313 predicts a lesion in A 245/499, B 56/100, C 85/299, D 41/99 (303: 265, 49, 69, 44).
+
+### How to run it
+
+`src/nnunet/run_seed1.sh all` on deep, in tmux. Finished stages are skipped and training resumes, so after a stop run the same command again. The filter, check and evaluation scripts take `--seed` (default 0). `scripts/make_test_tables.py --seed 1 --models 313 513 --detail 513 --highlight 513` makes the figures, after copying the scores from deep.
+
+### Where things are
+
+| what | path |
+|---|---|
+| weights (deep) | `nnUNetv2/nnUNet_results/Dataset{313_Seed1PancreasOrganMC,513_Seed1PancreasOrganST}/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_all/checkpoint_final.pth` |
+| Merlin predictions of 313 (deep) | `nnUNetv2/merlin_predictions/pancreas/Dataset313_Seed1PancreasOrganMC__nnUNetTrainer_250epochs__seg/` |
+| val and test predictions (deep) | `nnUNetv2/predictions/iid_train_val/seed1/`, `nnUNetv2/predictions/iid_test_fixed/seed1/` |
+| scores (repo) | `outputs/iid_test_fixed_seed1/` |
+| figures | `figures/test_{313,513}_detailed_results.png`, `figures/test_comparison_313_513.png` |
+| logs | deep `nnUNetv2/logs/seed1/`; copies in `logs/deep/seed1/` |

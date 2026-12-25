@@ -18,6 +18,7 @@ Rules, fixed 2026-12-22 before 803/903 were trained:
   * gate: clean rate >= 80 % and FP/healthy <= 0.20; detection rate above 303 with p < 0.05; detection rate at matched FP above
     503's (point estimate; p shown). 903 vs 803: higher detection rate at matched FP, and no 10-20 mm regression (the 95 % CI
     of the change in detection rate or Dice is not entirely below 0).
+With --seed 1 the same comparison and rules apply to 313, 513, 813 and 913.
 """
 import argparse
 import sys
@@ -31,10 +32,19 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from eval_val import components, score_case  # noqa: E402
 
-MODELS = {"303": "Dataset303_Seed0PancreasOrganMC", "503": "Dataset503_Seed0PancreasOrganST",
-          "803": "Dataset803_Seed0PancreasOrganSTNeg", "903": "Dataset903_Seed0PancreasOrganSTNegPos"}
-NAMES = {"303": "303", "503": "503", "803": "503-neg-only (803)", "903": "503-neg+pos (903)"}
-PAIRS = [("503", "303"), ("803", "303"), ("803", "503"), ("903", "303"), ("903", "503"), ("903", "803")]
+M3, M5, M8, M9 = "303", "503", "803", "903"  # setup() renames these for another labelled draw
+
+
+def setup(seed):
+    global SEED, M3, M5, M8, M9, MODELS, NAMES, PAIRS
+    SEED = seed
+    M3, M5, M8, M9 = (f"{k}{seed}3" for k in (3, 5, 8, 9))
+    MODELS = {M3: f"Dataset{M3}_Seed{seed}PancreasOrganMC", M5: f"Dataset{M5}_Seed{seed}PancreasOrganST",
+              M8: f"Dataset{M8}_Seed{seed}PancreasOrganSTNeg", M9: f"Dataset{M9}_Seed{seed}PancreasOrganSTNegPos"}
+    NAMES = {M3: M3, M5: M5, M8: f"{M5}-neg-only ({M8})", M9: f"{M5}-neg+pos ({M9})"}
+    PAIRS = [(M5, M3), (M8, M3), (M8, M5), (M9, M3), (M9, M5), (M9, M8)]
+
+
 SETS = ("pancreas_lesion_all", "pancreas_healthy200")
 SIZES = [("<10 mm", 0, 10), ("10-20 mm", 10, 20), ("20-40 mm", 20, 40), (">=40 mm", 40, 1e9)]
 P = np.r_[0.01, 0.02, 0.03, np.arange(0.05, 0.951, 0.025), 0.96, 0.97, 0.98, 0.985, 0.99, 0.995, 1.0]
@@ -83,7 +93,7 @@ def score(a):
             for _, x in pd.read_csv(a.root / f"test_set/{s}/test.csv").iterrows():
                 i = x["BDMAP ID"]
                 meta[i] = (s, 10 * x["largest diameter (cm)"])
-                jobs.append((model, i, a.root / f"predictions/iid_test_fixed/seed0/{s}/{MODELS[model]}__nnUNetTrainer_250epochs",
+                jobs.append((model, i, a.root / f"predictions/iid_test_fixed/seed{SEED}/{s}/{MODELS[model]}__nnUNetTrainer_250epochs",
                              a.root / f"test_set/{s}/labels/{i}.nii.gz"))
         assert len(jobs) == len(meta) == 518
         with ProcessPoolExecutor(a.j) as ex:
@@ -92,7 +102,7 @@ def score(a):
         d["set"], d["diameter_mm"] = [meta[i][0] for i in d.id], [round(meta[i][1], 1) for i in d.id]
         pd.DataFrame([x for _, s in res for x in s], columns=["model", "id", "level", "fp", "found"]).to_csv(a.out / f"sweep_{model}.csv", index=False)
         for s in SETS:  # must reproduce score_test.py's saved per-case results
-            f = a.root / f"predictions/iid_test_fixed/seed0/{s}/per_case__{MODELS[model]}__nnUNetTrainer_250epochs.csv"
+            f = a.root / f"predictions/iid_test_fixed/seed{SEED}/{s}/per_case__{MODELS[model]}__nnUNetTrainer_250epochs.csv"
             if f.exists():
                 o, n = pd.read_csv(f).set_index("BDMAP ID"), d[d.set == s].set_index("id")
                 c = ["dice", "gt_lesions", "gt_lesions_found", "pred_lesions", "false_pos_lesions"]
@@ -105,16 +115,16 @@ def score(a):
 def compare(a):
     ps = {m: pd.read_csv(a.out / f"per_scan_{m}.csv").set_index("id") for m in MODELS}
     sw = {m: pd.read_csv(a.out / f"sweep_{m}.csv") for m in MODELS}
-    L = ps["303"].index[ps["303"].set == SETS[0]]
-    H = ps["303"].index[ps["303"].set == SETS[1]]
+    L = ps[M3].index[ps[M3].set == SETS[0]]
+    H = ps[M3].index[ps[M3].set == SETS[1]]
     assert len(L) == 318 and len(H) == 200
     rng = np.random.default_rng(42)
     # resample weights (row 0 = the original sample): counts of each scan
     draw = lambda n: np.vstack([np.ones(n), [np.bincount(x, minlength=n) for x in rng.integers(0, n, (B, n))]]).astype(np.float32)
     wl, wh = draw(len(L)), draw(len(H))
-    diam, ngt = ps["303"].diameter_mm[L].to_numpy(), ps["303"].gt_lesions[L].to_numpy(float)
+    diam, ngt = ps[M3].diameter_mm[L].to_numpy(), ps[M3].gt_lesions[L].to_numpy(float)
     avg = lambda w, x, k=None: (w[:, k] @ x[k] / w[:, k].sum(1)) if k is not None else w @ x / w.sum(1)
-    cap = avg(wh, ps["303"].false_pos_lesions[H].to_numpy(float))
+    cap = avg(wh, ps[M3].false_pos_lesions[H].to_numpy(float))
     V, thr = {}, {}
     for m in MODELS:
         d = ps[m]
@@ -131,7 +141,7 @@ def compare(a):
         f = sw[m].pivot(index="id", columns="level", values="fp")
         g = sw[m].pivot(index="id", columns="level", values="found")
         lev = f.columns.to_numpy()
-        if m == "303":
+        if m == M3:
             s1, s2, thr[m] = v["lesion-scan detection rate"], v["lesion-level sensitivity"], "argmax"
             i1, i2 = s1, s2
         else:
@@ -150,15 +160,15 @@ def compare(a):
             u = np.where((hi > lo) & (gap > 1e-9), (cap - FPz[r, hi]) / np.where(gap > 1e-9, gap, 1), 0).clip(0, 1)
             i1, i2 = (S[r, hi] + u * (S[r, lo] - S[r, hi]) for S in (S1, S2))
             thr[m] = f"P >= {lev[t[0]] / 255:.3f}, FP/healthy {FP[0, t[0]]:.3f}"
-        v["detection rate at 303's FP/healthy"], v["lesion-level sensitivity at 303's FP/healthy"] = s1, s2
-        v["detection rate at 303's FP/healthy, interpolated"] = i1
-        v["lesion-level sensitivity at 303's FP/healthy, interpolated"] = i2
+        v[f"detection rate at {M3}'s FP/healthy"], v[f"lesion-level sensitivity at {M3}'s FP/healthy"] = s1, s2
+        v[f"detection rate at {M3}'s FP/healthy, interpolated"] = i1
+        v[f"lesion-level sensitivity at {M3}'s FP/healthy, interpolated"] = i2
         V[m] = v
     pct = lambda k: "Dice" not in k and not k.startswith("FP")
     fmt = lambda k, x: f"{100 * x:.1f}%" if pct(k) else f"{x:.3f}"
     dfm = lambda k, x: f"{100 * x:+.1f}" if pct(k) else f"{x:+.3f}"
     rows, delta = [], {}
-    for k in V["303"]:
+    for k in V[M3]:
         r = {"metric": k}
         for m in MODELS:
             x = V[m][k]
@@ -175,30 +185,30 @@ def compare(a):
     t = pd.DataFrame(rows)
     t.to_csv(a.out / "iid_test_comparison.csv", index=False)
     pt = lambda m, k: float(V[m][k][0])
-    mk, dk = "detection rate at 303's FP/healthy", "lesion-scan detection rate"
+    mk, dk = f"detection rate at {M3}'s FP/healthy", "lesion-scan detection rate"
     out = []
-    for m in ("803", "903"):
+    for m in (M8, M9):
         g1 = pt(m, "healthy clean rate") >= 0.8 and pt(m, "FP / healthy scan") <= 0.2
-        d1, d2 = delta[dk, m, "303"], delta[mk, m, "503"]
+        d1, d2 = delta[dk, m, M3], delta[mk, m, M5]
         g2, g3 = d1[0] > 0 and d1[3] < 0.05, d2[0] > 0
         yn = lambda x: "pass" if x else "FAIL"
         out += [f"{NAMES[m]}: {'PASS' if g1 and g2 and g3 else 'FAIL'}",
                 f"  specificity: clean {pt(m, 'healthy clean rate'):.1%}, FP/healthy {pt(m, 'FP / healthy scan'):.3f} -> {yn(g1)}",
-                f"  detection vs 303: {100 * d1[0]:+.1f} points, p={d1[3]:.4f} -> {yn(g2)}",
-                f"  detection vs 503 at matched FP: {100 * d2[0]:+.1f} points, p={d2[3]:.4f} -> {yn(g3)}"]
-    small = [k for k in V["303"] if ", 10-20 mm" in k]
-    reg = [k for k in small if delta[k, "903", "803"][2] < 0]
-    d = delta[mk, "903", "803"]
-    out.append(f"903 vs 803: matched-FP detection {100 * d[0]:+.1f} points, p={d[3]:.4f}; 10-20 mm regression: {reg or 'none'} -> "
-               f"{'903 is better' if d[0] > 0 and not reg else '903 is not better'}")
-    ik = "detection rate at 303's FP/healthy, interpolated"
+                f"  detection vs {M3}: {100 * d1[0]:+.1f} points, p={d1[3]:.4f} -> {yn(g2)}",
+                f"  detection vs {M5} at matched FP: {100 * d2[0]:+.1f} points, p={d2[3]:.4f} -> {yn(g3)}"]
+    small = [k for k in V[M3] if ", 10-20 mm" in k]
+    reg = [k for k in small if delta[k, M9, M8][2] < 0]
+    d = delta[mk, M9, M8]
+    out.append(f"{M9} vs {M8}: matched-FP detection {100 * d[0]:+.1f} points, p={d[3]:.4f}; 10-20 mm regression: {reg or 'none'} -> "
+               f"{f'{M9} is better' if d[0] > 0 and not reg else f'{M9} is not better'}")
+    ik = f"detection rate at {M3}'s FP/healthy, interpolated"
     out.append("supplementary, matched-FP detection interpolated (not in the gate): " + "; ".join(
         f"{p} - {q} {100 * delta[ik, p, q][0]:+.1f}, p={delta[ik, p, q][3]:.4f}" for p, q in PAIRS))
     verdict = "\n".join(out)
     md = lambda df: "\n".join("| " + " | ".join(x) + " |" for x in [list(df.columns), ["---"] * df.shape[1], *df.astype(str).values.tolist()])
     n = list(NAMES.values())
     (a.out / "iid_test_comparison.md").write_text(
-        "# 303 vs 503 vs report-filtered students (seed 0)\n\nImage-only, 318 lesion scans (`pancreas_lesion_all`) and 200 healthy scans "
+        f"# {M3} vs {M5} vs report-filtered students (seed {SEED})\n\nImage-only, 318 lesion scans (`pancreas_lesion_all`) and 200 healthy scans "
         "(`pancreas_healthy200`). 95% CIs and p-values: 10,000 paired bootstrap resamples, seed 42, not corrected for multiple comparisons.\n\n"
         f"## Gate\n\n```\n{verdict}\n```\n\n## Metrics\n\n{md(t[['metric', *n]])}\n\n"
         f"Thresholds for matched FP: {'; '.join(f'{NAMES[m]} {x}' for m, x in thr.items())}\n\n"
@@ -212,7 +222,11 @@ if __name__ == "__main__":
     ap.add_argument("step", choices=["score", "compare"])
     ap.add_argument("--root", type=Path)
     ap.add_argument("--out", type=Path, required=True)
-    ap.add_argument("--models", nargs="+", default=list(MODELS), choices=list(MODELS))
+    ap.add_argument("--models", nargs="+", help="default: all four")
+    ap.add_argument("--seed", type=int, default=0, help="labelled draw")
     ap.add_argument("-j", type=int, default=6)
     a = ap.parse_args()
+    setup(a.seed)
+    a.models = a.models or list(MODELS)
+    assert set(a.models) <= set(MODELS), a.models
     {"score": score, "compare": compare}[a.step](a)

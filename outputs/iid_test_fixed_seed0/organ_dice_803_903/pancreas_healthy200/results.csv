@@ -1,0 +1,4 @@
+model,"organ Dice, mean [95% CI] (n=200)","organ Dice, median","organ Dice, min",scans with organ Dice < 0.5,"organ Dice, lesion scans (n=0)","organ Dice, healthy scans (n=200)","organ Dice diff vs 303 [95% CI], p"
+303,"0.804 [0.780, 0.824]",0.862,0.017,14/200,,0.804,
+803,"0.810 [0.788, 0.830]",0.860,0.027,11/200,,0.810,"+0.007 [-0.001, +0.014], p=0.1014"
+903,"0.811 [0.789, 0.831]",0.858,0.006,9/200,,0.811,"+0.008 [+0.002, +0.014], p=0.0054"

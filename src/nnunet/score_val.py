@@ -27,11 +27,11 @@ INPUTS = {"1": "CT -> lesion (2-class softmax)",
           "4": "CT -> lesion (2-class softmax); real x5 + teacher pseudo-labels",
           "2": "CT -> organ+lesion; region-based sigmoid (TotalSegmentator organ label)",
           "3": "CT -> organ+lesion; 3-class softmax (TotalSegmentator organ label)",
-          "5": "CT -> organ+lesion; 3-class softmax; real x5 + 303 pseudo-labels (organ+lesion)",
-          "6": "CT -> organ+lesion; 3-class softmax; real x6 + 303 pseudo-labels on pancreas_all (1,146)",
-          "7": "CT -> organ+lesion; 3-class softmax; real x7 + 303 pseudo-labels on pancreas_all, 239 solid x2 (report-chosen)",
-          "8": "CT -> organ+lesion; 3-class softmax; real x5 + 303 pseudo-labels, lesions wiped on scans without a reported lesion",
-          "9": "CT -> organ+lesion; 3-class softmax; real x3 + 303 pseudo-labels, only report-matched lesions kept"}
+          "5": "CT -> organ+lesion; 3-class softmax; real x5 + teacher (3x3) pseudo-labels (organ+lesion)",
+          "6": "CT -> organ+lesion; 3-class softmax; real x6 + teacher (3x3) pseudo-labels on pancreas_all (1,146)",
+          "7": "CT -> organ+lesion; 3-class softmax; real x7 + teacher (3x3) pseudo-labels on pancreas_all, 239 solid x2 (report-chosen)",
+          "8": "CT -> organ+lesion; 3-class softmax; real x5 + teacher (3x3) pseudo-labels, lesions wiped on scans without a reported lesion",
+          "9": "CT -> organ+lesion; 3-class softmax; real repeated to ~20% + teacher (3x3) pseudo-labels, only report-matched lesions kept"}
 
 
 def main():
